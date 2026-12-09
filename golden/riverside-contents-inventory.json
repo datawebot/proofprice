@@ -1,0 +1,4757 @@
+{
+ "calibration": {
+  "note": "12 identifiable items price at the 49th percentile of their own brands' ranges",
+  "percentile": 0.4932999
+ },
+ "profile": "auto",
+ "rows": [
+  {
+   "brand": "natuzzi",
+   "item": "Sectional sofa, leather 3-seat",
+   "lane": "A",
+   "model": "B993",
+   "own_price": 4200.0,
+   "qty": 1.0,
+   "query": "natuzzi B993",
+   "reason": "the search returned nothing at all for this item",
+   "room": "Living Room",
+   "row_no": 6
+  },
+  {
+   "acv": 762.564,
+   "age_raw": 2,
+   "age_years": 2.0,
+   "as_of": "2026-12-03T04:34:56Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 1099.99,
+    "low": 824.0,
+    "mid": 953.205,
+    "n": 4,
+    "prices": [
+     824.0,
+     899.95,
+     1006.46,
+     1099.99
+    ]
+   },
+   "basis": "like-kind: median of comparables, 4 comparables",
+   "brand": "samsung",
+   "brand_check": "4 of 4 results carry 'samsung'",
+   "brand_col": "Samsung",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "2 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.2,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Smart TV 65 inch QLED",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSVCxiWLkYQ0qiP7dMeB-fTwYIDlJrG7UkeqdCFdpoRaOH6hQz9xBoLwV1ZtE22HicxUMwI0wpgL2U4qbjNJgQg8pJj3akDbIgZqIF8Hfw3",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1600,
+      "currency": "USD",
+      "text": "$1,600"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 899.95,
+      "currency": "USD",
+      "text": "$899.95"
+     },
+     "product_id": "g_eyJpZCI6IjkyMzM1MTYxOTAyNDI1NjU2NzUiLCJxIjoic2Ftc3VuZyBRTjY1UTgwQiIsImMiOiJVUyJ9",
+     "rating": 4.2,
+     "review_count": 855,
+     "seller": null,
+     "shop": "Nawara Brothers Home Store",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Samsung Q80D 4K QLED Smart TV",
+     "url": "https://www.nawarabros.com/product/samsung-q80d-65-4k-ultra-hd-qled-smart-tv-qn65q80dafxza-1496860"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRnaydWF3jfmbkGCQYDNophyjOWzs7-dKOYORHHn1bSjQ3wOjc6cGPvvSbroeWkNufAhCnvJ-NC9bie8xJoze56rmbSM4mT",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1600,
+      "currency": "USD",
+      "text": "$1,600"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1006.46,
+      "currency": "USD",
+      "text": "$1,006.46"
+     },
+     "product_id": "g_eyJpZCI6IjExMzgzODAyODEyMTEzNzk2ODUxIiwicSI6InNhbXN1bmcgUU42NVE4MEIiLCJjIjoiVVMifQ",
+     "rating": 4.7,
+     "review_count": 2900,
+     "seller": null,
+     "shop": "Fireowls Corporation",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Samsung Neo QLED 4K QN80F Vision AI Smart TV",
+     "url": "https://fireowls.com/products/qn65qn80fafxza-samsung-qn65qn80faf-65-smart-led-lcd-tv-4k-uhdtv?variant=50991946203431&utm_source=google&utm_medium=cpc&utm_campaign=Google+Shopping&currency=USD&country=US&srsltid=AYCX9vKeU4GUDECuUeRuy3iHDCzZLQoOx1uFsu2DfdS862t3y6vd8-j2ey8"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSfOqMnA7NQfKvQUq-BJRFxrojylgQoOnO2JFgsI0KTlPVx4PnW68G-_K0bM_xJqwlIpNSlzFaZnhqVAXhjOwb61vGICcFzIFljwO1X8_g1zZNtP_OXqVh4Bg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 824,
+      "currency": "USD",
+      "text": "$824.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2NTQ0MDM0OTE2NDAxMjU2MDU3IiwicSI6InNhbXN1bmcgUU42NVE4MEIiLCJjIjoiVVMifQ",
+     "rating": 4.7,
+     "review_count": 932,
+     "seller": null,
+     "shop": "inpexopcion.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Samsung Neo QLED Mini LED 4K Smart TV",
+     "url": "https://inpexopcion.com/products/samsung-tq65qn80hauxxc-televisor?variant=58608442999165&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKLWbrEZjLQka6Wv443dl0DDMlzt-cyQcm-vfNlkJLDYNhY_ojUgsw"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRoHFd1lOocEq02wcJljLGtHyMmNKiea7GgzI2rZdMXlPxwR_eNt1cZRipgXA5-3GfAyNLwSw2jSHY3hoaFLoJt8KbvyoFMZNqnkzKseUs",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1500,
+      "currency": "USD",
+      "text": "$1,500"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1099.99,
+      "currency": "USD",
+      "text": "$1,099.99"
+     },
+     "product_id": "g_eyJpZCI6IjgzODU3ODYwODQ2NTI1NzUzNDkiLCJxIjoic2Ftc3VuZyBRTjY1UTgwQiIsImMiOiJVUyJ9",
+     "rating": 4.8,
+     "review_count": 727,
+     "seller": null,
+     "shop": "Nawara Brothers Home Store",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Samsung QN80H Neo QLED 4K Smart TV",
+     "url": "https://www.nawarabros.com/product/samsung-qn80h-65-titan-black-4k-neo-qled-vision-ai-smart-tv-qn65qn80hafxza-2028754"
+    }
+   ],
+   "lane": "A",
+   "model": "QN65Q80B",
+   "model_col": "QN65Q80B",
+   "own_price": 1399.0,
+   "own_total": 1399.0,
+   "qty": 1.0,
+   "query": "samsung QN65Q80B",
+   "rcv": 953.205,
+   "rcv_each": 953.205,
+   "reason": "brand 'samsung' with model 'QN65Q80B'",
+   "rejected": [],
+   "room": "Living Room",
+   "row_no": 7,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "65 inch",
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "item": "Area rug 8x10 hand-knotted wool",
+   "lane": "D",
+   "own_price": 2400.0,
+   "qty": 1.0,
+   "reason": "no brand, no model, no usable description",
+   "room": "Living Room",
+   "row_no": 8
+  },
+  {
+   "acv": 558.6,
+   "age_raw": 3,
+   "age_years": 3.0,
+   "as_of": "2026-12-03T04:16:49Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 1299.0,
+    "low": 249.0,
+    "mid": 399.0,
+    "n": 13,
+    "prices": [
+     249.0,
+     299.0,
+     329.0,
+     349.0,
+     349.0,
+     369.0,
+     399.0,
+     400.0,
+     400.0,
+     449.0,
+     449.0,
+     449.0,
+     1299.0
+    ]
+   },
+   "basis": "like-kind: median of comparables, 13 comparables",
+   "brand": "west elm",
+   "brand_check": "13 of 15 results carry 'west elm'",
+   "brand_col": "West Elm",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "3 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.3,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Floor lamp arc brass",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 449,
+      "currency": "USD",
+      "text": "$449.00"
+     },
+     "product_id": "g_eyJpZCI6IjE0NDY2OTE3OTI2MzIwMTUwNDE1IiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West elm Metal Shade Overarching Floor Lamp",
+     "url": "https://www.westelm.com/products/overarching-metal-shade-floor-lamp-w2777/?catalogId=71&sku=3775072&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 449,
+      "currency": "USD",
+      "text": "$449.00"
+     },
+     "product_id": "g_eyJpZCI6IjE5NDg4MjY2NjA2OTQzOTI1MjQiLCJxIjoid2VzdCBlbG0gRmxvb3IgbGFtcCBhcmMgYnJhc3MiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Overarching Floor Lamp Antique Linen",
+     "url": "https://www.westelm.com/products/overarching-linen-shade-floor-lamp-w3394/?catalogId=71&sku=8790670&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 399,
+      "currency": "USD",
+      "text": "$399.00"
+     },
+     "product_id": "g_eyJpZCI6IjEzMTQ5NDk5NTI5MDkwMjMxODcwIiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Astra Overarching Floor Lamp 70",
+     "url": "https://www.westelm.com/products/astra-floor-lamp-70-h14305/?catalogId=71&sku=5438801&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 449,
+      "currency": "USD",
+      "text": "$449.00"
+     },
+     "product_id": "g_eyJpZCI6IjQyODI0NzU2NTA5NzIyNDE0MiIsInEiOiJ3ZXN0IGVsbSBGbG9vciBsYW1wIGFyYyBicmFzcyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West elm Acrylic Shade Overarching Floor Lamp Brass Smoke Acrylic",
+     "url": "https://www.westelm.com/products/overarching-acrylic-shade-floor-lamp-brass-smoke-w2249/?cm_src=rel"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 400,
+      "currency": "USD",
+      "text": "$400.00"
+     },
+     "product_id": "g_eyJpZCI6IjE3OTczMDEzMzUzNjk2MzIzNCIsInEiOiJ3ZXN0IGVsbSBGbG9vciBsYW1wIGFyYyBicmFzcyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Sonic LED Arc Lamp w. Smart Switch",
+     "url": "https://www.westelm.com/products/sonic-led-arc-lamp-smart-switch-91-w4864/?catalogId=71&sku=8539906&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 400,
+      "currency": "USD",
+      "text": "$400.00"
+     },
+     "product_id": "g_eyJpZCI6IjQ5NTE4NzIxMDcwMTgxMzg5ODciLCJxIjoid2VzdCBlbG0gRmxvb3IgbGFtcCBhcmMgYnJhc3MiLCJjIjoiVVMifQ",
+     "rating": 3,
+     "review_count": 30,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Oscar 3-Arm Arc Lamp",
+     "url": "https://www.westelm.com/products/oscar-3-arm-arc-lamp-82-w4844/?catalogId=71&sku=9815240&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 299,
+      "currency": "USD",
+      "text": "$299.00"
+     },
+     "product_id": "g_eyJpZCI6Ijg0MjQxNzk4MzkxOTk4NzAyNzYiLCJxIjoid2VzdCBlbG0gRmxvb3IgbGFtcCBhcmMgYnJhc3MiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Louisa Arc Lamp",
+     "url": "https://www.westelm.com/products/mp-louisa-arc-lamp-mp293/?sku=5474702&pkey=cinspiration&sb=WE"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 369,
+      "currency": "USD",
+      "text": "$369.00"
+     },
+     "product_id": "g_eyJpZCI6IjEzMjczNDUyNTA1ODQxODg2OTUxIiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Modern Cone Floor Lamp",
+     "url": "https://www.westelm.com/products/modern-cone-floor-lamp-h6846/?pkey=cshop-by-room&sb=WE"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1299,
+      "currency": "USD",
+      "text": "$1,299.00"
+     },
+     "product_id": "g_eyJpZCI6IjExMzE5NDA0NTI4MDI2MjI1NzI2IiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Ariel Stacked Arc Solid Oak Floor Lamp",
+     "url": "https://www.westelm.com/products/mp-ariel-stacked-arc-solid-oak-floor-lamp-mp439/?catalogId=71&sku=7915498&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 249,
+      "currency": "USD",
+      "text": "$249.00"
+     },
+     "product_id": "g_eyJpZCI6IjE0MTUzNjAzNDcyOTAwNTgwNDIwIiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Apolline LED Floor Lamp with Smart Switch",
+     "url": "https://www.westelm.com/products/mp-apolline-floor-lamp-mp659/?catalogId=71&sku=243786&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349,
+      "currency": "USD",
+      "text": "$349.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyMTQ1NDg5NzIzNDA3NDk4ODA4IiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": 1,
+     "review_count": 30,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Shiloh Floor Lamp 1-Light",
+     "url": "https://www.westelm.com/products/shiloh-floor-lamp-64-f883/?pkey=ccollaborations&sb=WE"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 329,
+      "currency": "USD",
+      "text": "$329.00"
+     },
+     "product_id": "g_eyJpZCI6IjU1ODM1MzI0NTMwNjUxMzM5NDUiLCJxIjoid2VzdCBlbG0gRmxvb3IgbGFtcCBhcmMgYnJhc3MiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Tompkins Floor Lamp",
+     "url": "https://www.westelm.com/products/tompkins-floor-lamp-h13599/?catalogId=71&sku=9833292&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349,
+      "currency": "USD",
+      "text": "$349.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2NzgzNDQ1NjgzODM4Mzk3MzE3IiwicSI6Indlc3QgZWxtIEZsb29yIGxhbXAgYXJjIGJyYXNzIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Devon Floor Lamp",
+     "url": "https://www.westelm.com/products/devon-upright-floor-lamp-64-f1213/?catalogId=71&sku=6742944&cm_ven=FreePLA&cm_cat=Google&cm_pla=Lighting%20%3E%20Floor%20Lamps"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 349.0,
+   "own_total": 698.0,
+   "qty": 2.0,
+   "query": "west elm Floor lamp arc brass",
+   "rcv": 798.0,
+   "rcv_each": 399.0,
+   "reason": "brand 'west elm', no model",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71+9RaJr9DL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 59.99,
+       "currency": "USD",
+       "text": "$59.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENNRzlDUUI3",
+      "rating": 4.3,
+      "review_count": 517,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Real Wood Floor Lamps for Living Room Bedroom 62.5\" Mid Century Modern Lamp",
+      "url": "https://www.amazon.com/dp/B0CMG9CQB7"
+     },
+     "why": "different brand (asked for west elm)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/61juEmv7NJL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 139.99,
+       "currency": "USD",
+       "text": "$139.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZCUlBKNEI5",
+      "rating": 4.4,
+      "review_count": 41,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "77” Arc Floor Lamp for Living Room, Upgraded Gold Standing Lamp with Remote",
+      "url": "https://www.amazon.com/dp/B0FBRPJ4B9"
+     },
+     "why": "different brand (asked for west elm)"
+    }
+   ],
+   "room": "Living Room",
+   "row_no": 9,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "item": "Bookcase, oak 6 shelf",
+   "lane": "D",
+   "own_price": 480.0,
+   "qty": 2.0,
+   "reason": "no brand, no model, no usable description",
+   "room": "Living Room",
+   "row_no": 10
+  },
+  {
+   "acv": 8.906,
+   "age_raw": 6,
+   "age_years": 6.0,
+   "as_of": "2026-12-03T04:35:11Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 27.54,
+    "low": 16.99,
+    "mid": 22.265,
+    "n": 2,
+    "prices": [
+     16.99,
+     27.54
+    ]
+   },
+   "basis": "like-kind: median of comparables, 2 comparables",
+   "brand": "kitchenaid",
+   "brand_check": "3 of 3 results carry 'kitchenaid'",
+   "brand_col": "KitchenAid",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "6 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.6,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Stand mixer 5 qt",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/512tNg0WokL._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 16.99,
+      "currency": "USD",
+      "text": "$16.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlMQ1c5Tko1",
+     "rating": 4.6,
+     "review_count": 240,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Flex Edge Beater for KitchenAid KSM150 Artisan Series 5QT Stand Mixers",
+     "url": "https://www.amazon.com/dp/B09LCW9NJ5"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/61kWV9HSm0L._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 28.99,
+      "currency": "USD",
+      "text": "$28.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 27.54,
+      "currency": "USD",
+      "text": "$27.54"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENTWVNLWlFD",
+     "rating": 4.4,
+     "review_count": 231,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Stainless Steel Mixer Bowl for KitchenAid Artisan & Classic Series 4.5 Quart / 5 Quart Tilt-Head Stand Mixers, KSM150 Stainless Steel Bowl Replacement, Mixing Bowl for KitchenAid, Silver",
+     "url": "https://www.amazon.com/dp/B0CSYSKZQC"
+    }
+   ],
+   "lane": "A",
+   "model": "KSM150",
+   "model_col": "KSM150",
+   "own_price": 429.0,
+   "own_total": 429.0,
+   "qty": 1.0,
+   "query": "kitchenaid KSM150",
+   "rcv": 22.265,
+   "rcv_each": 22.265,
+   "reason": "brand 'kitchenaid' with model 'KSM150'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTZUFcna82J_SlMeGhLaoQKInw804yxi97r4k8QdTRQrLuI1LbTFf7naU5vKKFA6m4-VIknHztyn9ksKSDQNX8doZrQ8q20",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": true,
+      "price": {
+       "amount": 436.35,
+       "currency": "USD",
+       "text": "$436.35"
+      },
+      "product_id": "g_eyJpZCI6IjE2OTc2NTEyNDQ5Njc1NjY4MzIxIiwicSI6ImtpdGNoZW5haWQgS1NNMTUwIiwiYyI6IlVTIn0",
+      "rating": 4.8,
+      "review_count": 8600,
+      "seller": null,
+      "shop": "HomeTech Bosch Kitchen",
+      "shop_country": "CA",
+      "sponsored": false,
+      "title": "KitchenAid Artisan Stand Mixer - 5Qt - 325-Watt - KSM150 - Assorted Colours Milkshake Matte- Sold out",
+      "url": "https://hometechcanada.ca/products/kitchenaid-artisan-stand-mixer-tilt-head?variant=37574379045020&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKo7C9qDgmlDISSdAs4rDQXKPk1OrRYH6KdDG67Ks4jjhPFavDyPLQ"
+     },
+     "why": "shop outside the claim's country (CA)"
+    }
+   ],
+   "room": "Kitchen",
+   "row_no": 11,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "5 qt",
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 136.5,
+   "age_raw": 3,
+   "age_years": 3.0,
+   "as_of": "2026-12-03T04:35:06Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 599.0,
+    "low": 26.3,
+    "mid": 195.0,
+    "n": 5,
+    "prices": [
+     26.3,
+     179.99,
+     195.0,
+     499.0,
+     599.0
+    ]
+   },
+   "basis": "like-kind: median of comparables, 5 comparables",
+   "brand": "breville",
+   "brand_check": "6 of 10 results carry 'breville'",
+   "brand_col": "Breville",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "3 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.3,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Espresso machine",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT6W6PG7QiRpcpBkwusgQt77hrwlhmIcwNOGoqGwasV9lJyg1Af5xKJ4VlgXP5yNwzK1KuCy4DTNvTP_hfTGH0d00y5rswSaBvkhoW_xJ0",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 499,
+      "currency": "USD",
+      "text": "$499.00"
+     },
+     "product_id": "g_eyJpZCI6Ijg5MDU1NzU4NDQ4NDY4NTc1NjciLCJxIjoiYnJldmlsbGUgQkVTODcwWEwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Breville Barista Express Bes870xl Espresso Machine Stainless Steel",
+     "url": "https://www.ebay.com/itm/840179924945?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRLvO5EItxjXV9SgVLqG_8TYmOPuwEdSnCgaXfKvNungYOwoKziXLpGtUyNVwPpBE42dSjut4zMd0jEK-yMtIFPvEPxA-pZigJ7WB3n8WgKwTgRUJMi3xuCaA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 195,
+      "currency": "USD",
+      "text": "$195.00"
+     },
+     "product_id": "g_eyJpZCI6IjUwNDY3NzU5MzM4ODU3MzQyMDkiLCJxIjoiYnJldmlsbGUgQkVTODcwWEwiLCJjIjoiVVMifQ",
+     "rating": 4.7,
+     "review_count": 463,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Breville BES870XL Barista Express Espresso Machine",
+     "url": "https://www.ebay.com/itm/287490120184?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQaPHV3UufZAbRaSew8moKpD7K1VbgC3EMwuW9J88Etj3ZD6cU0LY2GuPRR7uvWeJI1tStLCcR2gk2PM-tgALsAh-AZqWwZKhkvFcrgtFk",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 599,
+      "currency": "USD",
+      "text": "$599.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2MjY5OTUyMDI2OTU5NjkxMjc1IiwicSI6ImJyZXZpbGxlIEJFUzg3MFhMIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Breville Bes870xl The Barista Express/coffee Machine /brushed",
+     "url": "https://www.ebay.com/itm/287573582361?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0PZxl4iZpeKJJg3Hye-VVTIQttfTgEni0J5JDb6vjztxmwC8FXzHCi-Cso8MQuFu9Xoi9E9UEmcps85W5PGX2rbmcBR_DfZxJfinnViA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 26.3,
+      "currency": "USD",
+      "text": "$26.30"
+     },
+     "product_id": "g_eyJpZCI6IjExODA5MTE2MzM2Mzk3MDMwOTAzIiwicSI6ImJyZXZpbGxlIEJFUzg3MFhMIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Breville BES870XL Barista Express Stainless Steel Espresso Machine with Auto Shut-off | Silver | 1600 W | 110 V | 2 qt Water Tank | Analog | Matte",
+     "url": "https://www.ebay.com/itm/405778476364?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRysOpHJSV9PGd8qhMfepdzAcrUoQNRNlHj3m8esoOP22LOCYUgOP4VrVVVxEZhUt0txC86pGJWstlK_TC3QkKZJEwD0mRgfXxhuv4r8kSzMqq20cvDTWw9wQ",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 179.99,
+      "currency": "USD",
+      "text": "$179.99"
+     },
+     "product_id": "g_eyJpZCI6IjEzNzA0MzE2NzA4MzE1NjAxNzEyIiwicSI6ImJyZXZpbGxlIEJFUzg3MFhMIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": "feirdama",
+     "shop": "eBay - feirdama",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Breville Bes870xl Barista Express Coffee Espresso Machine Main Unit",
+     "url": "https://www.ebay.com/itm/147683550210?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AYCX9vLOSMU9AfSFCKzPufFou2_3AAOAQg4pURT_FZ8aa31jHQULLtk7DLw"
+    }
+   ],
+   "lane": "A",
+   "model": "BES870XL",
+   "model_col": "BES870XL",
+   "own_price": 699.0,
+   "own_total": 699.0,
+   "qty": 1.0,
+   "query": "breville BES870XL",
+   "rcv": 195.0,
+   "rcv_each": 195.0,
+   "reason": "brand 'breville' with model 'BES870XL'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSgXL-h7OFpoUJn_OtMalo3NiM4FxY408qZJU3MQLyknaAxmYgoQyVmLmW_QTS1BSGOQj-p6gzBj2LvUcyqsEL1N6bgTDcifcFNUTu82cKxda54vFh7ksbs",
+      "marketplace": false,
+      "original_price": {
+       "amount": 1740,
+       "currency": "USD",
+       "text": "Was $1,740"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 1236.9,
+       "currency": "USD",
+       "text": "$1,236.90"
+      },
+      "product_id": "g_eyJpZCI6IjU5MjI0MTYxMjgyMTk2NTcyMDYiLCJxIjoiYnJldmlsbGUgQkVTODcwWEwiLCJjIjoiVVMifQ",
+      "rating": 4.6,
+      "review_count": 11000,
+      "seller": null,
+      "shop": "Shop",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Nestora Home BES870XL Barista Express Espresso Machine (Brushed Stainless Steel)",
+      "url": "https://shop.com/products/10861478215990?variantId=54608311189814"
+     },
+     "why": "different brand (asked for breville)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTSEJJFyW47dJQBrdg3QEypbWoENQ_13rMutWfGvUwWTvZJ9GoUvQW9RHWYteICYFWyR-oO7nKn9CN9fbSM69jftoaFAwyl8Nxrgz5UnAfSQD1qVua4HovNEw",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 1749.99,
+       "currency": "USD",
+       "text": "$1,749.99"
+      },
+      "product_id": "g_eyJpZCI6IjgyMjUxMzM0NzE2MDU3Mzg4NzgiLCJxIjoiYnJldmlsbGUgQkVTODcwWEwiLCJjIjoiVVMifQ",
+      "rating": 4.6,
+      "review_count": 11000,
+      "seller": null,
+      "shop": "Shop",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "DwellBliss BES870XL Barista Express Espresso Machine (Brushed Stainless Steel)",
+      "url": "https://shop.com/products/9564562587907?variantId=49336673632515"
+     },
+     "why": "different brand (asked for breville)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQQPdNxAezp4tp9tL2aR1bbB0ivu1K3ytqHeQgsKH5U2grc7EA0vzcbFIbLepXc6zDaI9FI642tXJDwfVsO34ocgQXd0Cmv2hnxFlNRtHTU",
+      "marketplace": true,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 185,
+       "currency": "USD",
+       "text": "$185.00"
+      },
+      "product_id": "g_eyJpZCI6IjU2NDk1ODY3MjEyNzQxMTgzNzciLCJxIjoiYnJldmlsbGUgQkVTODcwWEwiLCJjIjoiVVMifQ",
+      "rating": 5,
+      "review_count": 1,
+      "seller": "mergant",
+      "shop": "eBay - mergant",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Breville Espresso Machine With Grinder - Bes870xl - For Parts / Repair",
+      "url": "https://www.ebay.com/itm/178375728400?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AYCX9vJXBj7_9n9XKEW8Br6SLUQUv8kKwH4Mxd-G2474Cvaol87qlvAn_0E"
+     },
+     "why": "used or refurbished"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71BvCt6eAFL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": {
+       "amount": 699.95,
+       "currency": "USD",
+       "text": "$699.95"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 549.95,
+       "currency": "USD",
+       "text": "$549.95"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBDSDlRV09V",
+      "rating": 4.4,
+      "review_count": 28100,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "BES870XL Barista Express Espresso Machine, Brushed Stainless Steel",
+      "url": "https://www.amazon.com/dp/B00CH9QWOU"
+     },
+     "why": "different brand (asked for breville)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/61ggVrgjjLL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 459.33,
+       "currency": "USD",
+       "text": "$459.33"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBLUVVFSVk4",
+      "rating": 4.1,
+      "review_count": 409,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "RM-BES870XL Barista Express Espresso Machine, Stainless Steel (Certified Remanufactured)",
+      "url": "https://www.amazon.com/dp/B00KQUEIY8"
+     },
+     "why": "different brand (asked for breville)"
+    }
+   ],
+   "room": "Kitchen",
+   "row_no": 12,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 1449.5,
+   "age_raw": 5,
+   "age_years": 5.0,
+   "as_of": "2026-12-03T04:34:55Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 5699.96,
+    "low": 1198.99,
+    "mid": 2899.0,
+    "n": 13,
+    "prices": [
+     1198.99,
+     1999.0,
+     2114.88,
+     2199.88,
+     2299.0,
+     2399.0,
+     2899.0,
+     2999.0,
+     3779.0,
+     4049.1,
+     4699.0,
+     4774.0,
+     5699.96
+    ]
+   },
+   "basis": "like-kind: median of comparables, 13 comparables",
+   "brand": "lg",
+   "brand_check": "15 of 15 results carry 'lg'",
+   "brand_col": "LG",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.5,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Refrigerator french door 25 cu ft",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTuK8PkSVvF9Ms-gYGcQ5Matm3trJNKRCisNGEKGwB1c2hqliKc3ReT6ug9QuW2LQZ6L_lBzsy2neCrcAka4FgPBUZXJumgNQ5pny887og",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4799,
+      "currency": "USD",
+      "text": "$4,799"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2399,
+      "currency": "USD",
+      "text": "$2,399.00"
+     },
+     "product_id": "g_eyJpZCI6IjE3NTIxMjExMjg1OTk0MTk3MTg2IiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 3.7,
+     "review_count": 1000,
+     "seller": null,
+     "shop": "Appliances 4 Less Concord",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 30 Cu. Ft. Smart InstaView Door-in-Door Refrigerator with Craft Ice lrmvs3006s",
+     "url": "https://www.a4lconcord.com/tr/product-page/lg-lrmvs3006s-30-cu-ft-french-door-refrigerator"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRIFDFJGBRViC9gpfTJqTy1Cle9aIjFw4pvfjbQ6dTDi2HJYT0DCd9TeJrFpjQVmkA2EdKYEV_RkBTn3l-Ee06sBkK7O2AMmZJO4ySVGh2LGSz2PdIEd4of_A",
+     "marketplace": false,
+     "original_price": {
+      "amount": 7040,
+      "currency": "USD",
+      "text": "$7,040"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 5699.96,
+      "currency": "USD",
+      "text": "$5,699.96"
+     },
+     "product_id": "g_eyJpZCI6IjEyMDYwNzY2OTEwOTkyODU4MTU4IiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 3,
+     "review_count": 2,
+     "seller": null,
+     "shop": "Oliver Dyers Appliance",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG SIGNATURE 6.3 cu. ft. Smart Gas Slide-In Pro Range with Dynamic ProBake Convection, Air Fry, Sous Vide and Roast Mode",
+     "url": "https://oliverdyersappliance.com/appliances/cooking/ranges/slide-in-gas-range/lg/LPGU6319Y?srsltid=AYCX9vLj0CXUcuaYir9tTzSeCOwVIVZaU4pX5pxOeeBrRHCzsQVkgPAqqX4"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTqjUZIfu1xSccK5ife-ABYISvN-GK6aYPawb1oREZjnYmorf68Ly4ogD37XyPbvsk9YDOP53njZfE7BIm_q9KqoIzTdKLBxhqeevrK20tWVmgxr4ArexXo",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 3779,
+      "currency": "USD",
+      "text": "$3,779.00"
+     },
+     "product_id": "g_eyJpZCI6IjUxMTU5MTcxMTEyMDA5ODkyMTciLCJxIjoibGcgTFJGVlMzMDA2UyIsImMiOiJVUyJ9",
+     "rating": 3.3,
+     "review_count": 159,
+     "seller": null,
+     "shop": "Arbor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 30 Cu. Ft. Smart Instaview Door-in-Door Refrigerator with Craft Ice",
+     "url": "https://superarbor.io/products/1001123430-lg-craft-icesmart-wi-fi-enabled-29-7-cu-ft-french-door-refrigerator-with-dual-ice-maker-and-door-within-door-fingerprint-resistant-black-stainless-steel-energy-star?variant=52393722118511&srsltid=AYCX9vKX8Hf5zppK0JMdQB8hMY91Gk8Z9Rdcffaohl3tOfh84cQ9W17xTZI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRtXaqK_A12nswGHaYA2u06fU597QWugVf4cidwXtxyYDNDoDVvw93aSZuRgT2MmAsf_2_PaWWaUGCxuA1MRRATfmOdgr9WGVIMkS2VY8w",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3599,
+      "currency": "USD",
+      "text": "$3,599"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2299,
+      "currency": "USD",
+      "text": "$2,299.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2MzMxOTYyNDQ3NzAwMzMyMCIsInEiOiJsZyBMUkZWUzMwMDZTIiwiYyI6IlVTIn0",
+     "rating": 3.3,
+     "review_count": 146,
+     "seller": null,
+     "shop": "Baillio's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 7.3 cu.ft. Smart Electric Double Oven Slide-In Range",
+     "url": "https://www.baillios.com/product/lg-30-printproof-stainless-steel-double-oven-slide-in-electric-range-ltel7337f-1127314"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQCW7glyOhX2JtPQZXTPX-YgRQvWLBDM6K_KFMVyt9Bdl9QtRp4gb_UN6l28phaecPfITyD9r2T6-Zb2_KvYxBy6bRwBLLUhai4hYZ147I",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1699,
+      "currency": "USD",
+      "text": "$1,699"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1198.99,
+      "currency": "USD",
+      "text": "$1,198.99"
+     },
+     "product_id": "g_eyJpZCI6IjExNjE2NDMzOTYxMjUxMzM0NzExIiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 4,
+     "review_count": 1400,
+     "seller": null,
+     "shop": "Appliance Solutions",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 5.8 Cu. Ft. Gas Range with Convection",
+     "url": "https://www.appliancesolutionstulsa.com/product/lg-30-stainless-steel-freestanding-gas-range-lrgl5823s-428248"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4aVK6C0Pd5aeiaIlU_qZyqs23Ghn_rJRjVSA5UR_bEzYLeAek0zwnRtoSnPRgpevcibixn-2rK-LgVv4xF74ZZWVDEERU4JYMdtCyIEs9Wa0SBBjnSxoSfA",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3599,
+      "currency": "USD",
+      "text": "$3,599"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2899,
+      "currency": "USD",
+      "text": "$2,899.00"
+     },
+     "product_id": "g_eyJpZCI6Ijk2NDU0MzIwOTY3MTY5NjMwODgiLCJxIjoibGcgTFJGVlMzMDA2UyIsImMiOiJVUyJ9",
+     "rating": 5,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Steve's Appliances",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG SIGNATURE 6.3 Cu. Ft. Single Oven Gas Slide-in Range with Dynamic Probake Convection Air Fry Air Sous Vide Roast and Pizza mode",
+     "url": "https://www.stevesappliances.com/product/lg-signature-iconic-collection-30-printproof-stainless-steel-slide-in-gas-range-with-dynamic-probake-convection-air-fry-and-air-sous-vide-lsgu6338x-2237288?srsltid=AYCX9vIZbXsDW-3ZjgraV67-UJ9IGQCpKgnMC5qe5flEYsPC6JhH2ePrxUA"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSVED4laK0rZsguSU5uJQID5DKdeFHiB46Hz09cVp4sB6knNfCPtAUi1kegNlFTy3J9paePD4KsndpeUrGbBe6-GxOGlIs-H600wJF3IRTIdpKAbbIrtF8Iuw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4000,
+      "currency": "USD",
+      "text": "$4,000"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2199.88,
+      "currency": "USD",
+      "text": "$2,199.88"
+     },
+     "product_id": "g_eyJpZCI6Ijg4NDM0Mzg1Mzc1MTgyMzMzMzUiLCJxIjoibGcgTFJGVlMzMDA2UyIsImMiOiJVUyJ9",
+     "rating": 3,
+     "review_count": 205,
+     "seller": null,
+     "shop": "Sears",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 30 Cu. Ft. Smart French Door Refrigerator with Craft Ice & Full-Convert Drawer",
+     "url": "https://www.sears.com/lg-lrmxs3006s-29.5-cu-ft-super/p-A118256345?sid=ISxMP3xSOxGGxDTxSURF"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRHhc9_cYsMlS9cgpEqX7L3xuzFYjkryH0_R51CvTTOguU5z1deM9GLKxkQvdJp8mpyFphkmCdmRmZzvVZwiDL-xuMZOi-it7GeZMEbIT90",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 4699,
+      "currency": "USD",
+      "text": "$4,699.00"
+     },
+     "product_id": "g_eyJpZCI6Ijc2MDA4ODQxNTA4MDA2NzI4NiIsInEiOiJsZyBMUkZWUzMwMDZTIiwiYyI6IlVTIn0",
+     "rating": 3.6,
+     "review_count": 2400,
+     "seller": null,
+     "shop": "Ferguson Home",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 23 Cu. Ft. Smart Instaview Door-in-door Counter-depth Refrigerator With Craft Ice",
+     "url": "https://www.fergusonhome.com/product/summary/1724825?uid=4221593&srsltid=AYCX9vJVBzREjnACGSCzXOKpfS5SNMDByGmhPLJNU7bOs3ywioQyuWfoYi0"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR2F0lTw1ZHQbPdz0yrWBvDB--NVkq1im_07R1CWHq_jhrNc26sG82Q4fOyuhmGWYKKP2TGHrqSJbMNDj-TzXpOVrEYX9CeEYgcdBl_q6TDq2sG3reHx-he",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3849,
+      "currency": "USD",
+      "text": "$3,849"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2999,
+      "currency": "USD",
+      "text": "$2,999.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyMzE3MDg0Mjg1MDcyOTA0ODg1IiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Van Vreede's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG SIGNATURE 6.3 cu. ft. Single Oven Gas Slide-in Range with Dynamic Probake Convection",
+     "url": "https://vanvreedes.com/appliances/cooking/ranges/slide-in-gas-range/lg/LSGU6338N?srsltid=AYCX9vLs7EFOPLIn8mJZkbBKXPig8QRtFtw9d1qRFkfMTF3fuQyEODnlYLY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRU0mamsJ_zCR8E8adtj54Jr51xfb7mKp2MN1T5Vgfce3Ozrln6hw3XOEVrH4TAL7Fcy1IKa1oRaoMMzOnZg0H71PaGeJzieoxLjs0ZewxF",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3303,
+      "currency": "USD",
+      "text": "$3,303"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2114.88,
+      "currency": "USD",
+      "text": "$2,114.88"
+     },
+     "product_id": "g_eyJpZCI6IjEyMTY1NTQzNTI4MTMzNTk5OTQyIiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 4,
+     "review_count": 151,
+     "seller": null,
+     "shop": "WDC Kitchen & Bath",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 6.3-Cu. ft Smart ProBake InstaView Gas Slide-in Range with Air Fry",
+     "url": "https://www.wdcappliances.com/product/lg-30-printproof-stainless-steel-slide-in-gas-range-lsgl6337f-702017?srsltid=AYCX9vK_Vky5siH12Lk79TDcyPClykLNl8Ri_OWB8m98pr-4MrCZ-FwKIqg"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTlJWLwJfpvJXzwPrtn_HQF3XkeFrmGXWWtDwCkLqdGhT1qe2RhJu4-69UVWYk_O9m9QDFgwH2zMg4JJ9CCotqjDce4XHLRZ7Yto21Zd4Zy",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4499,
+      "currency": "USD",
+      "text": "$4,499"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 4049.1,
+      "currency": "USD",
+      "text": "$4,049.10"
+     },
+     "product_id": "g_eyJpZCI6IjExNDg0Mzc1ODgzNDg2Nzc0MzYwIiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 3.3,
+     "review_count": 200,
+     "seller": null,
+     "shop": "Appliance Leaders",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 30 Cu. Ft. French Door Smart Refrigerator Instaview Door-in-Door",
+     "url": "https://www.applianceleaders.com/product/lg-36-in-297-cu-ft-printproof-black-stainless-steel-french-door-refrigerator-lrfvs3006d-305241?srsltid=AYCX9vIcfLDFhDYyy0j9jN9BgPh14cOGI7Cy7xWISNd991I1E2d_uACD78s"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTh25xhHUo3wjDLC9sEjkp5yiI2Iz1fPP7Y_AMtcLqvaq2x9aNjROAsVk6KroUZdmp-R2PCSPtJxZZ08Yf30K0iz9SaANq-vcNM4HWHbsUixaBtbbqsHYoA",
+     "marketplace": false,
+     "original_price": {
+      "amount": 5269,
+      "currency": "USD",
+      "text": "$5,269"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 4774,
+      "currency": "USD",
+      "text": "$4,774.00"
+     },
+     "product_id": "g_eyJpZCI6IjEwNzEzMzI4MjE0ODM4MjkxODM3IiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 4,
+     "review_count": 2200,
+     "seller": null,
+     "shop": "Plesser's Appliances",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 30 Cu. Ft. French Door Refrigerator InstaView",
+     "url": "https://www.plessers.com/lg/lrmvs3006s?srsltid=AYCX9vLK5v5Wixp9QsR5HKwZny6RJXyWu8DYMWA_pe3Gzl0e5LQQF3k5oP0"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSKtET-VwHQVO0_uC2cP2GuZdrYFl4YHi3mIGEGYljPzPCn_rkU_ipi--2qeIfsiIiiaINLL9wMmM3d8jzaP-0Ha0eIin_8JrPadTvKX_o",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3299,
+      "currency": "USD",
+      "text": "$3,299"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1999,
+      "currency": "USD",
+      "text": "$1,999.00"
+     },
+     "product_id": "g_eyJpZCI6IjE0MDcxNzc4NzU5NDcyMDI0NjI5IiwicSI6ImxnIExSRlZTMzAwNlMiLCJjIjoiVVMifQ",
+     "rating": 3.8,
+     "review_count": 214,
+     "seller": null,
+     "shop": "Baillio's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "LG 6.3 cu. ft. ProBake Convection InstaView Dual Fuel Slide-In Range with Air Fry",
+     "url": "https://www.baillios.com/product/lg-30-printproof-stainless-steel-slide-in-dual-fuel-range-lsdl6336f-1016383"
+    }
+   ],
+   "lane": "A",
+   "model": "LRFVS3006S",
+   "model_col": "LRFVS3006S",
+   "own_price": 2899.0,
+   "own_total": 2899.0,
+   "qty": 1.0,
+   "query": "lg LRFVS3006S",
+   "rcv": 2899.0,
+   "rcv_each": 2899.0,
+   "reason": "brand 'lg' with model 'LRFVS3006S'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71LGDJRXhXL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 26.59,
+       "currency": "USD",
+       "text": "$26.59"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZON05WM01S",
+      "rating": 5,
+      "review_count": 4,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "3 Pcs Refrigerator Air Filter Replacement Fit for LG LRFVC2406D, LRFVS3006D, LRFVS3006S, LRFXC2416D, LRMDC2306S, LRMDS3006S",
+      "url": "https://www.amazon.com/dp/B0FN7NV3MR"
+     },
+     "why": "accessory at 1% of median price"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71QvnfXziAL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 29.99,
+       "currency": "USD",
+       "text": "$29.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdOMkc4UEhT",
+      "rating": 4.2,
+      "review_count": 34,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "LRMDS3006S LF24Z6530S LF29H8330S Water Filter for LG LFXS28596S LMXS30796S LMXS28626S LFXS26596S LFXS26596S LFXS28566S LRMVS3006S LRFVS3006S LMXS28636S LFXS28968S LFXS26973S LFXS26566S LRMXS2806S",
+      "url": "https://www.amazon.com/dp/B0GN2G8PHS"
+     },
+     "why": "accessory at 1% of median price"
+    }
+   ],
+   "room": "Kitchen",
+   "row_no": 13,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "25 cu ft",
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 159.99,
+   "age_raw": 8,
+   "age_years": 8.0,
+   "as_of": "2026-12-03T04:35:14Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 2299.99,
+    "low": 69.95,
+    "mid": 799.95,
+    "n": 12,
+    "prices": [
+     69.95,
+     489.95,
+     499.99,
+     499.99,
+     559.99,
+     799.95,
+     799.95,
+     799.99,
+     1399.95,
+     1849.95,
+     2249.95,
+     2299.99
+    ]
+   },
+   "basis": "like-kind: median of comparables, 12 comparables",
+   "brand": "all-clad",
+   "brand_check": "12 of 15 results carry 'all-clad'",
+   "brand_col": "All-Clad",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "8 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.8,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Cookware set, stainless",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRRgFMJ20TDsf9et0-AYVW9H4Mng3Kadsg8vByLepRlo_0QRPXgjL6jYAyuHLAJzGm1MNKvirWbKcwMiPpaArLTwYptn6IqdiWQksxC8OPEphJNW5JDHPscMg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1000,
+      "currency": "USD",
+      "text": "$1,000"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 559.99,
+      "currency": "USD",
+      "text": "$559.99"
+     },
+     "product_id": "g_eyJpZCI6Ijk5NjcyNjkzODUzNzA1ODA1MjYiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 4.1,
+     "review_count": 255,
+     "seller": null,
+     "shop": "All-Clad",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-clads NS Pro Nonstick Cookware Set",
+     "url": "https://www.all-clad.com/ns-pro-non-stick-cookware-set-13-piece-set.html?srsltid=AYCX9vJUU-YXW4poJ0HvO15ownhO665rFBxBcEUN3-LsetZld8U25xndYTs"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQJrcId7YYBTwbqgmidToj1inVJm3mowNtyKzbAJLYJXI6TXdyGR7cb4fVWxwPYTcbOZTzF-cjN6B55dzXMGAbLyYL3fBCZya9nDxseSrYzZVdmm_KK2FYBMA",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1700,
+      "currency": "USD",
+      "text": "$1,700"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1399.95,
+      "currency": "USD",
+      "text": "$1,399.95"
+     },
+     "product_id": "g_eyJpZCI6IjYxNTUxMDE0MTIxNDcyMTQ5MzYiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 4.3,
+     "review_count": 143,
+     "seller": null,
+     "shop": "Williams-Sonoma",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad Copper Core 10 Pieces Stainless Steel Cookware Set",
+     "url": "https://www.williams-sonoma.com/products/all-clad-copper-core-10-piece-cookware-set/?catalogId=79&sku=1317854&cm_ven=FreePLA&cm_cat=Google&cm_pla=Cookware%20%3E%20Cookware%20Sets"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRTkhz_03_MEZmzwnDdheukR21NhwAmuaoLkhR8f04REvxK1YOd23r8oUlSWGK1SqF7LMtcMEWKYEcACV5Ax8TCGO54KoPQIET7JHTQgyop8EtEf5fbqpHDPg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 650,
+      "currency": "USD",
+      "text": "$650"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 499.99,
+      "currency": "USD",
+      "text": "$499.99"
+     },
+     "product_id": "g_eyJpZCI6IjE2Nzc0NjE5OTM0ODY2ODk0NjQ3IiwicSI6ImFsbC1jbGFkIENvb2t3YXJlIHNldCIsImMiOiJVUyJ9",
+     "rating": 4.7,
+     "review_count": 205,
+     "seller": null,
+     "shop": "All-Clad",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad D5 5-Piece Brushed Stainless Steel Cookware Set",
+     "url": "https://www.all-clad.com/d5-stainless-brushed-5-ply-bonded-cookware-set-5-piece-set.html?srsltid=AYCX9vJHwQNCXLj0AED3CVtdaCRDoYPa4UmY0GozdTuJbQOqNPkx2ouYQiU"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTM2snzo6XcfaqpHnb-zPkk9cEGW_GoRfXr4zg2j4EXZaDUfx_RxqPcI11TaX4QYeKzb8geFPm4FPJ-deVWF-ofMHSyaeLkUwsW3Id8QGnQBHtpvMHi37H9",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1000,
+      "currency": "USD",
+      "text": "$1,000"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 799.95,
+      "currency": "USD",
+      "text": "$799.95"
+     },
+     "product_id": "g_eyJpZCI6IjEyMTk3NDg4Mjc4Njk3NzEzMzQyIiwicSI6ImFsbC1jbGFkIENvb2t3YXJlIHNldCIsImMiOiJVUyJ9",
+     "rating": 4.3,
+     "review_count": 431,
+     "seller": null,
+     "shop": "Williams-Sonoma",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad D5 Polished Stainless-Steel 10-Piece Cookware Set",
+     "url": "https://www.williams-sonoma.com/products/all-clad-d5-stainless-steel-10-piece-cookware-set/?catalogId=79&sku=1577881&cm_ven=FreePLA&cm_cat=Google&cm_pla=Cookware%20%3E%20Cookware%20Sets"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTtmkGOt0sJZgmH8VNu_NsmLTPrLiAT6wUIMY6n20v41sCJ_BKB_uHlQyHi3Qm7ztCAL2X7fx8E6O0XVugeAhpOMejMAwOB9f270H_Ryr4o1DD-oIsx4IUDog",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1340,
+      "currency": "USD",
+      "text": "$1,340"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 799.99,
+      "currency": "USD",
+      "text": "$799.99"
+     },
+     "product_id": "g_eyJpZCI6IjM1Nzk1ODQzNzA1OTUwNjkxODAiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 4.5,
+     "review_count": 903,
+     "seller": null,
+     "shop": "All-Clad",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad 10-Piece D5 Brushed Stainless Steel Cookware Set",
+     "url": "https://www.all-clad.com/d5-stainless-brushed-5-ply-bonded-cookware-set-10-piece-set.html?srsltid=AYCX9vIMnBAd0rvBQ2Oor6FbSBVeQQ-sugcugP4Wj4ezM_Yi_mL764_I_hk"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQBVfthVrrQctmb6CD0WSmkEuxo5soRwStBpo8CY-1mXMTZn3Zdk57bz169h0fWWB-7TpqQfjbNnpvWD-THuXG8A5qtWKW-E8Ap95c24lLwmZ3u0nS4JR25ow",
+     "marketplace": false,
+     "original_price": {
+      "amount": 100,
+      "currency": "USD",
+      "text": "$100"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 69.95,
+      "currency": "USD",
+      "text": "$69.95"
+     },
+     "product_id": "g_eyJpZCI6IjEyODgyNjYzNzgyNDc5MTc0MzIyIiwicSI6ImFsbC1jbGFkIENvb2t3YXJlIHNldCIsImMiOiJVUyJ9",
+     "rating": 4.8,
+     "review_count": 176,
+     "seller": null,
+     "shop": "Crate & Barrel",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-clad Cookware Set",
+     "url": "https://www.crateandbarrel.com/all-clad-ha1-curated-hard-anodized-nonstick-8-and-10-fry-pans-set/s336108?a=1552&campaignid=&adgroupid=&targetid=&pla_sku=336108&pcat=HSW&ag=adult&storeid=616"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTsIrgk_sLGOT0sk_pIMgwZ0OOCqqqB3uQ0Gl2ftju2cyjmnnI323fL43GnKr_RcMH1EY5QhU6uxu_whiyjq-BPwrtId8YIpSK0HfVftifEzpSCDnqdC0KD",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3150,
+      "currency": "USD",
+      "text": "$3,150"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2249.95,
+      "currency": "USD",
+      "text": "$2,249.95"
+     },
+     "product_id": "g_eyJpZCI6IjUyMDA0NDQwOTgwMTUzMjIzMTMiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 3.7,
+     "review_count": 32,
+     "seller": null,
+     "shop": "Williams-Sonoma",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad D5 Polished Stainless-Steel Mixed Material 24-Piece Cookware Set, Silver",
+     "url": "https://www.williams-sonoma.com/products/all-clad-d5-stainless-steel-mixed-24pc-set/?catalogId=79&sku=8876299&cm_ven=FreePLA&cm_cat=Google&cm_pla=Cookware%20%3E%20Cookware%20Sets"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQIiOfqYEhowb3TrgWDvW29fKE8W3J1E8F_ULQhmLXV6J9dtIpPaLNluPgEovkB6fM6tVNoe0h_DFVp9ppOcPfnVT0sPb3jXMyW0cVMQWWHT4AirVUOWbfO",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2900,
+      "currency": "USD",
+      "text": "$2,900"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2299.99,
+      "currency": "USD",
+      "text": "$2,299.99"
+     },
+     "product_id": "g_eyJpZCI6IjQ4MDQwMDU2NzgyODE5OTYxNzgiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 4.3,
+     "review_count": 114,
+     "seller": null,
+     "shop": "All-Clad",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad Copper Core 5-Ply Stainless Steel Cookware Set 15 Piece Silver",
+     "url": "https://www.all-clad.com/all-clad-copper-core-core5-ply-bonded-cookware-15-piece-set.html?srsltid=AYCX9vK_wICLgCXz6jvoQgQ_3scbEhFQ83ezBDgB2Ec2pdf0WMd0Ovcc4wc"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSNHe_p9wiw59oDqOiWulpyDH1Xkyp3Y-BrGxUzbJ3LIzD4jvkB5yz-ZXNAiGo3KFjhWKRi0-Izu9H_9lF1XIJ2fVBh2xR1zhblOXVwY6SzNtElB_fyiltM",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 499.99,
+      "currency": "USD",
+      "text": "$499.99"
+     },
+     "product_id": "g_eyJpZCI6IjIxODk4MDU5MzE3MjMxNzMwNjAiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": 4.6,
+     "review_count": 342,
+     "seller": null,
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad Essentials 10-Piece Nonstick Cookware Set",
+     "url": "https://www.macys.com/shop/product/all-clad-essentials-hard-anodized-nonstick-cookware-set-10-piece?ID=9523801&pla_country=US&CAGPSPN=pla&swatchColor=Black&swatchSize="
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1W6pbBGT2U1oLlxzR_VOALwrdUH0yT4sLyLVd2QsL2m5msI7HgOMyeIDOH-pln-BOrgkm44FqCNCscN45sjib3tScyzPak7jlUhwTMtW0JAA-uCd9d5Y60Q",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2310,
+      "currency": "USD",
+      "text": "$2,310"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1849.95,
+      "currency": "USD",
+      "text": "$1,849.95"
+     },
+     "product_id": "g_eyJpZCI6IjE1NzA4MTIxOTAzMTA0NzQyNDkiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Williams-Sonoma",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad D5 Brushed Stainless-Steel 17-Piece Cookware Set, Silver",
+     "url": "https://www.williams-sonoma.com/products/all-clad-d5-stainless-steel-17-piece-cookware-set/?catalogId=79&sku=9138836&cm_ven=FreePLA&cm_cat=Google&cm_pla=Cookware%20%3E%20Cookware%20Sets"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/71XgIoMlQhL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 699.99,
+      "currency": "USD",
+      "text": "$699.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 489.95,
+      "currency": "USD",
+      "text": "$489.95"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZTRFJIQlFQ",
+     "rating": 4.4,
+     "review_count": 57,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "13-Piece HA1 Expert Nonstick Cookware Set by All-Clad",
+     "url": "https://www.amazon.com/dp/B0FSDRHBQP"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTSGsBOP2bkgDftLU2lH4iCorQ-p4YagrnAtL3b1PU8GrLAa4cMI2ZMLsoCD_LLAyFIxdRczTxNyr5hPqyN6WdFz1hpCpcuwhgF6lMEz8Hdk7YNXKWRXLND",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 799.95,
+      "currency": "USD",
+      "text": "$799.95"
+     },
+     "product_id": "g_eyJpZCI6IjkxNDU1ODA2ODUxMjg0NjUzNiIsInEiOiJhbGwtY2xhZCBDb29rd2FyZSBzZXQiLCJjIjoiVVMifQ",
+     "rating": 4.5,
+     "review_count": 1200,
+     "seller": "Seller",
+     "shop": "Walmart - Seller",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "All-Clad 10-Piece D3 Stainless Steel Cookware Set",
+     "url": "https://www.walmart.com/ip/All-Clad-D3-Stainless-3-ply-Bonded-Cookware-Set-10-piece-Set/35485847?wmlspartner=wlpa&selectedSellerId=102516513&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 1100.0,
+   "own_total": 1100.0,
+   "qty": 1.0,
+   "query": "all-clad Cookware set",
+   "rcv": 799.95,
+   "rcv_each": 799.95,
+   "reason": "brand 'all-clad', no model",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQJqV7ftEZj-XvsDF25lSMzmvRIpKjeuTrMu_z8t9B2bcr9QOTlfg29K04MiIK0skvGoHdzE_K9Q_-jBl_ps7pqcjUsFnkokuPH9DhNrdOEUO1gts0NyWTK",
+      "marketplace": false,
+      "original_price": {
+       "amount": 2240,
+       "currency": "USD",
+       "text": "$2,240"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 1499.99,
+       "currency": "USD",
+       "text": "$1,499.99"
+      },
+      "product_id": "g_eyJpZCI6IjY2ODA4MTAyMzE2ODQ4NzUwMTAiLCJxIjoiYWxsLWNsYWQgQ29va3dhcmUgc2V0IiwiYyI6IlVTIn0",
+      "rating": 4.5,
+      "review_count": 310,
+      "seller": null,
+      "shop": "All-Clad",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "All Clad D5 Brushed Stainless 14 Piece Cookware Set",
+      "url": "https://www.all-clad.com/d5-stainless-brushed-5-ply-bonded-cookware-set-14-piece-set.html?srsltid=AYCX9vKank_vgQz4bxxjH0kZjgG-KeM0RY4FVNGKhGoSDOfPQJS63yAi-Nw"
+     },
+     "why": "different brand (asked for all-clad)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR8LgqzJzFzn719jdSbFcjO50fLimnW9V9tWlxeEu8JGUYZQy7j2pG1iYchLdeWMqNp76eeP8Wh-RRbtrCfucZJu0V13tKKJx5x-DLCESGJudRmLDuNDh3Bvw",
+      "marketplace": false,
+      "original_price": {
+       "amount": 1230,
+       "currency": "USD",
+       "text": "$1,230"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 899.95,
+       "currency": "USD",
+       "text": "$899.95"
+      },
+      "product_id": "g_eyJpZCI6IjE0NzU0NDAwMTM4MTk3ODE0MjYwIiwicSI6ImFsbC1jbGFkIENvb2t3YXJlIHNldCIsImMiOiJVUyJ9",
+      "rating": 4,
+      "review_count": 298,
+      "seller": null,
+      "shop": "Williams-Sonoma",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "All Clad Stainless Steel Nonstick 10-Piece Cookware Set",
+      "url": "https://www.williams-sonoma.com/products/all-clad-triply-stainless-steel-nonstick-10-piece-cookware-set/?catalogId=79&sku=6031729&cm_ven=FreePLA&cm_cat=Google&cm_pla=Cookware%20%3E%20Cookware%20Sets"
+     },
+     "why": "different brand (asked for all-clad)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/61BwfkVYxsL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": {
+       "amount": 999.99,
+       "currency": "USD",
+       "text": "$999.99"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 799.95,
+       "currency": "USD",
+       "text": "$799.95"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA2Wk5DTUJR",
+      "rating": 4.6,
+      "review_count": 1300,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "D5® Stainless Steel 10-Piece Cooking Set, Made in the USA",
+      "url": "https://www.amazon.com/dp/B006ZNCMBQ"
+     },
+     "why": "different brand (asked for all-clad)"
+    }
+   ],
+   "room": "Kitchen",
+   "row_no": 14,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "item": "Dishes, assorted",
+   "lane": "D",
+   "own_price": 480.0,
+   "qty": 24.0,
+   "reason": "composite row ('assorted'): one line holds several items",
+   "room": "Kitchen",
+   "row_no": 15
+  },
+  {
+   "acv": 1979.376,
+   "age_raw": 4,
+   "age_years": 4.0,
+   "as_of": "2026-12-03T04:35:07Z",
+   "band": {
+    "basis": "tempur-pedic is a premium maker with no listing of its own, placed at the 75th percentile of 14 real comparables (beside Crate & Barrel, Macy's, west elm)",
+    "high": 6098.96,
+    "low": 208.0,
+    "mid": 3298.96,
+    "n": 14,
+    "prices": [
+     208.0,
+     322.49,
+     344.99,
+     499.0,
+     519.99,
+     799.0,
+     799.99,
+     1699.0,
+     2299.0,
+     2399.0,
+     3298.96,
+     3899.99,
+     4999.0,
+     6098.96
+    ]
+   },
+   "basis": "like-kind: tempur-pedic is a premium maker with no listing of its own, placed at the 75th percentile of 14 real comparables (beside Crate & Barrel, Macy's, west elm), 14 comparables",
+   "brand": "tempur-pedic",
+   "brand_check": "none of 15 results carry 'tempur-pedic'",
+   "brand_col": "Tempur-Pedic",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "4 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.4,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Mattress King pillow top",
+   "kept": [],
+   "lane": "A",
+   "model": "ProAdapt",
+   "model_col": "ProAdapt",
+   "own_price": 3299.0,
+   "own_total": 3299.0,
+   "qty": 1.0,
+   "query": "tempur-pedic ProAdapt",
+   "rcv": 3298.96,
+   "rcv_each": 3298.96,
+   "reason": "brand 'tempur-pedic' with model 'ProAdapt'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSyydvNqK_gmkcaBwJwA4Db6ibQnW-yjsAnKxZpuvQfyU-JPtIS43-j7u57Q0WwPgSFmFokWQwiqDVGOudjFTdd3KbjS0xbpX6PDSl-8chDSGucb6QxQ2fY1w",
+      "marketplace": false,
+      "original_price": {
+       "amount": 2000,
+       "currency": "USD",
+       "text": "$2,000"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 799,
+       "currency": "USD",
+       "text": "$799.00"
+      },
+      "product_id": "g_eyJpZCI6IjQzNzc5NDYwNDY5NzA1NzkzNjMiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 3,
+      "review_count": 898,
+      "seller": null,
+      "shop": "JCPenney",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Beautyrest Level One Tight Top Mattress",
+      "url": "https://www.jcpenney.com/p/beautyrest-level-one-1425-medium-pillow-top-mattress-only/ppr5008582833?pTmplType=regular&selectedSKUId=79993780018"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRTI_Ga4sDIhaZqxd0qhVA6W8lblCRjXq7Uqva4n1AY14-nTM6PuTk5a-rWNUQDT4Fi24Eu63v0b8vzRQmMuto_o9XOcMs0D-DV1m9OWuw",
+      "marketplace": false,
+      "original_price": {
+       "amount": 2999,
+       "currency": "USD",
+       "text": "$2,999"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 2399,
+       "currency": "USD",
+       "text": "$2,399.00"
+      },
+      "product_id": "g_eyJpZCI6IjE5NTIxNTE2ODcyNTU3ODYyMjUiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "west elm",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "West Elm Avocado Green Mattress Top",
+      "url": "https://www.westelm.com/products/mp-avocado-green-mattress-mp397/?catalogId=71&sku=11210374&cm_ven=FreePLA&cm_cat=Google&cm_pla=Furniture%20%3E%20Mattresses"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSH2mtpaAbt9Hl8XXfUFnBgytpaeOhNmNJrLML7IzVuWYSURXeEaSdiVUE-vkVfTPSoG0xC69ngvzkMRYc2gqBLT9qVJm3Wy3uGiPBCSw",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 3298.96,
+       "currency": "USD",
+       "text": "$3,298.96"
+      },
+      "product_id": "g_eyJpZCI6IjMwMzE2Njk0MzI5MjcwMzU3NTUiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 4.5,
+      "review_count": 1,
+      "seller": null,
+      "shop": "Rodenbaugh's Flooring America Kitchen",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Stearns & Foster Lux Estate II Mattress",
+      "url": "https://www.rodenbaughs.com/product/stearns-foster-lux-estate-155-innerspring-medium-pillow-top-queen-mattress-53301851-2439352"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTtPnENp-o1AELrDMtytuYPgGFdfx_Ezs6yxGVv5jI8IdVfZ8RRWUEi24ciHh22ZgPcb-sgb7RwLkexSKM8fYBLDUppaai945X4URyA5G7Fxg_Vw_-aZNtZrA",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 799.99,
+       "currency": "USD",
+       "text": "$799.99"
+      },
+      "product_id": "g_eyJpZCI6Ijg5Nzc3OTEyMjA0MDA4ODI2MjAiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 5,
+      "review_count": 4800,
+      "seller": null,
+      "shop": "Sleep Outfitters",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Beautyrest Silver BRS900 Mattress",
+      "url": "https://sleepoutfitters.com/products/beautyrest-silver-plush-mattress?Size=Twin&srsltid=AYCX9vJryIUacrOxY7_hZs96yjaRN3ChZQkCk4pBB607EwSagZUY-s7LRaI"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRvVTOZiOHyf5yt2oYUkCGXx_DWC7Xis2Ea2UCBWFcByWQDp-jwH2qF774vqKQddSvFi93dlOjzsYWSTxiMqsDFBlSP_rS7tKBA1dOTdPSAezvMQU9Jvad65g",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 2299,
+       "currency": "USD",
+       "text": "$2,299.00"
+      },
+      "product_id": "g_eyJpZCI6Ijk4NjUyMzk1OTU1MTAwOTIzODIiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 2.5,
+      "review_count": 460,
+      "seller": null,
+      "shop": "Macy's",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Serta Classic Brecon 14.5\" Plush Pillow Top Mattress",
+      "url": "https://www.macys.com/shop/product/serta-classic-brecon-14.5-plush-pillow-top-mattress-queen?ID=18833617&pla_country=US&CAGPSPN=pla&swatchColor=No%20Color&swatchSize=Queen"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRT1ZqEWQn314HtU_A8pXpuFGLql_L1_UPqiwlu_Jbsa1ZpNEA7NiEl4tWgYc9RJ-Aloe_0BFfw9yqjw5kK3R7mPDQFBkHiNVZPCRfmoZpOw_FiVAbqTr7AsQ",
+      "marketplace": false,
+      "original_price": {
+       "amount": 1250,
+       "currency": "USD",
+       "text": "$1,250"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 499,
+       "currency": "USD",
+       "text": "$499.00"
+      },
+      "product_id": "g_eyJpZCI6IjgzODA3MzEyNDY5MDYzOTU3NTQiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 5,
+      "review_count": 239,
+      "seller": null,
+      "shop": "JCPenney",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Serta Five Star Mattress Sleep to Go Mattress in a Box",
+      "url": "https://www.jcpenney.com/p/serta-five-star-mattress-10-plush-pillow-top-mattress-in-a-box/ppr5008573193?pTmplType=regular&selectedSKUId=79996480018"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSGGaONcVgwD6YB5-FNkXwcpG1Fw4tRYOgclQb4xubW5FBEeF4PDBOVqDzJCy2wTd74U_naWK4aXmW691KEiWq76KkOxWMvTyBedkBjlAk",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 4999,
+       "currency": "USD",
+       "text": "$4,999.00"
+      },
+      "product_id": "g_eyJpZCI6IjE1MTU0NjkzNzg0ODA3ODM4OTg2IiwicSI6InRlbXB1ci1wZWRpYyBQcm9BZGFwdCIsImMiOiJVUyJ9",
+      "rating": 5,
+      "review_count": 63,
+      "seller": null,
+      "shop": "Famous Tate Appliance & Bedding Centers",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Stearns & Foster Legacy Mattress",
+      "url": "https://www.famoustate.com/product/stearns-foster-legacy-155-innerspring-soft-pillow-top-king-mattress-53302661-2439438"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRWbs0oM_o_KN8Llgnhku774-baGnE2V37n5eQq5yC2u3fVXiDBonmSCJgrNzms6FKjC4nxURt2GRo8EO7cAOWDqkXNsEvRhUWQGG2-NKbhfz6QLvE3m0gr",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 1699,
+       "currency": "USD",
+       "text": "$1,699.00"
+      },
+      "product_id": "g_eyJpZCI6IjU4NjU1NjY1ODg2NjEzNzM0MjUiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 3,
+      "review_count": 691,
+      "seller": null,
+      "shop": "Crate & Barrel",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Beautyrest World Class Level Three Mattress",
+      "url": "https://www.crateandbarrel.com/beautyrest-16-world-class-pillow-top-queen-mattress/s413974?srsltid=AYCX9vIdy4DYLfNQYNjwhYctDLFzNtEf4SWcd8nVNtfyByEDY175v8GhMEE"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTC2F4XvcBUBirFQ6UvIef3Bi8-myn9QA2ef-2uEXzKNnuj5LTUS7CKXJRQ2zG2sBoEuY4simyWwXMPj79Gtjs9d24ZK_CHPOE_wRN58OJi",
+      "marketplace": false,
+      "original_price": {
+       "amount": 770,
+       "currency": "USD",
+       "text": "$770"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 344.99,
+       "currency": "USD",
+       "text": "$344.99"
+      },
+      "product_id": "g_eyJpZCI6IjEyODYwOTU3NDI2NTIwMTIxMTM5IiwicSI6InRlbXB1ci1wZWRpYyBQcm9BZGFwdCIsImMiOiJVUyJ9",
+      "rating": 5,
+      "review_count": 205,
+      "seller": null,
+      "shop": "SweetNight",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Sweetnight Twilight 10 Inch Mattress in a Box PillowTop Memory Foam & Inner Springs Hybrid",
+      "url": "https://www.sweetnight.com/products/sweetnight-twilight-hybrid-spring-memory-foam-support-mattress?variant=36906423451803&srsltid=AYCX9vKTgbUe_S6UnNDBGnrd5F3HQilvmI1stI7hI2yPmleRLRU9SWuQTMM"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTNs6mHjdGo24uEseR4aDiNLRGKim-07fu41sfunOzCM3vxkESrTgyyDj_I5HRsVF_KORJl43FnL9x683ul4lg-uOjAiWlI4Okz8USXn1c",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 6098.96,
+       "currency": "USD",
+       "text": "$6,098.96"
+      },
+      "product_id": "g_eyJpZCI6IjE2OTI1NzE3ODAxMTYzNjA5MDczIiwicSI6InRlbXB1ci1wZWRpYyBQcm9BZGFwdCIsImMiOiJVUyJ9",
+      "rating": 4.4,
+      "review_count": 58,
+      "seller": null,
+      "shop": "Rodenbaugh's Flooring America Kitchen",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Stearns & Foster Reserve Medium Pillow Top",
+      "url": "https://www.rodenbaughs.com/product/stearns-foster-reserve-17-innerspring-soft-pillow-top-king-mattress-53303361-2439471"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRgfKC876bL7zLBYzYHPxIBqgZRGtAj6YN-1_fgfTKoixfc_Z4K3mZaQYdqsxUpOxSkj3kmJLNQ9TM4ubEw-nImstED-0yrl23hrcmV_A",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 519.99,
+       "currency": "USD",
+       "text": "$519.99"
+      },
+      "product_id": "g_eyJpZCI6IjE2NjE5MjQzNzcwNjI0Nzc5NTkyIiwicSI6InRlbXB1ci1wZWRpYyBQcm9BZGFwdCIsImMiOiJVUyJ9",
+      "rating": 5,
+      "review_count": 45,
+      "seller": null,
+      "shop": "burnsandsonsappliance.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Perfect Day Serta Mattress in a Box",
+      "url": "https://www.burnsandsonsappliance.com/product/serta-perfect-day-10-innerspring-plush-pillow-top-queen-mattress-in-a-box-500943363-1050-1853900"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTC2F4XvcBUBirFQ6UvIef3Bi8-myn9QA2ef-2uEXzKNnuj5LTUS7CKXJRQ2zG2sBoEuY4simyWwXMPj79Gtjs9d24ZK_CHPOE_wRN58OJi",
+      "marketplace": false,
+      "original_price": {
+       "amount": 650,
+       "currency": "USD",
+       "text": "$650"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 322.49,
+       "currency": "USD",
+       "text": "$322.49"
+      },
+      "product_id": "g_eyJpZCI6IjEyODI1NjkzOTc2OTE2ODMzMjg2IiwicSI6InRlbXB1ci1wZWRpYyBQcm9BZGFwdCIsImMiOiJVUyJ9",
+      "rating": 3.5,
+      "review_count": 185,
+      "seller": null,
+      "shop": "SweetNight",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Sweetnight Mattress in a Box Hybrid",
+      "url": "https://www.sweetnight.com/products/sweetnight-twilight-hybrid-spring-memory-foam-support-mattress?variant=36906423419035&srsltid=AYCX9vKy8jWdzlpqewroDJBAvqjelZTxLgIUpn-98sE0WvyD6mOtCK3Vbuo"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/31YaHMu289L._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 3899.99,
+       "currency": "USD",
+       "text": "$3,899.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdUNzdCV1pK",
+      "rating": 4.2,
+      "review_count": 36,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "ProAdapt Hybrid, King, 12 inch Memory Foam Hybrid 10-year limited warranty",
+      "url": "https://www.amazon.com/dp/B07T77BWZJ"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71ugK3CqDiL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 3799.99,
+       "currency": "USD",
+       "text": "$3,799.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdERFNGTlEz",
+      "rating": 4.1,
+      "review_count": 39,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "ProAdapt 12\" Pressure-Relieving Memory Foam Mattress with Cooling Cover, Firm Memory Foam Mattress for Pressure Relief, King",
+      "url": "https://www.amazon.com/dp/B07DDSFNQ3"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTubTM4NzovwFckD1eS7ZSvDWLco5WtIfHBdU2aUeXh7N6QoiU5I8oTQTpyIuAnZ3C-Ymd41fQgdKevORdkoXn8BdicXtWGq81viuu7qEM",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 208,
+       "currency": "USD",
+       "text": "$208.00"
+      },
+      "product_id": "g_eyJpZCI6Ijg3MTc1NTk1OTUzMjMxNDEwMTMiLCJxIjoidGVtcHVyLXBlZGljIFByb0FkYXB0IiwiYyI6IlVTIn0",
+      "rating": 4.4,
+      "review_count": 388,
+      "seller": null,
+      "shop": "Walmart",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "NapQueen Isabella 14 Inch Hybrid Pillow Top Mattress CertiPUR-US Certified",
+      "url": "https://www.walmart.com/ip/NapQueen-Isabella-14-Twin-Hybrid-Pillow-Top-Mattress-A-Fiberglass-Free-Adult/2222181598?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google"
+     },
+     "why": "brand not confirmed (asked for tempur-pedic)"
+    }
+   ],
+   "room": "Primary Bedroom",
+   "row_no": 16,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "King",
+   "sub": null,
+   "tier": 1,
+   "tier_marker": "pro",
+   "under_valued": null
+  },
+  {
+   "acv": 44.999,
+   "age_raw": 9,
+   "age_years": 9.0,
+   "as_of": "2026-12-03T04:16:51Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 1699.0,
+    "low": 123.49,
+    "mid": 882.45,
+    "n": 15,
+    "prices": [
+     123.49,
+     169.99,
+     209.99,
+     249.99,
+     259.0,
+     349.99,
+     379.99,
+     449.99,
+     453.97,
+     700.0,
+     735.1,
+     775.0,
+     879.99,
+     882.45,
+     1699.0
+    ]
+   },
+   "basis": "calibrated estimate: category range $123-$1,699, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "9 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.9,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Dresser 6 drawer walnut",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ09xuaSE7X9MtmvpMH9nrepB_FOhs0bWst-WwQQ51o73OngiLRpYYQVTCo6bNv02heX9tkdNWe1gp-klwPJzuGmqrF_j_g_O9uR1k4EiA9T_4B5Tl1oVnFwQ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 249.99,
+      "currency": "USD",
+      "text": "$249.99"
+     },
+     "product_id": "g_eyJpZCI6IjE4MDE4OTY1MTE2NjA2ODc0NjI3IiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": 2.1,
+     "review_count": 4800,
+     "seller": null,
+     "shop": "Wayfair",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Storkcraft Brookside 6 Drawer Dresser",
+     "url": "https://www.wayfair.com/Storkcraft--Storkcraft-Brookside-53-6Drawer-Double-Dresser-0366610-L6132-K~KD2258.html?refid=FR49-KD2258_110403465&PiID%5B%5D=110403465"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQWK5dwORAUqlX1TT4D-3eNhRdQ9BpdniGOkEvbgMRiRoxJIi0ifxBF9uzw1S2SFHTghldpQnvD_0LQKqbkUYgw_kuR8EKE",
+     "marketplace": false,
+     "original_price": {
+      "amount": 495,
+      "currency": "USD",
+      "text": "Usually $495"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 259,
+      "currency": "USD",
+      "text": "$259.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyNjc4MjE1MjM2Nzk4NjUxMDI4IiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Snugglers Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Homelegance Rowe Dresser Cherry",
+     "url": "https://www.snugglersfurniture.com/_CGI/MODEL?KEY=MAZIN:B2013DCDASH5"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSkAZ4M7pwy7G_q7gN8ukzCcDkkY8nuNnvbZtiyIstjcri5lHT6W58dGM2miU4RX9DJon5xHepKwZYNjVDObxtc_sYgRoZk-XfL_o1W0ZToGrmCnSy1xUZW",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 882.45,
+      "currency": "USD",
+      "text": "$882.45"
+     },
+     "product_id": "g_eyJpZCI6IjEzNTg5MjM0ODg5NDI5MDU3NDc0IiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": 4.9,
+     "review_count": 1,
+     "seller": null,
+     "shop": "The Furniture Mall",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Nathan Dresser",
+     "url": "https://www.thefurnituremall.com/shop-bedroom-furniture/dressers-chests/easy-living-nathan-dresser/2148793528?srsltid=AYCX9vJ7ckJ0hjNDFKmptc-3cVnKCFVAX8jwDZpk-5ITDWd0JmO1CX8wNTQ"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTtZkZUiu3oRzyQOx4ggufmTSu4nJEJ0NOxXB0Sc5gzDcGMCFDRlKUm8zUk26c6o8bv_oL_kzYoSFqqv15wYV62btYX0k9ZaJDXu6tYjps",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349.99,
+      "currency": "USD",
+      "text": "$349.99"
+     },
+     "product_id": "g_eyJpZCI6IjE2OTQ4NzMxMjU4MzU0NDA2MDg3IiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": 2.7,
+     "review_count": 1,
+     "seller": null,
+     "shop": "IKEA",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "IKEA FÅGELFJÄLLET 6-drawer dresser",
+     "url": "https://www.ikea.com/us/en/p/fagelfjaellet-6-drawer-dresser-off-white-90627993/?utm_source=google&utm_medium=organic-shopping&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_Bedroom_furniture"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQIR3zh1asnnT8slhtaw3HwYG6pON9V1V1OhL6fAc2XIXh4lg0cicUBmLSa3ReM_GdTdHybkh_MPOji6nsr3P2GWc-09sC7i-gSjVR_fgM5tN-3Ld1aIriN",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1199,
+      "currency": "USD",
+      "text": "Usually $1,199"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 879.99,
+      "currency": "USD",
+      "text": "$879.99"
+     },
+     "product_id": "g_eyJpZCI6IjY0NjIyMTcyNzI4OTQxNzc1MDgiLCJxIjoiRHJlc3NlciA2IGRyYXdlciB3YWxudXQiLCJjIjoiVVMifQ",
+     "rating": 4.7,
+     "review_count": 41,
+     "seller": null,
+     "shop": "Kelly's Home Center",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "A-America Glacier Point Dresser",
+     "url": "https://kellyshomecenter.com/furniture/bedroom/bedroom-furniture/armoires-Dressers-cabinets/a-america/GLPGR5500?srsltid=AYCX9vLQQQtLTlvM9BNHvIJfG---ARDLdX3s6BllhhZUhlXXU9cTiODpBFM"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTfqlCMPvmxvX1BBpC550E1ZM6Muxe8a7cFttCIB5gbaI4fRyjwmyTZYdJLXFqxa7e47NEERiRcVBfiKch8mm6lwVUweQt_vcoldRsf9xGg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 379.99,
+      "currency": "USD",
+      "text": "$379.99"
+     },
+     "product_id": "g_eyJpZCI6IjYxODEzNDcwODQ1Nzg1MzEzMzYiLCJxIjoiRHJlc3NlciA2IGRyYXdlciB3YWxudXQiLCJjIjoiVVMifQ",
+     "rating": 5,
+     "review_count": 24,
+     "seller": null,
+     "shop": "IKEA",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "IKEA FÅGELFJÄLLET 8-drawer dresser",
+     "url": "https://www.ikea.com/us/en/p/fagelfjaellet-8-drawer-dresser-black-oak-effect-00611637/?utm_source=google&utm_medium=organic-shopping&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_Bedroom_furniture"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRIGBHGBBXGUeQap1dFUwred-SCeliDPnVQVDGRz5tVGorkR_6MV58UBWESxvucG1FAHOzfSU2A6JjEF8lUTbnmxdg9BGYgJiryIPyVsNBQ1jJQXknQ3TNPIg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1235,
+      "currency": "USD",
+      "text": "Usually $1,235"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 775,
+      "currency": "USD",
+      "text": "$775.00"
+     },
+     "product_id": "g_eyJpZCI6IjEzMjQ1Njg5MDg0NzY1MzUyODIiLCJxIjoiRHJlc3NlciA2IGRyYXdlciB3YWxudXQiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Paradise Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Transitional Style Gray Finish 1Pc Dresser Of 7 Drawers Dark Bronze Handles Wooden Bedroom Furniture Red Barrel Studio",
+     "url": "https://paradisefurniture.com/product/dresser-43/"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRhWHVxEi-T0g8973Kj36lsFLfuxXJqEMeriuHzwgmkTjdHNXbxjsCFgQqytxKsUokQhqGTY8QuHu525_siqZ_FJx_BnItiFPzDI8GQYTsu",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 449.99,
+      "currency": "USD",
+      "text": "$449.99"
+     },
+     "product_id": "g_eyJpZCI6IjE1MjE2NTE1OTc5Mjg3NDIzMzIyIiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": 2.8,
+     "review_count": 64,
+     "seller": null,
+     "shop": "IKEA",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "IKEA STOREMOLLA 5-drawer dresser stained",
+     "url": "https://www.ikea.com/us/en/p/storemolla-5-drawer-dresser-gray-brown-stained-70590900/?utm_source=google&utm_medium=organic-shopping&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_Bedroom_furniture"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSDIYZzAdnXGD4DSRmwgQ62wwFCbv76dqDwMJWHjWHk3KE67oT2NUSQGzWMNSrVn0BlB0wbieg1U2eQPpBtil0aN82SBGZMfLxEUQEiEWMx",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1699,
+      "currency": "USD",
+      "text": "$1,699.00"
+     },
+     "product_id": "g_eyJpZCI6IjkwODU3NTY3MDc4MzA3MzIxIiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Pottery Barn",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Pottery Barn Sausalito 4-Drawer Dresser",
+     "url": "https://www.potterybarn.com/products/sausalito-4-drawer-dresser/?catalogId=84&sku=8966895&cm_ven=FreePLA&cm_cat=Google&cm_pla=Furniture%20%3E%20Dressers%20%26%20Armoires"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/91LS19CMtKL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 219.99,
+      "currency": "USD",
+      "text": "$219.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 209.99,
+      "currency": "USD",
+      "text": "$209.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZWTEtONEZO",
+     "rating": 4,
+     "review_count": 662,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Walnut Dresser for Bedroom,47\"Wide 6 Drawer Mid Century Modern Chest",
+     "url": "https://www.amazon.com/dp/B0FVLKN4FN"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/71VqZyfaCkL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "text": "$149.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 123.49,
+      "currency": "USD",
+      "text": "$123.49"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgzMlRGNVZL",
+     "rating": 4.1,
+     "review_count": 154,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Tall 6 Drawer Dresser for Bedroom, Walnut Modern 43.3'' Tall Wood Chest of Drawers, Storage Organizer with Smooth Metal Rails & Anti-Tip Kit for Closet, Hallway, Living Room",
+     "url": "https://www.amazon.com/dp/B0H32TF5VK"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTEibOwCo3sQm4BhfE640H6pOaezLOJzjNxPd9wrodMf3v5998lh7nEK-pN3yYhmkiehGtzXaVcK2VOGNsek8dNxbUPIB8RcrO6PZknqCW1",
+     "marketplace": true,
+     "original_price": {
+      "amount": 293,
+      "currency": "USD",
+      "text": "$293"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 169.99,
+      "currency": "USD",
+      "text": "$169.99"
+     },
+     "product_id": "g_eyJpZCI6IjE4MDc1NDE0MTk4NTk4NTE0NjEwIiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Furnulem 6 Drawer Fluted Wood Dresser Wide Storage Chest of Drawers Bedroom Cabinet with Spacious Storage",
+     "url": "https://www.bestbuy.com/product/furnulem-6-drawer-fluted-wood-dresser-wide-storage-chest-of-drawers-bedroom-cabinet-with-spacious-storage-walnut/CZWPZVGF3K/sku/13113424?ref=212&loc=marketplace"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQed3P90ASQGtisd-3fzBINpmz7xQapQtcBgqbmMuniZ5dO0sTVNqSbleuvJjoftycc3W8BTv3MTkvMyPkpkb5dONwyzjMZSkf3sYSB7Dmb",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 700,
+      "currency": "USD",
+      "text": "$700.00"
+     },
+     "product_id": "g_eyJpZCI6IjQxMTEyNjQ4MTg0MTEwMzA3NTEiLCJxIjoiRHJlc3NlciA2IGRyYXdlciB3YWxudXQiLCJjIjoiVVMifQ",
+     "rating": 4.9,
+     "review_count": 16,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Martha Stewart Bedford Shaker 6-Drawer Dresser with Premium Hardware and Solid Wood Frame",
+     "url": "https://www.bestbuy.com/product/martha-stewart-bedford-shaker-6-drawer-dresser-with-premium-hardware-and-solid-wood-frame-walnut-woodgrain/JJG8LR84GR/sku/13179132?ref=212&loc=marketplace"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT1nLZkGJ9gsoZUnEianMRMA_wm4u_rCnkOsnhBHCf4OnRnKz2rezVaK9t3ZVvIuTMls_a7CMxPoZKE_PBrP5psVrrrr1AtUKeYR8W4Lbc",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 735.1,
+      "currency": "USD",
+      "text": "$735.10"
+     },
+     "product_id": "g_eyJpZCI6IjQyOTY1Njc3NjE1NzkxMTk5NDIiLCJxIjoiRHJlc3NlciA2IGRyYXdlciB3YWxudXQiLCJjIjoiVVMifQ",
+     "rating": 3.5,
+     "review_count": 2,
+     "seller": null,
+     "shop": "Walmart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Roundhill Furniture Eldren 6-Drawer Wood Dresser with Solid Rubberwood Frame",
+     "url": "https://www.walmart.com/ip/Roundhill-Furniture-Eldren-6-Drawer-Wood-Dresser-with-Solid-Rubberwood-Frame-Walnut-Finish/19484873301?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQSc6Dgv7AaDJK0ropneKoST80bVCfWxOCVE9pGUWGU1xMCS6qXlXke8Ig6wYq9Zyqmov-bsmNSmSKH3eQ27RZoXtsmtq0DRiImX3Vp2suT-_nWdACa2y_Jbg",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 453.97,
+      "currency": "USD",
+      "text": "$453.97"
+     },
+     "product_id": "g_eyJpZCI6IjEyODMzODE2Mzk4MTQ4MjY3Mjc4IiwicSI6IkRyZXNzZXIgNiBkcmF3ZXIgd2FsbnV0IiwiYyI6IlVTIn0",
+     "rating": 1,
+     "review_count": 3,
+     "seller": "UnbeatableSale Local",
+     "shop": "Walmart - UnbeatableSale Local",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Manhattan Linda Dresser",
+     "url": "https://www.walmart.com/ip/Linda-Modern-72-Double-Wide-Dresser-in-Walnut-Brown-6-Drawer/17682754009?wmlspartner=wlpa&selectedSellerId=101373823&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 1250.0,
+   "own_total": 1250.0,
+   "qty": 1.0,
+   "query": "Dresser 6 drawer walnut",
+   "rcv": 449.99,
+   "rcv_each": 449.99,
+   "reason": "no brand; category plus markers (walnut)",
+   "rejected": [],
+   "room": "Primary Bedroom",
+   "row_no": 17,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "6 drawer",
+   "sub": null,
+   "tier": 1,
+   "tier_marker": "walnut",
+   "under_valued": null
+  },
+  {
+   "acv": 187.176,
+   "age_raw": 2,
+   "age_years": 2.0,
+   "as_of": "2026-12-03T04:16:52Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 141.75,
+    "low": 19.99,
+    "mid": 77.99,
+    "n": 15,
+    "prices": [
+     19.99,
+     36.26,
+     59.5,
+     63.84,
+     63.99,
+     74.99,
+     77.47,
+     77.99,
+     79.99,
+     89.99,
+     109.97,
+     114.8,
+     119.25,
+     134.25,
+     141.75
+    ]
+   },
+   "basis": "calibrated estimate: category range $20-$142, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "2 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.2,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Sheet set King 600TC",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 155,
+      "currency": "USD",
+      "text": "$155"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 77.47,
+      "currency": "USD",
+      "text": "$77.47"
+     },
+     "product_id": "g_eyJpZCI6IjE1OTM2NjExMjUwODkzMzA0NjAiLCJxIjoiU2hlZXQgc2V0IEtpbmcgNjAwVEMiLCJjIjoiVVMifQ",
+     "rating": 5,
+     "review_count": 2600,
+     "seller": null,
+     "shop": "Lands' End",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Lands End 400 Thread Count Premium Supima Cotton No Iron Sateen Flat Bed Sheet",
+     "url": "https://www.landsend.com/products/400-thread-count-premium-supima-cotton-sateen-bed-sheets/id_234559?attributes=43566,1295&source=GS&currency=USD&geo=US&skumv=5659039&promotion-code=HOLIDAYDEALS&promotion-pin=0&srsltid=AYCX9vLXz9VrhiAiwoGrfbfkWHsfnTL6-kw3Apk5kUcD2AFL2dXA_F8iV-M"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 189,
+      "currency": "USD",
+      "text": "$189"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 141.75,
+      "currency": "USD",
+      "text": "$141.75"
+     },
+     "product_id": "g_eyJpZCI6IjEyMjE2NTE4MTY5Nzg5ODA5MzA4IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 23000,
+     "seller": null,
+     "shop": "Brooklinen",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Brooklinen Classic Percale Core Sheet Set, Full - Cream",
+     "url": "https://www.brooklinen.com/collections/gs/products/classic-core-sheet-set?variant=41405019127898&srsltid=AYCX9vK2eW1e7JqBIbd9nn3UEs0oy8PEh0crpApKtPC_P2SD4mfRCQO-8IE"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 179,
+      "currency": "USD",
+      "text": "$179"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 134.25,
+      "currency": "USD",
+      "text": "$134.25"
+     },
+     "product_id": "g_eyJpZCI6IjEzMTcxNjM2MDU0MTE1MDA3NjMyIiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 3.7,
+     "review_count": 23000,
+     "seller": null,
+     "shop": "Brooklinen",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Classic Cooling Percale Core Sheet Set in Blue, Twin| Brooklinen Official Store",
+     "url": "https://www.brooklinen.com/collections/gs/products/classic-core-sheet-set?variant=41794111733850&srsltid=AYCX9vINOSB6rdtOEENmdr-y0EZ0dKLnbfE1ak0GD6krW8le2gGsmy0o6WI"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 160,
+      "currency": "USD",
+      "text": "$160"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 63.84,
+      "currency": "USD",
+      "text": "$63.84"
+     },
+     "product_id": "g_eyJpZCI6IjE0NzUzMDA4OTQ3OTI2MDMxNDI4IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 3.6,
+     "review_count": 1400,
+     "seller": null,
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection 680 Thread Count 100% Supima Cotton Flat Sheet, Queen, Exclusively at Macy's - Rosewater",
+     "url": "https://www.macys.com/shop/product/hotel-collection-680-thread-count-100-supima-cotton-flat-sheet-queen-exclusively-at-macys?ID=3450009&pla_country=US&CAGPSPN=pla&swatchColor=Rosewater&swatchSize=Queen%20Flat"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 70,
+      "currency": "USD",
+      "text": "$70"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 19.99,
+      "currency": "USD",
+      "text": "$19.99"
+     },
+     "product_id": "g_eyJpZCI6IjE1MjUyNDM0NzU4MDE4NzU1OTE1IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 1000,
+     "seller": null,
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Fairfield Square Sheet Set",
+     "url": "https://www.macys.com/shop/product/sunham-microfiber-easy-care-solid-4-pc.-sheet-set-king?ID=16479122&pla_country=US&CAGPSPN=pla&swatchColor=Blush&swatchSize=King%20Sheet%20Set"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 220,
+      "currency": "USD",
+      "text": "$220"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 109.97,
+      "currency": "USD",
+      "text": "$109.97"
+     },
+     "product_id": "g_eyJpZCI6IjU1MDIxNjY5ODc0NTUwNjY0MCIsInEiOiJTaGVldCBzZXQgS2luZyA2MDBUQyIsImMiOiJVUyJ9",
+     "rating": 2.5,
+     "review_count": 2700,
+     "seller": null,
+     "shop": "Lands' End",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Lands' End 400 Thread Count Premium Supima Cotton Sateen Bed Sheet Set - Full - Deep Sea Navy",
+     "url": "https://www.landsend.com/products/400-thread-count-premium-supima-cotton-sateen-bed-sheets/id_234559?attributes=43581,13774&source=GS&currency=USD&geo=US&skumv=5572217&promotion-code=HOLIDAYDEALS&promotion-pin=0&srsltid=AYCX9vIYxilQg3xUCxwMY-S9zZD9VU7_nIbtDuBU-UjJuXgiolOtUq-oQS0"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 59.5,
+      "currency": "USD",
+      "text": "$59.50"
+     },
+     "product_id": "g_eyJpZCI6Ijc5NzI2NTkwODA2MzQxNjI3MjkiLCJxIjoiU2hlZXQgc2V0IEtpbmcgNjAwVEMiLCJjIjoiVVMifQ",
+     "rating": 4.3,
+     "review_count": 2800,
+     "seller": null,
+     "shop": "The Company Store",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "The Company Store Company Cotton Solid 300-Thread Count Cotton Percale Fitted Sheet",
+     "url": "https://www.thecompanystore.com/company-cotton-percale-solid-fitted-sheet/50652BR-Q-THYME.html?srsltid=AYCX9vJP6RVZgzXU0QTdmsAjLZqLi010NQACdvjf_u3xeVbxK_RgW8xC728"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 100,
+      "currency": "USD",
+      "text": "$100"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 63.99,
+      "currency": "USD",
+      "text": "$63.99"
+     },
+     "product_id": "g_eyJpZCI6IjQwNTA1NDMyNzU3NDY4MzAyMTYiLCJxIjoiU2hlZXQgc2V0IEtpbmcgNjAwVEMiLCJjIjoiVVMifQ",
+     "rating": 2.6,
+     "review_count": 7500,
+     "seller": null,
+     "shop": "Kohl's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "SONOMA Goods For Life Bedding 4 Sheet Set 525 Thread Count",
+     "url": "https://www.kohls.com/product/prd-3393100/croft-barrow-the-easy-care-525-count-sheet-set.jsp?skuid=67395136&CID=seo_offers&utm_campaign=SAG&utm_medium=organic&utm_source=google&utm_product=67395136"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 74,
+      "currency": "USD",
+      "text": "$74"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 36.26,
+      "currency": "USD",
+      "text": "$36.26"
+     },
+     "product_id": "g_eyJpZCI6IjE4MjkwNTc5MDIwMTM3MDY2MzY0IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 3.9,
+     "review_count": 4300,
+     "seller": null,
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sweet Home Collection 1500 Thread Count Sheet Set",
+     "url": "https://www.macys.com/shop/product/sweet-home-collection-6-pc.-sheet-set-full?ID=6874089&pla_country=US&CAGPSPN=pla&swatchColor=Sage&swatchSize=Full%20Sheet%20Set"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 164,
+      "currency": "USD",
+      "text": "$164"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 114.8,
+      "currency": "USD",
+      "text": "$114.80"
+     },
+     "product_id": "g_eyJpZCI6IjkyMjY0OTc1NDkzOTQzNjY2OCIsInEiOiJTaGVldCBzZXQgS2luZyA2MDBUQyIsImMiOiJVUyJ9",
+     "rating": 5,
+     "review_count": 4200,
+     "seller": null,
+     "shop": "The Company Store",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Classic Cool Cotton Percale Bed Sheet Set - Orange/Coral, Size Queen | The Company Store",
+     "url": "https://www.thecompanystore.com/company-cotton-percale-solid-sheet-set/50652LR-Q-CLAY.html?srsltid=AYCX9vLnV7b4UkHthyy3FeS-4CdD5ZgfJlATrAn7e-Cd5gDGiubWvE4ipjo"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 159,
+      "currency": "USD",
+      "text": "$159"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 119.25,
+      "currency": "USD",
+      "text": "$119.25"
+     },
+     "product_id": "g_eyJpZCI6IjExMTU4MDAyNTk2MTk2NDQzODU3IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": 2.6,
+     "review_count": 23000,
+     "seller": null,
+     "shop": "Brooklinen",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Classic Cooling Percale Core Sheet Set in Green, Twin| Brooklinen Official Store",
+     "url": "https://www.brooklinen.com/collections/gs/products/classic-core-sheet-set?variant=41405018243162&srsltid=AYCX9vIUa7qXPbcVVnKs38KWluX3xAwxVwm4ewdBcVHKhTuVmdc7Xn3JWSc"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/71lM4l3GeGL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 77.99,
+      "currency": "USD",
+      "text": "$77.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZWRzJEQ1NM",
+     "rating": 4.4,
+     "review_count": 927,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "600TC 100% Cotton King Size Sheets Set - Silky Smooth Sateen Weave, White",
+     "url": "https://www.amazon.com/dp/B0FVG2DCSL"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/61vh9XUDYQL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 74.99,
+      "currency": "USD",
+      "text": "$74.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZSRlBCSkpX",
+     "rating": 4.4,
+     "review_count": 927,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "600TC 100% Cotton King Bed Sheets - Silky Smooth Sateen Weave, Charcoal",
+     "url": "https://www.amazon.com/dp/B0FRFPBJJW"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "text": "$79.99"
+     },
+     "product_id": "g_eyJpZCI6IjExMzIzODk4MDgyNTAzNzMwNzc4IiwicSI6IlNoZWV0IHNldCBLaW5nIDYwMFRDIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": "SGI Bedding",
+     "shop": "Walmart - SGI Bedding",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sgi Bedding 600 TC Egyptian Cotton Bed Sheet Set Wyoming King Size Sheets 600 Count Sheets Soft",
+     "url": "https://www.walmart.com/ip/SGI-Bedding-600-TC-Egyptian-Cotton-Bed-Sheet-Set-Wyoming-King-Size-Sheets-Count-Soft-Durable-15-Deep-Light-Gray-Stripe/985892587?wmlspartner=wlpa&selectedSellerId=101114582&selectedOfferId=6378E0C24243402BAAD9D4117B486C1A&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 89.99,
+      "currency": "USD",
+      "text": "$89.99"
+     },
+     "product_id": "g_eyJpZCI6IjQwODIxMjM0ODMxMTY3NDMwNTEiLCJxIjoiU2hlZXQgc2V0IEtpbmcgNjAwVEMiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "SGI Bedding",
+     "shop": "Walmart - SGI Bedding",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sgi Bedding 600 TC Egyptian Cotton Bed Sheet Set Wyoming King Size Sheets 600 Count Sheets Soft",
+     "url": "https://www.walmart.com/ip/SGI-Bedding-600-TC-Egyptian-Cotton-Bed-Sheet-Set-Wyoming-King-Size-Sheets-Count-Soft-Durable-15-Deep-Zebra-Print-Solid/432447321?wmlspartner=wlpa&selectedSellerId=101114582&selectedOfferId=E07269DA517E48A294474C1F3DC5B281&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 180.0,
+   "own_total": 540.0,
+   "qty": 3.0,
+   "query": "Sheet set King 600TC",
+   "rcv": 233.97,
+   "rcv_each": 77.99,
+   "reason": "no brand; category plus markers (King)",
+   "rejected": [],
+   "room": "Primary Bedroom",
+   "row_no": 18,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "King",
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "brand": "dell",
+   "item": "Laptop 14 inch",
+   "lane": "A",
+   "model": "XPS 9440",
+   "own_price": 1899.0,
+   "qty": 1.0,
+   "query": "dell XPS 9440",
+   "reason": "the search returned nothing at all for this item",
+   "room": "Office",
+   "row_no": 19
+  },
+  {
+   "acv": 644.14,
+   "age_raw": 3,
+   "age_years": 3.0,
+   "as_of": "2026-12-03T04:35:17Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 1249.99,
+    "low": 595.0,
+    "mid": 920.2,
+    "n": 5,
+    "prices": [
+     595.0,
+     719.95,
+     920.2,
+     1019.99,
+     1249.99
+    ]
+   },
+   "basis": "like-kind: median of comparables, 5 comparables",
+   "brand": "hp",
+   "brand_check": "5 of 7 results carry 'hp'",
+   "brand_col": "HP",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "3 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.3,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Printer laser color",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS4zbCBbK9aEx05r4RJjq06EqHwGc3qMg4pmCedOBmp-L0kUI53gedxOVSEZJsR_51Ho0zr2G51y-nrLhf3xYMjriXIizH2iTc3qHtcjPE6",
+     "marketplace": false,
+     "original_price": {
+      "amount": 807,
+      "currency": "USD",
+      "text": "$807"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 719.95,
+      "currency": "USD",
+      "text": "$719.95"
+     },
+     "product_id": "g_eyJpZCI6IjEwNjk1NTYxOTI0NDU4NjQ2NTU0IiwicSI6ImhwIE00NzlmZHciLCJjIjoiVVMifQ",
+     "rating": 4.4,
+     "review_count": 335,
+     "seller": null,
+     "shop": "Zaytoun Solutions",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HP Color LaserJet Pro Multifunction M479fdw Wireless Laser Printer",
+     "url": "https://www.zaytounsolutions.com/store/products/52bafdaf-f5ae-48cb-bcfc-3e7825b33c79"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSh7qJSWhjj6_5tAsygVclvm0qOhb_Hk5nRYB4Xxn-3o102QQYX0l4jFUJjtntalJxfLlpEaPSNAmqggABEk07BsRniZzvK0HnkshHy-RUVENNVSlfGo2bQ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 920.2,
+      "currency": "USD",
+      "text": "$920.20"
+     },
+     "product_id": "g_eyJpZCI6IjE3NTEzODEzMDAyODkzNDE0NTIiLCJxIjoiaHAgTTQ3OWZkdyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "PC & More",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HP Color LaserJet Pro MFP M479fdw w1a80a",
+     "url": "https://printerscopiersandmore.com/e011-540r.html?srsltid=AYCX9vK8dLS3qs9lzpScbPX863ah4kX7cEe9iRWG-mmLx99Ew_Oz-hrlXMw"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT5pE72GXRRWtg-sZf7RC0rf5RfFyfYootFgbhbMdvZnMv5bFdbMz8TPmQf5s1tCOY7TeJbcbxIvY3EAJcbteR2tN0WNslwzQJmnetSziyt",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1249.99,
+      "currency": "USD",
+      "text": "$1,249.99"
+     },
+     "product_id": "g_eyJpZCI6Ijg4MTg2MzAwMTgxOTkwOTM3ODQiLCJxIjoiaHAgTTQ3OWZkdyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": "SuppliesMax",
+     "shop": "Newegg.com - SuppliesMax",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Recertified - HPE Color LaserJet Pro M479FDW Duplex-Wireless All-In-One Multifunction Color Laser Printer-Toner Value Bundle Pack (HPEW1A80A#BGJ_TONER",
+     "url": "https://www.newegg.com/hp-w1a80a-color-laserjet/p/1EE-0005-014J6?item=9SIAM5EM5S2007&utm_source=google&utm_medium=organic+shopping&utm_campaign=knc-googleadwords-_-printer%20-%20laser%20printers-_-hp-_-9SIAM5EM5S2007&source=region&negg_topt=0&srsltid=AYCX9vI7juqFIIt6DyLS7q0OVqUhR8jSnmAV_lr-R7grxeZ2dUYn2eZb3QY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSNAL2kqhVj6pp4uUzzVv9z8vlhbD3FRNcubHxC3DRxrmG9hafGFaZ7Bn4gJhRKuqhFPKl_oJ_UpjRCmACiWd7Q_wyXMFA7-vXQWM4a49Iips2aGJwE82kp",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1019.99,
+      "currency": "USD",
+      "text": "$1,019.99"
+     },
+     "product_id": "g_eyJpZCI6IjExODU2ODc0NjI0MjgwOTg1NTA1IiwicSI6ImhwIE00NzlmZHciLCJjIjoiVVMifQ",
+     "rating": 4.4,
+     "review_count": 335,
+     "seller": null,
+     "shop": "The Printer Depot",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HP Color LaserJet Pro M479FDW Remanufactured W1A80A | 28ppm Color MFP Printer + 100% Reman 414A Toner / 30 Day Warranty (Included)",
+     "url": "https://www.theprinterdepo.com/products/hp-laserjet-pro-m479fdw-remanufactured-w1a80a?variant=40863754747950&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJ5UHODHBv42R_FFnw8FtQKxxOT-4gM2ExoemSgMSTqYXR5KMa4Qv0"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSy5RK8CZr08ESp3Bt9YYO22tqGSyPAVE74naQSWryvLjAPiV-ZzmPQeZ5zrLnD5MzwGO7coRXPBJfk0HCRZJb6IIKcAcmorkhQ-CiGWHX3",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 595,
+      "currency": "USD",
+      "text": "$595.00"
+     },
+     "product_id": "g_eyJpZCI6IjEzMjg4OTkyODg3MDk0MjIxMjAwIiwicSI6ImhwIE00NzlmZHciLCJjIjoiVVMifQ",
+     "rating": 4.5,
+     "review_count": 1500,
+     "seller": null,
+     "shop": "CopyFaxes",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HP Color LaserJet Pro M479fdw Multifunction Printer",
+     "url": "https://copyfaxes.com/products/hp-m479fdw-laserjet-pro-color-multifunction-printer-reconditioned?srsltid=AYCX9vJCo5BiP4urK5geUf7g2aCkEVXwwnKl29RyqPx6Nl_tC0XoqTgQbq0"
+    }
+   ],
+   "lane": "A",
+   "model": "M479fdw",
+   "model_col": "M479fdw",
+   "own_price": 549.0,
+   "own_total": 549.0,
+   "qty": 1.0,
+   "query": "hp M479fdw",
+   "rcv": 920.2,
+   "rcv_each": 920.2,
+   "reason": "brand 'hp' with model 'M479fdw'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/7156neUMypL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": null,
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdSUUI1V0pX",
+      "rating": 4.4,
+      "review_count": 3900,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Color LaserJet Pro Multifunction M479fdw Wireless Laser Printer with One-Year, Next-Business Day, Onsite Warranty (W1A80A), White",
+      "url": "https://www.amazon.com/dp/B07RQB5WJW"
+     },
+     "why": "no price returned"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/41PyLnAZPkL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": null,
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERXVFFSTTdK",
+      "rating": 5,
+      "review_count": 1,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Color Pro Multifunction M479fdw Wireless Laser Printer (New)",
+      "url": "https://www.amazon.com/dp/B0DWTQRM7J"
+     },
+     "why": "no price returned"
+    }
+   ],
+   "room": "Office",
+   "row_no": 20,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 263.2,
+   "age_raw": 6,
+   "age_years": 6.0,
+   "as_of": "2026-12-03T04:35:15Z",
+   "band": {
+    "basis": "herman miller is a premium maker with no listing of its own, placed at the 75th percentile of 14 real comparables (beside OdinLake Official, FlexiSpot.com, west elm)",
+    "high": 697.0,
+    "low": 179.99,
+    "mid": 658.0,
+    "n": 14,
+    "prices": [
+     179.99,
+     199.99,
+     225.0,
+     279.2,
+     289.0,
+     299.99,
+     299.99,
+     329.0,
+     429.99,
+     549.0,
+     658.0,
+     660.0,
+     669.99,
+     697.0
+    ]
+   },
+   "basis": "like-kind: herman miller is a premium maker with no listing of its own, placed at the 75th percentile of 14 real comparables (beside OdinLake Official, FlexiSpot.com, west elm), 14 comparables",
+   "brand": "herman miller",
+   "brand_check": "none of 14 results carry 'herman miller'",
+   "brand_col": "Herman Miller",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "6 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.6,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Desk chair ergonomic",
+   "kept": [],
+   "lane": "A",
+   "model": "Aeron",
+   "model_col": "Aeron",
+   "own_price": 1495.0,
+   "own_total": 1495.0,
+   "qty": 1.0,
+   "query": "herman miller Aeron",
+   "rcv": 658.0,
+   "rcv_each": 658.0,
+   "reason": "brand 'herman miller' with model 'Aeron'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 499,
+       "currency": "USD",
+       "text": "$499"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 329,
+       "currency": "USD",
+       "text": "$329.00"
+      },
+      "product_id": "g_eyJpZCI6IjY3OTIyNzA2Mzk3NDc0NjgwOTAiLCJxIjoiaGVybWFuIG1pbGxlciBBZXJvbiIsImMiOiJVUyJ9",
+      "rating": 4.4,
+      "review_count": 1,
+      "seller": null,
+      "shop": "OdinLake Official",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "OdinLake Ergonomic Office Chair for Long Hours with Auto Lumbar Support",
+      "url": "https://www.odinlake.com/products/l3-flexbreath-ergonomic-chair?srsltid=AYCX9vIA6E2cM4ilz3tWMaGhcqGMbdgTWDbk-rkzBagWjOfCX2p4pO0iWNw"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 820,
+       "currency": "USD",
+       "text": "$820"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 669.99,
+       "currency": "USD",
+       "text": "$669.99"
+      },
+      "product_id": "g_eyJpZCI6IjEwNTAxMjYyMzg1MTk2Nzk5MTA1IiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": 3.8,
+      "review_count": 287,
+      "seller": null,
+      "shop": "FlexiSpot.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "FlexiSpot C7 Morpher Best Ergonomic Chair Office Chair for Long Hours Support Office Chair for Back",
+      "url": "https://www.flexispot.com/flexispot-premium-back-support-ergo-chair-c7-morpher?value=c7mobm1&srsltid=AYCX9vJkEfPYlXA6htbjkbFenGz6LSu1hbjSOUzbuD1uBezTcEkn9Km7meo"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 550,
+       "currency": "USD",
+       "text": "$550"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 429.99,
+       "currency": "USD",
+       "text": "$429.99"
+      },
+      "product_id": "g_eyJpZCI6IjE0Nzk4NTgxMzE3MTA4MDQ2MDI3IiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": 5,
+      "review_count": 881,
+      "seller": null,
+      "shop": "FlexiSpot.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "FlexiSpot C7 Max Best Ergonomic Office Chair Back Chair With Adjustable 5D Armrests Lumbar",
+      "url": "https://www.flexispot.com/flexispot-professional-ergonomic-office-chair-c7m?value=c7mbfoamft&srsltid=AYCX9vK-ezzH1iwAiOBTBa3yDobgm0AkcPESru_rhcqEen-eWLLKZc5zyLM"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 430,
+       "currency": "USD",
+       "text": "$430"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 299.99,
+       "currency": "USD",
+       "text": "$299.99"
+      },
+      "product_id": "g_eyJpZCI6Ijk5MDg3NDUwMDYxNzUxMzc1ODEiLCJxIjoiaGVybWFuIG1pbGxlciBBZXJvbiIsImMiOiJVUyJ9",
+      "rating": 2.9,
+      "review_count": 639,
+      "seller": null,
+      "shop": "FlexiSpot.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "FlexiSpot C7 Best Ergonomic Office Chair for Back Pain Self-Adaptive & Adjustable Lumbar Support Perfect for Long Time Sitting Comfort",
+      "url": "https://www.flexispot.com/flexispot-best-ergonomic-office-chair-c7?value=c7wbfft&srsltid=AYCX9vLCCaBBG9HHmhPbzi9lTp9Lh54fecfv_QR374buYPArDUV0GKPZQe4"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 260,
+       "currency": "USD",
+       "text": "$260"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 179.99,
+       "currency": "USD",
+       "text": "$179.99"
+      },
+      "product_id": "g_eyJpZCI6IjkxOTg3ODI5NzIzNTEzNjc2OTciLCJxIjoiaGVybWFuIG1pbGxlciBBZXJvbiIsImMiOiJVUyJ9",
+      "rating": 4.3,
+      "review_count": 191,
+      "seller": null,
+      "shop": "Sunaofe",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Resistance Series Chair Support",
+      "url": "https://sunaofe.com/series/resistance?srsltid=AYCX9vKlLMlSV5xq5xnbMojfGdi76Keb3So8l-dCvtgihqRJeqln1n9QlCA"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 430,
+       "currency": "USD",
+       "text": "$430"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 299.99,
+       "currency": "USD",
+       "text": "$299.99"
+      },
+      "product_id": "g_eyJpZCI6IjcxNzY5NzAxNDE0OTI5Nzc1NTIiLCJxIjoiaGVybWFuIG1pbGxlciBBZXJvbiIsImMiOiJVUyJ9",
+      "rating": 3.1,
+      "review_count": 438,
+      "seller": null,
+      "shop": "FlexiSpot.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "FlexiSpot C7 Best Desk Chair for Lower Back Pain Best Desk Chairs with Adjustable 4D Headrest & Lumbar Support & 3D Armrest Perfect for Tall People",
+      "url": "https://www.flexispot.com/flexispot-best-ergonomic-office-chair-c7?value=c7g&srsltid=AYCX9vIQb7lOsNb9eKpGwkOpiUS7qhldZvmIyjkNZgWcvKswREz3eb3hz-s"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": true,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 225,
+       "currency": "USD",
+       "text": "$225.00"
+      },
+      "product_id": "g_eyJpZCI6IjE2MzQ2NTk2MDExNzcxMzgzNDAwIiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": null,
+      "review_count": null,
+      "seller": "Office Furniture Warehouse",
+      "shop": "Walmart - Office Furniture Warehouse",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "OFW Boss LeatherPlus Executive Chair Black | Commercial-Grade Office Chair with Chrome Base, Tilt Tension, and Pneumatic Height Adjustment",
+      "url": "https://www.walmart.com/ip/10101-Leather-Executive-Chair/16370209081?wmlspartner=wlpa&selectedSellerId=102832829&veh=seo_fpl&cn=google"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 549,
+       "currency": "USD",
+       "text": "$549.00"
+      },
+      "product_id": "g_eyJpZCI6IjE0MjAwNDY2NTA4MTI0MzUwNjIzIiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "west elm",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "West Elm Ronan Office Chair Leather",
+      "url": "https://www.westelm.com/products/ronan-office-chair-h13366/?catalogId=71&sku=13779210&cm_ven=FreePLA&cm_cat=Google&cm_pla=Furniture%20%3E%20Desk%20Chairs"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRFaXs7eZ3qzKUUTjCa-NMAQfvTd8YblMMFnKK5cs-WpZo2tWe4api7d6855DH6gq5x2kYlYNZf571g-ZZxpgj6_66e3W5W5t5W_MctvQ",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 289,
+       "currency": "USD",
+       "text": "$289.00"
+      },
+      "product_id": "g_eyJpZCI6IjEyODg4MTkwNzU0MDMwMjEyMyIsInEiOiJoZXJtYW4gbWlsbGVyIEFlcm9uIiwiYyI6IlVTIn0",
+      "rating": 5,
+      "review_count": 59,
+      "seller": null,
+      "shop": "Lowe's",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Flash Furniture High Back Black Executive Swivel Office Chair Frame",
+      "url": "https://www.lowes.com/pd/Flash-Furniture-Whitney-Brown-Leathersoft-Black-Frame-Contemporary-Adjustable-Height-Swivel-Faux-Leather-Executive-Chair/5015588005?user=shopping&feed=yes&srsltid=AYCX9vJrBBwL0QASNgdiZloVndlZQWgZPybSXzxzTHy0XZ3B8DSTDCh6QgQ"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": null,
+      "marketplace": false,
+      "original_price": {
+       "amount": 349,
+       "currency": "USD",
+       "text": "$349"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 279.2,
+       "currency": "USD",
+       "text": "$279.20"
+      },
+      "product_id": "g_eyJpZCI6IjEwMTEwNTYyOTkzNjk4NjcwMzA4IiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": 5,
+      "review_count": 490,
+      "seller": null,
+      "shop": "Branch",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Branch Softside Chair Upholstery",
+      "url": "https://www.branchfurniture.com/products/softside-chair?variant=40407589421091&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJ55AJ_IAEsT7guesra3QlJIxB4nZaQD_cbGl5Fb1buVyd9Y3llqXI"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSYVyoxGf1hs6tiqlRCpEFkulq_JaUmm6qvrz9O93AXfh_U8j7xAa0U5zJdw278-Q0N_11c5jKfTIVIyZE-oQh3K36_FJcUQktkEB47EQ",
+      "marketplace": true,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 658,
+       "currency": "USD",
+       "text": "$658.00"
+      },
+      "product_id": "g_eyJpZCI6IjE2Njc2NzUzNDYzMjMyNTE2MTAzIiwicSI6Imhlcm1hbiBtaWxsZXIgQWVyb24iLCJjIjoiVVMifQ",
+      "rating": 1,
+      "review_count": 33,
+      "seller": "bisoncommerce",
+      "shop": "eBay - bisoncommerce",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Parker Living Leather Desk Chair",
+      "url": "https://www.ebay.com/itm/177790286554?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AYCX9vI9L5mCL-Zc7nZsneUfXS3HnI7XeMFDTe5cT_UlvzFYV0opJiHguKw"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRc9QXegh3xeXhDOXiA699yQ9YmSXC_Rwx-HmgQ9zggqKNWJhHRLZDVEGWjFNCuX2Yd5R70S9c9UoLNwLMbliqGF7EO2vft",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 199.99,
+       "currency": "USD",
+       "text": "$199.99"
+      },
+      "product_id": "g_eyJpZCI6IjUzMTY1MTA1NDA0MDk1NTMwMzMiLCJxIjoiaGVybWFuIG1pbGxlciBBZXJvbiIsImMiOiJVUyJ9",
+      "rating": 3.8,
+      "review_count": 2500,
+      "seller": null,
+      "shop": "Office Depot",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Realspace Treswell Bonded Leather High-Back Executive Chair",
+      "url": "https://www.officedepot.com/a/products/8638586/Realspace-Treswell-Bonded-Leather-High-Back/?utm_source=google&utm_medium=sag&srsltid=AYCX9vL2NFg3QT2yGuIeLMcqX4ggi7qh2Itwu1NyX4rHDQ1rSCz7uTFWDWE&region_id=001214"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71ijzrsAAPL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 697,
+       "currency": "USD",
+       "text": "$697.00"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDc0MktWN1pS",
+      "rating": 3.8,
+      "review_count": 298,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Classic Aeron Chair-Aluminum, Size B",
+      "url": "https://www.amazon.com/dp/B0742KV7ZR"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71kUgfzVNVL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 660,
+       "currency": "USD",
+       "text": "$660.00"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDE0VjhUU08w",
+      "rating": 4.4,
+      "review_count": 9,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Classic Aeron Task Chair: Highly Adj w/Lumbar Pad - Tilit Limiter w/Seat Angle Adj - Fully Adj Vinyl Arms - Carpet Casters",
+      "url": "https://www.amazon.com/dp/B014V8TSO0"
+     },
+     "why": "brand not confirmed (asked for herman miller)"
+    }
+   ],
+   "room": "Office",
+   "row_no": 21,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 575.984,
+   "age_raw": 2,
+   "age_years": 2.0,
+   "as_of": "2026-12-03T04:34:56Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 1549.99,
+    "low": 274.5,
+    "mid": 359.99,
+    "n": 9,
+    "prices": [
+     274.5,
+     310.0,
+     349.99,
+     349.99,
+     359.99,
+     479.99,
+     659.0,
+     864.61,
+     1549.99
+    ]
+   },
+   "basis": "like-kind: median of comparables, 9 comparables",
+   "brand": "dell",
+   "brand_check": "9 of 11 results carry 'dell'",
+   "brand_col": "Dell",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "2 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.2,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Monitor 27 inch 4K",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQmnKJ4iYBtpz1_M56bwbuvpNxTaNxI-VrQHaibP4BVlYPTFu3zPo5rpK7XmX_o9wVCtXNvasq-DH7ZBZopIaFyRDgUsXthXv5PlbQLzKk",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 479.99,
+      "currency": "USD",
+      "text": "$479.99"
+     },
+     "product_id": "g_eyJpZCI6IjE3MzE3MTk3MTAyODgwOTEyMTg0IiwicSI6ImRlbGwgVTI3MjNRRSIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Bstock.net",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell UltraSharp U2723QE 27\" USB-C LED LCD Monitor (4K)",
+     "url": "https://bstock.net/products/dell-ultrasharp-u2723qe-27-usb-c-led-lcd-monitor-4k-1?srsltid=AYCX9vKZ55nvud4oHq7KiBxsCZXEyV56cqdJGnVMQbLBqxLGzGlzPufZAMY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQvZFG-smYl754KeqptU7cEyCTtomM55rHLdiVJOMadEPxjd8Kj7eWTmIv1Rxnm1xwIkDTmcH5HL69z2XSdi_iEL0FASab3-N3BbapqRGw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1063,
+      "currency": "USD",
+      "text": "$1,063"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 864.61,
+      "currency": "USD",
+      "text": "$864.61"
+     },
+     "product_id": "g_eyJpZCI6IjM4NTU0NjAxNTU0NDk5Nzk4NjciLCJxIjoiZGVsbCBVMjcyM1FFIiwiYyI6IlVTIn0",
+     "rating": 3.9,
+     "review_count": 42,
+     "seller": null,
+     "shop": "serverblink.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell U2723QE UltraSharp 4K Monitor",
+     "url": "http://www.serverblink.com/210-bdpf-dell-ultrasharp-u2723qe-27-class-4k-uhd-lcd-monitor/?srsltid=AYCX9vL1cjwuC75vvMgN6fdAA41R5HrTAihuHhDKAa8Sfop2o-tl0wwujH0"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS6yj-nAIdzGFw2KceMilvrLOjQt4cihoecwBXgntJLO1661zzgCOjY67NmeMq-OS9_pXHxubmF-2sby9lYk8MXnCfZtJL2GFmBYjkWa6I",
+     "marketplace": false,
+     "original_price": {
+      "amount": 729,
+      "currency": "USD",
+      "text": "$729"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 659,
+      "currency": "USD",
+      "text": "$659.00"
+     },
+     "product_id": "g_eyJpZCI6IjE1OTUwOTY5MzA3NTI0NTEzNTI4IiwicSI6ImRlbGwgVTI3MjNRRSIsImMiOiJVUyJ9",
+     "rating": 5,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Aventis Systems",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell U2723QE UltraSharp 27\" 4K USB-C Hub Monitor - Premium U Series Advanced Display",
+     "url": "https://www.aventissystems.com/dell-u2723qe-ultrasharp-27-4k-usb-c-hub-monitor-premium-u-series-advanced-display?sku=MTRDL1006&srsltid=AYCX9vJLs_n0_0LHKhzu2iviltnul2Yn8VfNz0SbV0kq_dTp_Umawhwx0sU"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSkwIhd7PlBEuGUQ1L-BMPezuJXpawxA1oxFaZaLKVC7rnTdZ36YQx2S19HzldbFjq9o-F_VTgo6nv-u93Ac-33fHyo2TdV6Z_RF32O-V3JwgeL5gZ2-ukt0pVS",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1549.99,
+      "currency": "USD",
+      "text": "$1,549.99"
+     },
+     "product_id": "g_eyJpZCI6IjE2NzExODIyNzY4NTg3MjczNTMwIiwicSI6ImRlbGwgVTI3MjNRRSIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": "swingcomputers",
+     "shop": "eBay - swingcomputers",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell 27-inch Monitor 3840 X 2160 Lcd Ultrasharp U2723qe",
+     "url": "https://www.ebay.com/itm/298726268211?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AYCX9vLCTLAAsluSpakiErPf04Av2vNWhF-i5aS-IWZMfBC8PaZQ-DPmu30"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTsWzSjtGu1zOS8Sj3e2adj7EpMVed-MJrHWGxOe02M2POH_4z7y7ihrHn5BveJWhYSHl-WXhVhPx_WtFWqpwp_AqZkPFDxratBTn_bPc4",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 310,
+      "currency": "USD",
+      "text": "$310.00"
+     },
+     "product_id": "g_eyJpZCI6Ijc1OTkxOTQzMzMwNTg0NzA1MTYiLCJxIjoiZGVsbCBVMjcyM1FFIiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 2,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell UltraSharp 27.0-inch U2723QE 4K USB-C Monitor | Tech to School",
+     "url": "https://www.ebay.com/itm/137882677452?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTW7s6DHEEmGqTuQHlfV9fP-bCYn_MecUZl_KJ57AbMnGNSK8AdrwTZCP5sDIpJ1QvynwenPBL3x4VYkpd1v4v6LwV_W3cyR5gJ-d8QUaixT2up4Xgf-Kd3",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349.99,
+      "currency": "USD",
+      "text": "$349.99"
+     },
+     "product_id": "g_eyJpZCI6IjQxNzM0MDY2MzQ4ODQzNTg5NTAiLCJxIjoiZGVsbCBVMjcyM1FFIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell Ultrasharp U2723qe 27\" 4k Uhd Ips Led Monitor 3",
+     "url": "https://www.ebay.com/itm/407354208501?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTApzgdnP8xuman8w-Y7NeLjQqlrcY-WGskXMveasXGs9Wmondvq8jZ3GC6yiqaX_EX3AjvRmh0i2Gna2Dc0lN7fCT-2eBc3p80j_a2YfCAmFC3zm2r1V2Q",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349.99,
+      "currency": "USD",
+      "text": "$349.99"
+     },
+     "product_id": "g_eyJpZCI6IjM4OTE0MzIxMDIxNzg1NDA4MjQiLCJxIjoiZGVsbCBVMjcyM1FFIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "eBay",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell Ultrasharp U2723qe 27\" 4k Uhd Ips Led Monitor 2",
+     "url": "https://www.ebay.com/itm/407354208521?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTxAyaat-PqHE6deTmQ8d7ist7fZvevyAz04OntmMG77WjUCCBHxqwOKnlWNpAvDcb8lIgBdmVwDnfyuZNn4K2GL9Y-yv1_CUHtn69C_2qGLXog-uJ7st1oag",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 359.99,
+      "currency": "USD",
+      "text": "$359.99"
+     },
+     "product_id": "g_eyJpZCI6Ijk4ODE0MzYzMTQ2NTcxNDQ3NjUiLCJxIjoiZGVsbCBVMjcyM1FFIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "PayMore Pooler",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell 27\" U2723QE 4K Lcd Ips Business Monitor with Dell Slim Sound Bar",
+     "url": "https://poolerga.paymore.com/products/dell-27-u2723qe-4k-lcd-ips-business-monitor-with-dell-slim-sound-bar-1781126761218-iypu5w97w?store_code=GA02&srsltid=AYCX9vLyo1E0F4QlNbw0hHJBGlMeoO0pXn4AdRuT4HaIlM48DnAz2SYX81g"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ6jtp2zU4b5TEVBvfhUR7PM1Aul2q-c7-fc2Aq8ukeTy1mhzYPUb3oOnXaiOpzaMo6gIGtwWBc7vA8A4PLpjI8fcOso-AmT1F21K7GQrU",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 274.5,
+      "currency": "USD",
+      "text": "$274.50"
+     },
+     "product_id": "g_eyJpZCI6IjE4MDQwMjg2NjQ0MzYzNjk2MjUyIiwicSI6ImRlbGwgVTI3MjNRRSIsImMiOiJVUyJ9",
+     "rating": 5,
+     "review_count": 11,
+     "seller": "greenteksolutions-d",
+     "shop": "eBay - greenteksolutions-d",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dell 4K hub monitor no bright spot replacement height DisplayHDR U2723QE-A 27-inch USB-C",
+     "url": "https://www.ebay.com/itm/188827825002?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AYCX9vKn1Q2zp3jmkThFI-uHS-B2-810NTTL_Ms-AKSQ1DXgy0cAGcYD7eU"
+    }
+   ],
+   "lane": "A",
+   "model": "U2723QE",
+   "model_col": "U2723QE",
+   "own_price": 579.0,
+   "own_total": 1158.0,
+   "qty": 2.0,
+   "query": "dell U2723QE",
+   "rcv": 719.98,
+   "rcv_each": 359.99,
+   "reason": "brand 'dell' with model 'U2723QE'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/A1Iqr2v1SIL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 679,
+       "currency": "USD",
+       "text": "$679.00"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJYUVgyQkc0",
+      "rating": 4.6,
+      "review_count": 46,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "UltraSharp U2723QE - LED Monitor - 27-3840 x 2160 4K :: U2723QE (Monitors > Monitors)",
+      "url": "https://www.amazon.com/dp/B0BXQX2BG4"
+     },
+     "why": "different brand (asked for dell)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/A1Iqr2v1SIL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 699,
+       "currency": "USD",
+       "text": "$699.00"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlUUVpQOUNM",
+      "rating": 4.4,
+      "review_count": 1000,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "UltraSharp U2723QE 27\" 4K UHD WLED LCD Monitor - 16:9 - Black, Silver",
+      "url": "https://www.amazon.com/dp/B09TQZP9CL"
+     },
+     "why": "different brand (asked for dell)"
+    }
+   ],
+   "room": "Office",
+   "row_no": 22,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "27 inch",
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 133.6175,
+   "age_raw": 5,
+   "age_years": 5.0,
+   "as_of": "2026-12-03T04:35:12Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 581.39,
+    "low": 67.88,
+    "mid": 267.235,
+    "n": 4,
+    "prices": [
+     67.88,
+     243.56,
+     290.91,
+     581.39
+    ]
+   },
+   "basis": "like-kind: median of comparables, 4 comparables",
+   "brand": "dewalt",
+   "brand_check": "6 of 9 results carry 'dewalt'",
+   "brand_col": "DeWalt",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.5,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Cordless drill kit",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQZarHFZIXaYYHIvYove8d313NslRdNEXU6Wzy60bS6BXbxrwNjkMkH4HAFXvCXNd49DnNYag9e2reWcEs2i5u95NP4f5Tv",
+     "marketplace": false,
+     "original_price": {
+      "amount": 289,
+      "currency": "USD",
+      "text": "$289"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 243.56,
+      "currency": "USD",
+      "text": "$243.56"
+     },
+     "product_id": "g_eyJpZCI6IjEzNzk1ODI0MzAyNTk0MDAxNzkyIiwicSI6ImRld2FsdCBEQ0Q3OTFEMiIsImMiOiJVUyJ9",
+     "rating": 4.8,
+     "review_count": 661,
+     "seller": null,
+     "shop": "Grooves-Inc.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "DeWalt Dcd791d2-qw 18v/2/0 Bl One",
+     "url": "https://www.grooves-inc.com/dewalt-dcd791d2-18v-bohrschrauber-dewalt-hardware-electronic-pZZa1-2097885314.html?currency=USD&language=en&_z=us&srsltid=AYCX9vIqpjqO0V7Fs6UAeJZfT3B7B75v1WNqA5EAamYb2GZmnXpVe8SlHxY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS-f_UyPXZrd1gx0s9kd1TDhpaZOEcCzrx4-DqSDlLLrxbuGPWIHNETaqEtEltO5T4fAH8_8v642Yocl2OPj2aEbl5UWo7-vCaXlSeELd2PGGhtN-YICFfs",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 290.91,
+      "currency": "USD",
+      "text": "$290.91"
+     },
+     "product_id": "g_eyJpZCI6IjQ0NjE4OTIzMjc2NzY4NTU1MDEiLCJxIjoiZGV3YWx0IERDRDc5MUQyIiwiYyI6IlVTIn0",
+     "rating": 4.6,
+     "review_count": 376,
+     "seller": null,
+     "shop": "Parts Town",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "DeWalt 20V MAX XR Li-Ion Brushless Compact Drill/Driver Kit dcd791d2",
+     "url": "https://www.partstown.com/es/p/dewalt/dwltdcd791d2"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS9CMYAsMe6WgbcOJrjSpxYuqYPpESbovgg6Fxj7r-VgalGM4XvgeMlYSRzrCgnl_LPFgxF3fuQI5HFsSrmMwNi0VufoAi1",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 581.39,
+      "currency": "USD",
+      "text": "$581.39"
+     },
+     "product_id": "g_eyJpZCI6IjEzMjkyNjIzNzM3NDA5NDk5MyIsInEiOiJkZXdhbHQgRENENzkxRDIiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "EnvMart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "DeWALT XR Brushless Cordless Drill Driver 18 V 460 W 13 mm Keyless Chuck 70 Nm Torque DCD791D2-GB",
+     "url": "https://envmart.com/145096-dewalt-xr-brushless-cordless-drill-driver-18-v-460-w-13-mm-keyless-chuck-70-nm-torque-dcd791d2-gb.html?em_country=US&SubmitCurrency=1&id_currency=2&srsltid=AYCX9vIBY8W5iP_nWvsdhUnTH-zSKd3pLGc7pqD2zWJRUoWZTrAS3eBCRxc"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/61bKMqppUrL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 67.88,
+      "currency": "USD",
+      "text": "$67.88"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJHUFoxR1ox",
+     "rating": 4.4,
+     "review_count": 39,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "N438742 Replace for Dewalt DCD791 DCD791B DCD791D2 DCD792 DCD792D2 Gear Box TRANSMISSION Gearbox",
+     "url": "https://www.amazon.com/dp/B0BGPZ1GZ1"
+    }
+   ],
+   "lane": "A",
+   "model": "DCD791D2",
+   "model_col": "DCD791D2",
+   "own_price": 199.0,
+   "own_total": 199.0,
+   "qty": 1.0,
+   "query": "dewalt DCD791D2",
+   "rcv": 267.235,
+   "rcv_each": 267.235,
+   "reason": "brand 'dewalt' with model 'DCD791D2'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ6vCD5WgxvsAOQ9aN0BRK9NV0RbFn--wxo_91ukCotTxCRG1XYHdUAMHtaoBzp_iTwc768mJTQ_rfKSPMOVcSMHprzu72I",
+      "marketplace": false,
+      "original_price": {
+       "amount": 822,
+       "currency": "USD",
+       "text": "$822"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 396.95,
+       "currency": "USD",
+       "text": "$396.95"
+      },
+      "product_id": "g_eyJpZCI6IjE0MjQ4MzQzODQyMjY0NDk0MDMyIiwicSI6ImRld2FsdCBEQ0Q3OTFEMiIsImMiOiJVUyJ9",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "VXB.com Bearings",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "DCD791D2 20V Max Brushless Drill Power Kit",
+      "url": "https://vxb.com/products/dcd791d2-20v-max-brushless-drill-with-xr-li-ion-ba?variant=48849264673003&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKikMBvgqoGT15bSxKBiRv7lniVZ9n2J7Jkk1Z6eEF1VdOPLi9z2eg"
+     },
+     "why": "different brand (asked for dewalt)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/61ycpZRxcPL._AC_UL320_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 267.24,
+       "currency": "USD",
+       "text": "$267.24"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFCVTBHRVhL",
+      "rating": 4.6,
+      "review_count": 1200,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "DCD791D2-QW-Drill Brushless Screwdriver XR 18V, 460 W, 18 V",
+      "url": "https://www.amazon.com/dp/B01BU0GEXK"
+     },
+     "why": "different brand (asked for dewalt)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0HmSUjKnH2xr5wv20GPShy9m080imbzHyvHf62wflzUV9901Wa08o_FSApzeYEGI08B6F6b9lkz9riW4hDCbz8E3uY1xcqg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": true,
+      "price": {
+       "amount": 368.12,
+       "currency": "USD",
+       "text": "$368.12"
+      },
+      "product_id": "g_eyJpZCI6IjY5ODk1Mjg4NDYwODk0NTc1MTEiLCJxIjoiZGV3YWx0IERDRDc5MUQyIiwiYyI6IlVTIn0",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "EnrgTech",
+      "shop_country": "GB",
+      "sponsored": false,
+      "title": "Dewalt DCD791D2-GB, Keyless 18V, 2Ah Li-ion Cordless Drill | DCD791D2-GB | ET17546661",
+      "url": "https://www.enrgtech.co.uk/product/drills/ET17546661/DCD791D2-GB?srsltid=AYCX9vLO5QbpBm25y11BLj8Z-zQUw08eb6aQKYAledK4cZfcWGbQ1J8Drsk"
+     },
+     "why": "shop outside the claim's country (GB)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSt4D_qE1yvKK9RY4HOjfexqHsp7qOBDdD1tSaev_cbcg7Y0vF1qhAuWuXf-6zEBfchYjmr27OqW0gp3fd0-JbSXwGz506wrQ",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": true,
+      "price": {
+       "amount": 1284.76,
+       "currency": "USD",
+       "text": "$1,284.76"
+      },
+      "product_id": "g_eyJpZCI6IjU2MzYxMTc2NTY5NDcxNDUxMjkiLCJxIjoiZGV3YWx0IERDRDc5MUQyIiwiYyI6IlVTIn0",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "desertcart.co.za",
+      "shop_country": "ZA",
+      "sponsored": false,
+      "title": "Brushless Compact Drill Driver Kit, Yellow/Black, Dcd791D2-Gb",
+      "url": "https://www.desertcart.co.za/products/250234222-brushless-compact-drill-driver-kit-yellow-black-dcd791d2-gb"
+     },
+     "why": "shop outside the claim's country (ZA)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQZxsWwSYcAMf_LHLljs5hnpnisuRFdIyUd5ogfnveY6KWabnbzlTEwS1NBZcMbUN66kz9L8Bw780QsjgSVQi02YUhbPw3l8A",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": true,
+      "price": {
+       "amount": 354.43,
+       "currency": "USD",
+       "text": "$354.43"
+      },
+      "product_id": "g_eyJpZCI6Ijk3NDU4NTgzODMxNzY0MDkzMDciLCJxIjoiZGV3YWx0IERDRDc5MUQyIiwiYyI6IlVTIn0",
+      "rating": null,
+      "review_count": null,
+      "seller": null,
+      "shop": "EnrgTech",
+      "shop_country": "GB",
+      "sponsored": false,
+      "title": "DeWALT XR Keyless 18V Cordless Drill Driver Li-Ion, Euro Plug | DCD791D2-QW | ET28293693",
+      "url": "https://www.enrgtech.co.uk/product/drills/ET28293693/DCD791D2-QW?srsltid=AYCX9vIQokMr1m0fNDvj6LbgBOMJMgDdUlPsp7jzVA6WMgZgGqSWkAH5qvk"
+     },
+     "why": "shop outside the claim's country (GB)"
+    }
+   ],
+   "room": "Garage",
+   "row_no": 23,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 101.4,
+   "age_raw": 4,
+   "age_years": 4.0,
+   "as_of": "2026-12-03T04:35:13Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 249.0,
+    "low": 19.97,
+    "mid": 169.0,
+    "n": 13,
+    "prices": [
+     19.97,
+     39.97,
+     94.7,
+     110.28,
+     147.81,
+     157.76,
+     169.0,
+     169.0,
+     179.99,
+     190.0,
+     193.97,
+     199.0,
+     249.0
+    ]
+   },
+   "basis": "like-kind: median of comparables, 13 comparables",
+   "brand": "sun joe",
+   "brand_check": "13 of 15 results carry 'sun joe'",
+   "brand_col": "Sun Joe",
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "4 of a 10-year useful life (other), ProofPrice default table",
+   "dep_fraction": 0.4,
+   "desc": null,
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Pressure washer electric",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTqfPYptDNv9vC9e2mf7lYPCeivNRlflz_DwYo7xZ134Z913_jD_ysdPa16FSFMfLaWZphbDTI0bsw-lFQKs-ikeM8mbMpdm_z8S6NH_YVosGfek3RuZMn-",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 169,
+      "currency": "USD",
+      "text": "$169.00"
+     },
+     "product_id": "g_eyJpZCI6IjE1NDAzMTAzOTI5OTI5MjgzNDc1IiwicSI6InN1biBqb2UgU1BYMzAwMCIsImMiOiJVUyJ9",
+     "rating": 4.5,
+     "review_count": 6800,
+     "seller": null,
+     "shop": "Walmart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe 2030 PSI Electric Pressure Washer spx3000",
+     "url": "https://www.walmart.com/ip/Pressure-Joe-2030-PSI-1-76-GPM-14-5-AMP-Electric-Pressure-Washer-SPX3000/31692710?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQXHGuQerBLVe2qLUPWH7XsfAQtPgKYcd2n7NE-hFo2SNB16CTR4EOVu89lJ_dqCxQb_869kc6SOb_0-rKbopRZtd02xE99EfROtfFA7r8",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 169,
+      "currency": "USD",
+      "text": "$169.00"
+     },
+     "product_id": "g_eyJpZCI6IjExMDEwMDA2NTA2MzAyNTUzNzUwIiwicSI6InN1biBqb2UgU1BYMzAwMCIsImMiOiJVUyJ9",
+     "rating": 4.5,
+     "review_count": 6800,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe Pressure Joe 2030 PSI 1.76 GPM 14.5-AMP Electric Pressure Washer - SPX3000",
+     "url": "https://www.bestbuy.com/product/sun-joe-2030-psi-pwma-rated-electric-pressure-washer-black/J3QYZ6P3VL/sku/11333028?ref=212&loc=marketplace"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRmfojuQO5M56X0RgjVYPrMRtHsO_6hlbT2UpE4566it0XJHWfaCtt2HGsvQGD4xzLFoNuJQB1QuEH27l1Y6oaku7vARPmbm0M_GKlQbpI",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 94.7,
+      "currency": "USD",
+      "text": "$94.70"
+     },
+     "product_id": "g_eyJpZCI6IjIwMzAyODczMDc1MjcyNDIxNzQiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Wiitlwoods",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000 2030 PSI Electric Pressure Washer Red",
+     "url": "https://www.littlewoods.com/jolie-moi-floral-print-mesh-maxi-dress-blue/1601354400.prd?variant=sun-joe-spx3000-2030-psi-electric-pressure-washer-red"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR9SS6LaJu9DEi9pVOZp17EfPQ1hYh3NlAArcLIEM0xEP6r9x85HdRZMndOj97Rs1zJavLtqzOYYzRPQUavSrtC3O7A1AiWv-GmJwsNqV3yocWdMnjAO-EZ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 147.81,
+      "currency": "USD",
+      "text": "$147.81"
+     },
+     "product_id": "g_eyJpZCI6IjU1Mzc5NzEwMjU5NzI5NTA4ODkiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": 4.7,
+     "review_count": 1500,
+     "seller": null,
+     "shop": "Arbor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe spx3000 2030 PSI Electric Pressure Washer",
+     "url": "https://superarbor.io/products/304844902-sun-joe-2030-max-psi-1-76-gpm-14-5-amp-electric-pressure-washer-blue?srsltid=AYCX9vKmixB71-TiJhvIBBcZKoK_94Unw7pPwL_6lCnXqzXJyJxNkhXbwmY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSSMi-vQ0_q7SGfZRzqW9aKUvmNmiu1nSkhxLJpeqH1xFqXvc1fswxlrPCXJkWplueKHPPu5Z8_r4dOY8TUfR0wWxbo9XJlOc9Pqs8EXv-mX2401ya1rE4O",
+     "marketplace": false,
+     "original_price": {
+      "amount": 258,
+      "currency": "USD",
+      "text": "Usually $258"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 157.76,
+      "currency": "USD",
+      "text": "$157.76"
+     },
+     "product_id": "g_eyJpZCI6IjI4NjAwOTQ0NDE2Nzk2MjA4MzAiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": 3.3,
+     "review_count": 3,
+     "seller": null,
+     "shop": "Arbor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000 2030 PSI 1.76 GPM 14.5-Amp Electric Pressure Washer",
+     "url": "https://superarbor.io/products/304467446-sun-joe-2030-psi-1-76-gpm-14-5-amp-electric-pressure-washer?srsltid=AYCX9vLIYM3vTW31pvCL7PznrcEvQycQGq4rqCJa0WfRgD96aXPhCCnEZ44"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTOXgejrZ60cGWCCbPnr_mNia3WAs7ZN1OQ-QP58FBAwrbAYHWWFhtxhlu-r8x5hc3MflM-kTWt5CucerfCQ1XK-Cg9-L14qNdOcH_XGOko3nm-0oCCYYlxVA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 110.28,
+      "currency": "USD",
+      "text": "$110.28"
+     },
+     "product_id": "g_eyJpZCI6IjkwOTI2ODcwOTY1ODM3NjA2OTgiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "littlewoods.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000-XT1 XTREAM Electric Pressure Washer, 2200 PSI, 1.1 GPM, 14.9 Amp",
+     "url": "https://www.littlewoods.com/monsoon-womens-checked-midi-a-line-skirt-cream/1601356001.prd?variant=sun-joe-spx3000-xt1-xtream-electric-pressure-washer-2200-psi-1-1-gpm-14-9-amp"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSOpWL1bZxTorI6npcJKFlEuEuUt6XaqtDb_9Moz4jDxytT7DAIQTiu2DkPqdZYbTwFtu5eqPAc42u-zXQi9A_DTEOL1382w6CDus0bAcYG9o099FsQ-tM7",
+     "marketplace": false,
+     "original_price": {
+      "amount": 220,
+      "currency": "USD",
+      "text": "$220"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 190,
+      "currency": "USD",
+      "text": "$190.00"
+     },
+     "product_id": "g_eyJpZCI6Ijg1OTAwODc5OTc3Njc2NTcxNzEiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": 3.3,
+     "review_count": 3,
+     "seller": null,
+     "shop": "Camping World",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000 Electric Pressure Washer Bundle in Green – 1450 PSI, 1.24 GPM Power Washer with Foam Cannon and Detergent Tanks",
+     "url": "https://www.campingworld.com/sun-joe-spx3000-foam-cannon-starter-bundle-159345.html?srsltid=AYCX9vJXi3-12D6-1F7PXdr4GZU2YEZDtsyWL6NSjOq54O04qTnyxKBAdMI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSMBVcBb4JER5I2V2Z99pJ6dDkzU1XKs6vvmMR0vnT9MVqYgI2FEbhq4B8v0iiWOEeVpkApibrrnWCeXjaXIff7CDxSIKEf5VAMi6lE4zOf13rgcP2ZuysmVQ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 199,
+      "currency": "USD",
+      "text": "$199.00"
+     },
+     "product_id": "g_eyJpZCI6IjEzMjIwMjM3MDY2ODYxOTcyMTQxIiwicSI6InN1biBqb2UgU1BYMzAwMCIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Quill",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe Pressure Joe Electric Pressure Washer spx3000",
+     "url": "https://www.quill.com/sun-joe-pressure-joe-electric-pressure-washer-2030-psi-176-gpm-145-amp-spx3000/cbs/51666007.html?effort_code=550&sfcp=1&srsltid=AYCX9vLTz9mTZJLwLMKfkFCrl_LDkj_D3d5osE8bFpbr9a7giP6fWEU_Mw4"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSk2edwVlOOeBM26RWToTyh5y4VYxPFYTlR0gPK6FSUflwfphHpl9kLCy5su6VE0RZ6p0NWykT92dtsNysoygNO0io-0WBDhZvTlK8aQBNGYPB0IYt732BV",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 39.97,
+      "currency": "USD",
+      "text": "$39.97"
+     },
+     "product_id": "g_eyJpZCI6IjEwODA3NDYxMDAyODkwMTI0NTM3IiwicSI6InN1biBqb2UgU1BYMzAwMCIsImMiOiJVUyJ9",
+     "rating": 4.8,
+     "review_count": 11,
+     "seller": null,
+     "shop": "Snow Joe + Sun Joe",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000-31 Pressure Washer Trigger Gun",
+     "url": "https://shopjoe.com/products/sun-joe-spx3000-3001-4000-4001-pressure-washer-trigger-gun?variant=44270970896539&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vLf8UEQHWnYnvm4Zml6lOpQ4LU1PnTgZ-hYV8Gxog_TuAtkDr1YodI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRecOG7XDQ4b0U1INr2u6vJUFPDYh9c2-tg0YLwUEalb83i9ftllMEUZCtLWw5t_q-xl2BNVHrSPFtFbE18kI3EJQM2LCEWqd6sX2dXHruu",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 193.97,
+      "currency": "USD",
+      "text": "$193.97"
+     },
+     "product_id": "g_eyJpZCI6IjM5NTk4MzQ2MDUwODQ5MDY3MjQiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Target",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe Spx3000-tps + Spx3000 Electric Pressure Washer Quick-Connect Spray 5-Tip Set & Pressure Washer",
+     "url": "https://www.target.com/p/sun-joe-electric-pressure-washer-quick-connect-spray-5-tip-set-pressure-washer/-/A-1007377957?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-19&srsltid=AYCX9vJ4WbjFHfWIjNUI6ZzeLD01OTp2yA47LMVSf-dfGPZybVPbeOmkQcU"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRLJQ2OvGKPEnTFAWM4He4NvGEif-Buha859I5o4PaMqtMLbS80ujWII-FlWuCzwI5swChF514TYGAVeqWymI0o2CeoK-B3RGd5zcvrxzPFW4_pnlzqkTJA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 19.97,
+      "currency": "USD",
+      "text": "$19.97"
+     },
+     "product_id": "g_eyJpZCI6Ijk4MzIwOTQwMTM4MzMwNjY1MSIsInEiOiJzdW4gam9lIFNQWDMwMDAiLCJjIjoiVVMifQ",
+     "rating": 4.3,
+     "review_count": 3,
+     "seller": null,
+     "shop": "Snow Joe + Sun Joe",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000 Electric Pressure Washer Hardware Pack",
+     "url": "https://shopjoe.com/products/sun-joe-spx3000-electric-pressure-washer-hardware-pack?variant=44270969094299&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJXY5WNUsBNcKulW8VlbrYaWv97FrGhG9XvuG6-HKLX-pZeLgaA-Cg"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ1OjmLWYnbte7-V8yp_at8oFcmmtjr0-VJN8uGGSoUBhREb0U0wdqfa827zGHj_-5dzQoBau_WQ2mkCkKE_azTXwImDmIz7uriV3WKXezPI_I0LSlz62B4Kw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 249,
+      "currency": "USD",
+      "text": "$249.00"
+     },
+     "product_id": "g_eyJpZCI6IjQ3MTE1OTc3MTMyNzMwMDg1MTEiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": 4.2,
+     "review_count": 122,
+     "seller": null,
+     "shop": "Arbor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000-MAX Electric Pressure Washer 2800-PSI MAX",
+     "url": "https://superarbor.io/products/311703163-sun-joe-2800-max-psi-1-3-gpm-14-5-amp-electric-pressure-washer?srsltid=AYCX9vLfIDlYDiYDl-CffFApFO__s_phepAAvo9RWErz8F_R5SedKSwJ9XU"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTA2cyfAXjej-q8XlpMASLgKvTjOun2Lte6Hr0v6xAD5fYsgiODrkQ9LfwNN-wHUW82I7g4fdcXhuPWlQ_iz1t_Ey5xyEKHUIZ_Sc4vavo",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 179.99,
+      "currency": "USD",
+      "text": "$179.99"
+     },
+     "product_id": "g_eyJpZCI6IjQ4MTI2MTI1MjU3MTcwNTc4NjIiLCJxIjoic3VuIGpvZSBTUFgzMDAwIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Mega Mart Warehouse",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sun Joe SPX3000-XT1 Xtream Pressure Washer 2200 Psi Black/Gray Ships Free",
+     "url": "https://megamartwarehouse.com/products/sun-joe-spx3000-xt1-xtream-pressure-washer-2200-psi-black-gray-ships-free?srsltid=AYCX9vJlVCJFO7aAELrHbrsllIHiavAjCYl5fBbvs7tVpBlB4akNYvA4owo"
+    }
+   ],
+   "lane": "A",
+   "model": "SPX3000",
+   "model_col": "SPX3000",
+   "own_price": 159.0,
+   "own_total": 159.0,
+   "qty": 1.0,
+   "query": "sun joe SPX3000",
+   "rcv": 169.0,
+   "rcv_each": 169.0,
+   "reason": "brand 'sun joe' with model 'SPX3000'",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/61rUviuC7ML._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": {
+       "amount": 169,
+       "currency": "USD",
+       "text": "$169.00"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 152.1,
+       "currency": "USD",
+       "text": "$152.10"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBDUEdNVVhX",
+      "rating": 4.4,
+      "review_count": 64700,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Pressure Washer, Electric Power Washer, 2500 Max PSI, SPX3000",
+      "url": "https://www.amazon.com/dp/B00CPGMUXW"
+     },
+     "why": "different brand (asked for sun joe)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71QSdwCeyVL._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": {
+       "amount": 239.99,
+       "currency": "USD",
+       "text": "$239.99"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 199.99,
+       "currency": "USD",
+       "text": "$199.99"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhONUYyNlhO",
+      "rating": 4.4,
+      "review_count": 64700,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "SPX3000-XT1 XTREAM 2,200 PSI Pressure Washer with 14.9A Motor, Includes 4 Quick-Connect Nozzles, High-Pressure Hose, Garden Hose Adapter, and 35-Foot Power Cord",
+      "url": "https://www.amazon.com/dp/B08N5F26XN"
+     },
+     "why": "bundle, not the item alone"
+    }
+   ],
+   "room": "Garage",
+   "row_no": 24,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": null,
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "brand": "trek",
+   "item": "Bicycle hybrid",
+   "lane": "A",
+   "model": "FX 3 Disc",
+   "own_price": 749.0,
+   "qty": 2.0,
+   "query": "trek FX 3 Disc",
+   "reason": "the search returned nothing at all for this item",
+   "room": "Garage",
+   "row_no": 25
+  },
+  {
+   "item": "Tools, misc hand tools",
+   "lane": "D",
+   "own_price": 600.0,
+   "qty": 1.0,
+   "reason": "composite row ('misc'): one line holds several items",
+   "room": "Garage",
+   "row_no": 26
+  }
+ ],
+ "sha256_keluaran_penuh": "ca98e017f31ceaf718c9b34c8e9db35604cbb00393c9d8f0d7c8fe2d13bb1154"
+}

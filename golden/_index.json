@@ -1,0 +1,38 @@
+[
+ {
+  "priced": 18,
+  "rcv_total": 3319.26,
+  "rows": 40,
+  "sample": "encircle-detailed-spreadsheet.xlsx"
+ },
+ {
+  "priced": 15,
+  "rcv_total": 2525.84,
+  "rows": 15,
+  "sample": "encircle-schedule-of-loss.xlsx"
+ },
+ {
+  "priced": 13,
+  "rcv_total": 47143.88,
+  "rows": 3365,
+  "sample": "hyde-household-inventory.xls"
+ },
+ {
+  "priced": 13,
+  "rcv_total": 47143.88,
+  "rows": 19,
+  "sample": "hyde-short.xlsx"
+ },
+ {
+  "priced": 14,
+  "rcv_total": 12384.76,
+  "rows": 21,
+  "sample": "riverside-contents-inventory.xlsx"
+ },
+ {
+  "priced": 13,
+  "rcv_total": 47143.88,
+  "rows": 15,
+  "sample": "upload-me-hyde-15-rows.xlsx"
+ }
+]

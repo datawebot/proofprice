@@ -1,0 +1,3492 @@
+{
+ "calibration": {
+  "note": "7 identifiable items price at the 85th percentile of their own brands' ranges",
+  "percentile": 0.8454601227
+ },
+ "profile": "auto",
+ "rows": [
+  {
+   "brand": "krups",
+   "desc": "Krups",
+   "item": "Coffee maker, Espresso",
+   "lane": "B",
+   "own_price": 599.99,
+   "qty": 1.0,
+   "query": "krups Coffee maker",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Appliances",
+   "row_no": 8
+  },
+  {
+   "acv": 43.7325,
+   "age_raw": "-10",
+   "age_years": 5.0,
+   "as_of": "2026-12-02T20:26:00Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 89.95,
+    "low": 59.99,
+    "mid": 74.97,
+    "n": 2,
+    "prices": [
+     59.99,
+     89.95
+    ]
+   },
+   "basis": "like-kind: median of comparables, 2 comparables",
+   "brand": "cuisinart",
+   "brand_check": "3 of 9 results carry 'cuisinart'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 12-year useful life (appliances), ProofPrice default table",
+   "dep_fraction": 0.4166666667,
+   "desc": "Cuisinart 8 cup",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Rice cooker",
+   "kept": [
+    {
+     "other_market": false,
+     "price": {
+      "amount": 89.95,
+      "currency": "USD"
+     },
+     "shop": "EnergyEarth",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Cuisinart 8 Cup Rice Cooker",
+     "url": "https://www.energyearth.com/product/cuisinart-8-cup-rice-cooker"
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 59.99,
+      "currency": "USD"
+     },
+     "shop": "Fante's Kitchen Shop",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Cuisinart crc400e Rice Cooker",
+     "url": "https://fantes.com/cuisinart-rice-cooker/"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 115.0,
+   "own_total": 115.0,
+   "qty": 1.0,
+   "query": "cuisinart Rice cooker 8 cup",
+   "rcv": 74.97,
+   "rcv_each": 74.97,
+   "reason": "brand 'cuisinart', no model",
+   "rejected": [
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 59.95,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "CRC-400P1 4 Cup Rice Cooker, Stainless Steel Exterior",
+      "url": "https://www.amazon.com/dp/B0001XAG8W"
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 39.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "16-Cup Rice Cooker, RC516, 8-Cup Uncooked Rice, Steaming Basket",
+      "url": null
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 34.99,
+       "currency": "USD"
+      },
+      "shop": "Best Buy",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Uber Appliance Rapid Rice Cooker 6 Cup capacity",
+      "url": null
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 354.99,
+       "currency": "USD"
+      },
+      "shop": "Best Buy",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Zojirushi NP-GBC05 3-Cup Induction Heating System Rice Cooker and",
+      "url": null
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 31.98,
+       "currency": "USD"
+      },
+      "shop": "Walmart",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Aroma 8-Cup Digital Rice Cooker and Food Steamer",
+      "url": null
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 279.99,
+       "currency": "USD"
+      },
+      "shop": "Walmart - CUCKOO",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Cuckoo 10 Cup Pressure Rice Cooker",
+      "url": null
+     },
+     "why": "different brand (asked for cuisinart)"
+    },
+    {
+     "result": {
+      "other_market": true,
+      "price": {
+       "amount": 99.09,
+       "currency": "USD"
+      },
+      "shop": "cookstreetcastle.ca",
+      "shop_country": "CA",
+      "sponsored": false,
+      "title": "Cuisinart CRC-400C Stainless Steel 7-Cup Rice Cooker",
+      "url": null
+     },
+     "why": "shop outside the claim's country (CA)"
+    }
+   ],
+   "room": "Appliances",
+   "row_no": 9,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "8 cup",
+   "sub": "Appliance Gourmet",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "desc": "Gas--top of line",
+   "item": "Dryer",
+   "lane": "C",
+   "own_price": 751.06,
+   "qty": 1.0,
+   "query": "Dryer Gas--top of line",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Appliances",
+   "row_no": 10
+  },
+  {
+   "acv": 1866.6608333333,
+   "age_raw": "-10",
+   "age_years": 5.0,
+   "as_of": "2026-12-03T04:17:24Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 3199.99,
+    "low": 3199.0,
+    "mid": 3199.99,
+    "n": 2,
+    "prices": [
+     3199.0,
+     3199.99
+    ]
+   },
+   "basis": "like-kind: upper end (90th percentile) for a top-tier marker, 2 comparables",
+   "brand": "ge profile",
+   "brand_check": "2 of 2 results carry 'ge profile'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 12-year useful life (appliances), ProofPrice default table",
+   "dep_fraction": 0.4166666667,
+   "desc": "GE Profile 25 cu ft",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Refrigerator",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/51ejE9Q+1hL._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 3199.99,
+      "currency": "USD",
+      "text": "$3,199.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZIQlBQNzZX",
+     "rating": 5,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Profile PJE23BYWFS 23.1 Cu.Ft Counter-Depth French Door Refrigerator – Stainless Steel, Internal Water Dispenser, TwinChill™ Cooling, LED Lighting, Adjustable Shelves",
+     "url": "https://www.amazon.com/dp/B0FHBPP76W"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/51yeKIg8luL._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 3199,
+      "currency": "USD",
+      "text": "$3,199.00"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdaTDJWTDFR",
+     "rating": 4.3,
+     "review_count": 98,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Profile PVD28BYNFS 36\" 4-Door French Door Refrigerator with 27.6 cu. ft. Total Capacity in Fingerprint Resistant Stainless Steel",
+     "url": "https://www.amazon.com/dp/B07ZL2VL1Q"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 3599.0,
+   "own_total": 3599.0,
+   "qty": 1.0,
+   "query": "ge profile Refrigerator 25 cu ft",
+   "rcv": 3199.99,
+   "rcv_each": 3199.99,
+   "reason": "brand 'ge profile', no model",
+   "rejected": [],
+   "room": "Appliances",
+   "row_no": 11,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "25 cu ft",
+   "sub": "Appliance Large",
+   "tier": 1,
+   "tier_marker": "pro",
+   "under_valued": null
+  },
+  {
+   "acv": 87.4983333333,
+   "age_raw": "-20",
+   "age_years": 10.0,
+   "as_of": "2026-12-03T04:17:25Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 3199.99,
+    "low": 97.0,
+    "mid": 524.99,
+    "n": 6,
+    "prices": [
+     97.0,
+     247.0,
+     449.99,
+     599.99,
+     1899.0,
+     3199.99
+    ]
+   },
+   "basis": "like-kind: median of comparables, 6 comparables",
+   "brand": "ge",
+   "brand_check": "6 of 6 results carry 'ge'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "10 of a 12-year useful life (appliances), ProofPrice default table",
+   "dep_fraction": 0.8333333333,
+   "desc": "GE 21.7 cu ft",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Refrigerator",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/51ejE9Q+1hL._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 3199.99,
+      "currency": "USD",
+      "text": "$3,199.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZIQlBQNzZX",
+     "rating": 5,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Profile PJE23BYWFS 23.1 Cu.Ft Counter-Depth French Door Refrigerator – Stainless Steel, Internal Water Dispenser, TwinChill™ Cooling, LED Lighting, Adjustable Shelves",
+     "url": "https://www.amazon.com/dp/B0FHBPP76W"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/61BRPQLMZoL._AC_UY218_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1899,
+      "currency": "USD",
+      "text": "$1,899.00"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDg4S1ZLUDJI",
+     "rating": 4.7,
+     "review_count": 17,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "25.6 Cu. Ft. Fingerprint Resistant French-Door Refrigerator",
+     "url": "https://www.amazon.com/dp/B088KVKP2H"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 950,
+      "currency": "USD",
+      "text": "$950"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 599.99,
+      "currency": "USD",
+      "text": "$599.99"
+     },
+     "product_id": "g_eyJpZCI6IjEzMDcxOTQyNzU1NjI5NzY1MTY0IiwicSI6ImdlIFJlZnJpZ2VyYXRvciAyMS43IGN1IGZ0IiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 275,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Insignia 30 in. Wide 20.5 Cu. Ft. Top-Freezer Refrigerator with ENERGY STAR Certification",
+     "url": "https://www.bestbuy.com/product/insignia-30-in-wide-20-5-cu-ft-top-freezer-refrigerator-with-energy-star-certification-stainless-steel/J2FPJK9S8V/sku/6507733?utm_source=feed"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQLIMip_-h1gODbZcA4fCtnFVa2yjAXJaxAtLzBnTiE1JhbnzDOsuDjO-dnfQtx8wP8p2EOngA-g1TpVIbhV_pCsNNt_5RKifrH_vc8laCXlF0rwO-zPbD0",
+     "marketplace": false,
+     "original_price": {
+      "amount": 800,
+      "currency": "USD",
+      "text": "$800"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 449.99,
+      "currency": "USD",
+      "text": "$449.99"
+     },
+     "product_id": "g_eyJpZCI6Ijk1MjkxMzc0NzQ0ODM1MDcxNjIiLCJxIjoiZ2UgUmVmcmlnZXJhdG9yIDIxLjcgY3UgZnQiLCJjIjoiVVMifQ",
+     "rating": 4.1,
+     "review_count": 2900,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Insignia 30 in. Wide 18 Cu. Ft. Top-Freezer Refrigerator with ENERGY STAR Certification",
+     "url": "https://www.bestbuy.com/product/insignia-30-in-wide-18-cu-ft-top-freezer-refrigerator-with-energy-star-certification-white/J2FPJK9S3W/sku/6472691?utm_source=feed"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTdNpMh1vLkp07wtsupFSCVKcqvhLDLIuDtHb0pFyKhYbaxZFT6FNtWIeZmxZz-QRmQmTC3hmVuYkwR5GKybApFO5v5i9w2JzLyhmcMjbwVZ5e0aWoss4pI",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 247,
+      "currency": "USD",
+      "text": "$247.00"
+     },
+     "product_id": "g_eyJpZCI6IjYxOTkzNTY2NjU3ODYwOTU0MjEiLCJxIjoiZ2UgUmVmcmlnZXJhdG9yIDIxLjcgY3UgZnQiLCJjIjoiVVMifQ",
+     "rating": 3.7,
+     "review_count": 12000,
+     "seller": null,
+     "shop": "Walmart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Frigidaire 7.5 Cu. ft. Refrigerator",
+     "url": "https://www.walmart.com/ip/Frigidaire-7-5-Cu-ft-Refrigerator-Platinum-Series-Standard-Door-Style-Stainless-Look/2287982615?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTTj0AfyIBstBFc1zzmYFuynjy653kR_namCvUr3yfwtjwnMswnr64MmSCTGM-DUi-o8CRhb90krlTmozdvTDYjMbdziWOIDFmYIgxAXo0msbC_-wWLhuJC",
+     "marketplace": false,
+     "original_price": {
+      "amount": 108,
+      "currency": "USD",
+      "text": "$108"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 97,
+      "currency": "USD",
+      "text": "$97.00"
+     },
+     "product_id": "g_eyJpZCI6IjYxNjYxODg5NTExNjQzNzc4MDgiLCJxIjoiZ2UgUmVmcmlnZXJhdG9yIDIxLjcgY3UgZnQiLCJjIjoiVVMifQ",
+     "rating": 2.4,
+     "review_count": 222,
+     "seller": null,
+     "shop": "Walmart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Mainstays Refrigerator",
+     "url": "https://www.walmart.com/ip/MS1-7CF-1D-SS-FRIDGE/16336120231?wl13=2900&wmlspartner=wlpa&selectedSellerId=0&veh=seo_sll&cn=google"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 1099.99,
+   "own_total": 1099.99,
+   "qty": 1.0,
+   "query": "ge Refrigerator 21.7 cu ft",
+   "rcv": 524.99,
+   "rcv_each": 524.99,
+   "reason": "brand 'ge', no model",
+   "rejected": [],
+   "room": "Appliances",
+   "row_no": 12,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "21.7 cu ft",
+   "sub": "Appliance Large",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "brand": "haier",
+   "desc": "Haier wine cooler",
+   "item": "Refrigerator, wine",
+   "lane": "B",
+   "own_price": 599.99,
+   "qty": 1.0,
+   "query": "haier Refrigerator",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Appliances",
+   "row_no": 13
+  },
+  {
+   "desc": "Top Loading top of line",
+   "item": "Washer",
+   "lane": "C",
+   "own_price": 807.19,
+   "qty": 1.0,
+   "query": "Washer Top Loading top of line",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Appliances",
+   "row_no": 14
+  },
+  {
+   "acv": 670.7854166667,
+   "age_raw": "-1",
+   "age_years": 0.5,
+   "as_of": "2026-12-03T04:17:42Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 849.95,
+    "low": 34.95,
+    "mid": 699.95,
+    "n": 8,
+    "prices": [
+     34.95,
+     179.95,
+     279.95,
+     349.95,
+     649.95,
+     649.95,
+     699.95,
+     849.95
+    ]
+   },
+   "basis": "like-kind: upper end (90th percentile) for a top-tier marker, 8 comparables",
+   "brand": "vitamix",
+   "brand_check": "8 of 10 results carry 'vitamix'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "0 of a 12-year useful life (appliances), ProofPrice default table",
+   "dep_fraction": 0.0416666667,
+   "desc": "Vitamix",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Food processor",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 349.95,
+      "currency": "USD",
+      "text": "$349.95"
+     },
+     "product_id": "g_eyJpZCI6IjExNTkwNjA4Njg5NzczODk4OTkyIiwicSI6InZpdGFtaXggRm9vZCBwcm9jZXNzb3IiLCJjIjoiVVMifQ",
+     "rating": 4.2,
+     "review_count": 79,
+     "seller": null,
+     "shop": "Vitamix",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Food Processor Attachment Bundle",
+     "url": "https://www.vitamix.com/us/en_us/products/food-processor-attachment-bundle?srsltid=AYCX9vLm_yE21XvenPcIjJi29RfFTJq8_EL_alRmP70EGY3iGInuaEu4czk"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTuB9oSH3zaProUn3UsrTP7AFlnN2DEjeGKeTkLHlJDSEH3QMAn0l2YMbmiguszkSChCCt6ODrlDblSGZIRNlOUoIFaFfEMVFv7Fn7k",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 279.95,
+      "currency": "USD",
+      "text": "$279.95"
+     },
+     "product_id": "g_eyJpZCI6IjIyMzM2OTAxNTg0NjA2MjQ2MDQiLCJxIjoidml0YW1peCBGb29kIHByb2Nlc3NvciIsImMiOiJVUyJ9",
+     "rating": 4.4,
+     "review_count": 586,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix 12 Cup Food Processor Attachment",
+     "url": "https://www.bestbuy.com/product/vitamix-12-cup-food-processor-attachment-with-self-detect-black/JXQXF478SS/sku/12630630?ref=212&loc=marketplace"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": {
+      "amount": 750,
+      "currency": "USD",
+      "text": "$750"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 699.95,
+      "currency": "USD",
+      "text": "$699.95"
+     },
+     "product_id": "g_eyJpZCI6Ijc3Njc1NTM4ODg3MDA2MDE1ODQiLCJxIjoidml0YW1peCBGb29kIHByb2Nlc3NvciIsImMiOiJVUyJ9",
+     "rating": 4.4,
+     "review_count": 15,
+     "seller": null,
+     "shop": "Vitamix",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Ascent X2 SmartPrep Kitchen System",
+     "url": "https://www.vitamix.com/us/en_us/products/ascent-x2-smartprep-kitchen-system?srsltid=AYCX9vIuLtWcV-onS97J4vpHD60muqV6volHlsiOOf1J8dB4Y-WJerdbYNY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSyL2m2lhRnzyWE1KRQ3cT9qXkfUnZ18IFaFVHwZxWjacvSJEiqv5O59E-k36zXhAxhEElRWsfVoXJBIRoPE5sb5cyhoLfEtIeFBwx2rw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 900,
+      "currency": "USD",
+      "text": "$900"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 849.95,
+      "currency": "USD",
+      "text": "$849.95"
+     },
+     "product_id": "g_eyJpZCI6IjE2NTY0NzQ5ODYwNTA5OTc5MjgzIiwicSI6InZpdGFtaXggRm9vZCBwcm9jZXNzb3IiLCJjIjoiVVMifQ",
+     "rating": 5,
+     "review_count": 7,
+     "seller": null,
+     "shop": "Wayfair",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Ascent X4 Gourmet SmartPrep Kitchen System",
+     "url": "https://www.wayfair.com/Vitamix%C2%AE--Vitamix%C2%AE-Ascent%C2%AE-X4-Gourmet-SmartPrep-Kitchen-System-075708100-L811-K~VTM10072.html?refid=FR49-VTM10072"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRXZ_90apTvywReQ8oXywKkw4LJ1ixgu-K9CQA76pTusaoex85hSFz_KzodESCnDOEPlshJ_BZAIiTFhHaOquafF2k4_pNgeRD73Ry3",
+     "marketplace": false,
+     "original_price": {
+      "amount": 750,
+      "currency": "USD",
+      "text": "$750"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 649.95,
+      "currency": "USD",
+      "text": "$649.95"
+     },
+     "product_id": "g_eyJpZCI6IjMyMzk1NTM4NTM0NTM5NDU0ODMiLCJxIjoidml0YW1peCBGb29kIHByb2Nlc3NvciIsImMiOiJVUyJ9",
+     "rating": 4.4,
+     "review_count": 143,
+     "seller": null,
+     "shop": "CooksWarehouse.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Ascent X5 Blender",
+     "url": "https://cookswarehouse.com/products/x5-brushed-stainless-vmc?variant=51290992771108&srsltid=AYCX9vLtbeVr9hrsrX_Gf3hykD-58Uzl11rOXMg3DIU3Tt2mxasNsgh5XVo"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 34.95,
+      "currency": "USD",
+      "text": "$34.95"
+     },
+     "product_id": "g_eyJpZCI6IjQ5Mzk4MTQyNDk4MDI5NDE3NzciLCJxIjoidml0YW1peCBGb29kIHByb2Nlc3NvciIsImMiOiJVUyJ9",
+     "rating": 4.5,
+     "review_count": 27,
+     "seller": null,
+     "shop": "Vitamix",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Food Processor Attachment Compact Lid",
+     "url": "https://www.vitamix.com/us/en_us/products/food-processor-flat-lid?srsltid=AYCX9vJE84D-wH8oh6Jti89dehGWop8_Rieeu2sjXCqRiozqHBiE4DXGU-Q"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT8DtUUYfxGwZXYiC3tsRgkv9RlL7pNeiR_xTvePEvXgib3C7eVwTi94dDK4VYXop_nTpRSDcSEK17_3pnEF3X6vL-TUXKT8NdneiO98njvsMknSLMIiaNL",
+     "marketplace": true,
+     "original_price": {
+      "amount": 700,
+      "currency": "USD",
+      "text": "$700"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 649.95,
+      "currency": "USD",
+      "text": "$649.95"
+     },
+     "product_id": "g_eyJpZCI6IjE2NDg4NjA1OTY4MTU0MDk0NTg4IiwicSI6InZpdGFtaXggRm9vZCBwcm9jZXNzb3IiLCJjIjoiVVMifQ",
+     "rating": 4.4,
+     "review_count": 71,
+     "seller": null,
+     "shop": "Best Buy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Ascent X4 Blender",
+     "url": "https://www.bestbuy.com/product/vitamix-ascent-x4-blender-graphite/JXQXF4XPQ9/sku/12630661?ref=212&loc=marketplace"
+    },
+    {
+     "availability": null,
+     "image_url": null,
+     "marketplace": true,
+     "original_price": {
+      "amount": 200,
+      "currency": "USD",
+      "text": "$200"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 179.95,
+      "currency": "USD",
+      "text": "$179.95"
+     },
+     "product_id": "g_eyJpZCI6IjQzMzgyMDcyNjk5NzQ1ODQ0OTUiLCJxIjoidml0YW1peCBGb29kIHByb2Nlc3NvciIsImMiOiJVUyJ9",
+     "rating": 3.5,
+     "review_count": 65,
+     "seller": "Vitamix",
+     "shop": "Walmart - Vitamix",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Vitamix Nano Personal Blender",
+     "url": "https://www.walmart.com/ip/Nano-Blender/20549224721?wmlspartner=wlpa&selectedSellerId=101183575&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 724.0,
+   "own_total": 724.0,
+   "qty": 1.0,
+   "query": "vitamix Food processor",
+   "rcv": 699.95,
+   "rcv_each": 699.95,
+   "reason": "brand 'vitamix', no model",
+   "rejected": [
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/71hB1zMdpML._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": null,
+      "other_market": false,
+      "price": {
+       "amount": 279.95,
+       "currency": "USD",
+       "text": "$279.95"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhCMjhXS05N",
+      "rating": 4.4,
+      "review_count": 1500,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "12-Cup Food Processor Attachment with SELF-DETECT, BPA-Free",
+      "url": "https://www.amazon.com/dp/B08B28WKNM"
+     },
+     "why": "different brand (asked for vitamix)"
+    },
+    {
+     "result": {
+      "availability": null,
+      "image_url": "https://m.media-amazon.com/images/I/81pbL+6haML._AC_UY218_.jpg",
+      "marketplace": false,
+      "original_price": {
+       "amount": 749.95,
+       "currency": "USD",
+       "text": "$749.95"
+      },
+      "other_market": false,
+      "price": {
+       "amount": 699.95,
+       "currency": "USD",
+       "text": "$699.95"
+      },
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERZOEY1VkQx",
+      "rating": 4.5,
+      "review_count": 274,
+      "seller": null,
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Ascent X2 SmartPrep Kitchen System, Professional-Grade, Black",
+      "url": "https://www.amazon.com/dp/B0DY8F5VD1"
+     },
+     "why": "different brand (asked for vitamix)"
+    }
+   ],
+   "room": "Appliances",
+   "row_no": 15,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Appliance Small",
+   "tier": 1,
+   "tier_marker": "pro",
+   "under_valued": null
+  },
+  {
+   "desc": "wood",
+   "item": "Armoire",
+   "lane": "C",
+   "own_price": 11580.0,
+   "qty": 1.0,
+   "query": "Armoire wood",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Furniture",
+   "row_no": 16
+  },
+  {
+   "acv": 175.0,
+   "age_raw": "-30",
+   "age_years": 15.0,
+   "as_of": "2026-12-03T04:17:48Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 2549.0,
+    "low": 209.99,
+    "mid": 1049.0,
+    "n": 15,
+    "prices": [
+     209.99,
+     399.9,
+     505.99,
+     549.99,
+     833.0,
+     854.48,
+     921.95,
+     1049.0,
+     1129.0,
+     1239.0,
+     1349.0,
+     1369.0,
+     1750.0,
+     2046.26,
+     2549.0
+    ]
+   },
+   "basis": "calibrated estimate: category range $210-$2,549, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "15 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.9,
+   "desc": "wood, with credenza mirror",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Dresser",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRyIAFm2YysDaY1LpfzbhRpZbE37zJGzO110WLuiSE8eZKiRFIQeQWbJYLcIoepec2m6wMJSXPtt1DptuZupTQE82W8s2n4Eh2bepec9cI6wwquCE50Q_oj",
+     "marketplace": false,
+     "original_price": {
+      "amount": 850,
+      "currency": "USD",
+      "text": "Usually $850"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 833,
+      "currency": "USD",
+      "text": "$833.00"
+     },
+     "product_id": "g_eyJpZCI6IjE3MTMxMzM4NzkyODE3NDQzNzM0IiwicSI6IkRyZXNzZXIgd29vZCwgd2l0aCBjcmVkZW56YSBtaXJyb3IiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Alpine Outlets",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Cadenza Dresser and Mirror Set Brown",
+     "url": "https://alpineoutlets.com/es/products/cadenza-dresser-and-mirror-set-brown?pr_prod_strat=e5_desc&pr_rec_id=27d37678c&pr_rec_pid=10161427579186&pr_ref_pid=10161429545266&pr_seq=uniform&srsltid=AYCX9vInhSUpp1APlCLjn5nW6C07zKESJtLGcpC6nUjL6TiakY25rbz5HnM"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQPOz_plewtvGkG_R1WTcEkKEyDTJ68QikX5hkyeX9tjmk8Vz9IzAIl4agtA1N19HJI-gFKz5Slt4ivSb-dwee22i8nptzCfbW_sd1Ouq1LUfRLlu1yBc5f",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1349,
+      "currency": "USD",
+      "text": "$1,349.00"
+     },
+     "product_id": "g_eyJpZCI6IjE4MTIyNTY2MzI0ODIyMjc4MiIsInEiOiJEcmVzc2VyIHdvb2QsIHdpdGggY3JlZGVuemEgbWlycm9yIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Adore the Decor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Coffee Solid Wood Mirrored Three Door Three Drawer Combo Dresser",
+     "url": "https://www.adorethedecor.com/products/72-coffee-solid-wood-mirrored-three-door-three-drawer-combo-dresser?variant=48702997594324&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vLEhv7FbekK3rh21kO3otkJE93dgNkg9mIWRSd5HpBe-Q2rSfeEdSs"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRoEsTMtyfUgrXeo1y8fJ3sq8_3fGiEyXbRe-VHoDC0aiPLyf_6F38X6yQ4uC84ow_u5-rXHPT0r7cOCmWXTdkTDQRr3ag8ByJDfVbRPBc5VX_EXcLsBqFh",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1239,
+      "currency": "USD",
+      "text": "$1,239.00"
+     },
+     "product_id": "g_eyJpZCI6IjkzOTE5MjQyNjA0MzIzMjgyMzgiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Adore the Decor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Coffee Solid Wood Mirrored Three Door Combo Dresser | Adore the Decor",
+     "url": "https://www.adorethedecor.com/products/74-coffee-solid-wood-mirrored-three-door-combo-dresser?variant=48703001231572&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJPTtL0m1oyqDrvSuDmM1Cn21WBPudAepS1ntz61fCckJMt7R6d8Ug"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQVJ_BJ_zGwRj7WT0Sf4tohEBQEAnPhZhr9qapzr_ub5KvzqMwdox9bM-PTF0Pcu8StlH601eSQ7XDfTDxKGBI5XmlG1RG6Oryl00VGqJ7xIf02SQ4VuVry3w",
+     "marketplace": false,
+     "original_price": {
+      "amount": 5099,
+      "currency": "USD",
+      "text": "$5,099"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2549,
+      "currency": "USD",
+      "text": "$2,549.00"
+     },
+     "product_id": "g_eyJpZCI6Ijc5MjQ2NTYyODUyNzU5MTY1MDIiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Lara Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Liberty Mirror Buffet/Vanity Dresser",
+     "url": "https://www.larafurn.com/products/liberty-mirror-for-4-door-buffet-i30799-esf-furniture-p12006?variant=67590829211900&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vLkSwkjZxy3VAb6tD8ilKlNvXxlLT49as6F9LLpris0-U8ne4WdOW8"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRLdkx_TrgiJoYNtXPrxm63JonF0Z9WtpYdy6JT52SZFllu3pbuZg2qYZlZFJdt05SEQ-pRt7icrHOpYArrNBOEBYX1Has1g9yGpsuchAk",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 921.95,
+      "currency": "USD",
+      "text": "$921.95"
+     },
+     "product_id": "g_eyJpZCI6IjE1OTg4NTc4ODYyNzg5MDA0MzUyIiwicSI6IkRyZXNzZXIgd29vZCwgd2l0aCBjcmVkZW56YSBtaXJyb3IiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "HomeRoots",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "72\" Coffee Solid Wood Mirrored Four Door Combo Dresser",
+     "url": "https://www.homeroots.co/inventory/765068?ref=38ced71b230f00cf5605538ddbfca1&srsltid=AYCX9vL8s8AGhxbRRHPHDIj1rVDAFCadNPiZdf5USVDDXKa-AEYx8oSO9qw"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcShLcrmIGrIoq0xmHhI4uv-iWQ72yyBc2NXhMvWuS-mdzpHKil-6fjtvVo4rvo-FvTABiTJIvVOvHr7KIeaW4bBFnh46ORk3k996Blfe-pWt71faLXeBm6W1Q",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 2046.26,
+      "currency": "USD",
+      "text": "$2,046.26"
+     },
+     "product_id": "g_eyJpZCI6IjQzMzM0MDA4NzUxMDE2MjQwMjIiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "HomeRoots",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "72\" White Solid Wood Mirrored Six Door Combo Dresser",
+     "url": "https://www.homeroots.co/inventory/765120?ref=38ced71b230f00cf5605538ddbfca1&srsltid=AYCX9vL5sWoh2xBEDkWIGqBRIF1YOADpwkDg1I-I-y1XAeK4ILvxgbyqqm0"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSzkzgJW3OKljxB04YVYHJ2jR_KbPbB9R4rsBMZBuFcG5-wjyYzyg_pqMVw5j4nLd-6fX6kzV6DS5nA2etBLltzvmXTkn0PqbTYKujpqmRyh5iCl3A50g5w1w",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1129,
+      "currency": "USD",
+      "text": "$1,129.00"
+     },
+     "product_id": "g_eyJpZCI6IjkzMjQ1NzUwMTcwNTMyMTQwMjEiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Reeds Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Alder Grove Industries PRUDENCE Chesser and Mirror Combination",
+     "url": "https://www.reedsfurniture.com/item/prudence-chesser-and-mirror-combination/1565932463?srsltid=AYCX9vJ8hmw3iA684fFa1tHoWVxwTCX2jU77vla3ai6WcpedTCcPaphtkh4"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRuNtnfOKty0_b2cLcabBXa5ztWgtxQmaujCkhdAJrKCzCjIE470-YiFPBFN4CLgzmbBvJ7T0ME5p7yejV_lGS9n2-yFYF1R0uhHNN9PFTq",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 854.48,
+      "currency": "USD",
+      "text": "$854.48"
+     },
+     "product_id": "g_eyJpZCI6IjE3NDIyNzA4OTQwMDQ0NjE2ODMzIiwicSI6IkRyZXNzZXIgd29vZCwgd2l0aCBjcmVkZW56YSBtaXJyb3IiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "HomeRoots",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "74\" Coffee Solid Wood Mirrored Four Door Combo Dresser",
+     "url": "https://www.homeroots.co/inventory/764847?ref=38ced71b230f00cf5605538ddbfca1&srsltid=AYCX9vKnzmMtQoEAb7yJ2YIiSErr5_XjrGrK-vvegFt_3JnI6RkRrpsOdVA"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSRoRrg38mfdTA4gLskpOBEtDeWRFNSpf8VaPj_fNSv3sQlfi7-dnyWRvF9_2UMgEya6UBx1zoWGnYrAtDiDu5B5HdeNadbukPtoA-OrVA6h4y37xmIV_RZxw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1049,
+      "currency": "USD",
+      "text": "$1,049.00"
+     },
+     "product_id": "g_eyJpZCI6Ijk5NTkzNDkyMTgyODY2MzA1NjMiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Adore the Decor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dark Brown Solid Wood Mirrored Two Door Three Drawer Combo Dresser",
+     "url": "https://www.adorethedecor.com/products/72-dark-brown-solid-wood-mirrored-two-door-three-drawer-combo-dresser?variant=48702994317524&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vINeVMdouoJ-8I4Na8KzPpFk4uDv50-fxP0KX5ckNCGf4Bi5JTsIlo"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSJA05VeYqLzBhYnltttIvHkkDYGfCX0aBfHsn85SKjOfPTVQ-x9RvWs-88s2ljtUSfRNOHTCp2rn8sbx50jU-_okQ_oOhi_w",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 505.99,
+      "currency": "USD",
+      "text": "$505.99"
+     },
+     "product_id": "g_eyJpZCI6Ijg3MTgxNjUwMjE4NzA3OTEwODEiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Zoro.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "71\" White Wood Mirrored Two Door Combo Dresser",
+     "url": "https://www.zoro.com/homeroots-71-white-wood-mirrored-two-door-combo-dresser-617969/i/G322372486/"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS9glonjU7jYD9K-AEDwrCwc2ksgWZXDSXcJMJ8VWJUxCTiherfDVghTlo3RaEvnbfNLWB5ZISVN7RLNTc7KnrxkmVYCdkjH-0Iv_CWSzB9hmrd6Isdrwn8Mw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1369,
+      "currency": "USD",
+      "text": "$1,369.00"
+     },
+     "product_id": "g_eyJpZCI6IjM0NjA3MDY2MTI4NTYwODI3MTQiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Adore the Decor",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "White Solid Wood Mirrored Three Door Combo Dresser | Adore the Decor",
+     "url": "https://www.adorethedecor.com/products/74-white-solid-wood-mirrored-three-door-combo-dresser?variant=48703001460948&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vIaw9t5rg3wTBv_ehHBG0OUvRaOcSXs78qNA0Hs4sJ6uXYJF05NBnQ"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS5gd5j2Osx1i-4vOPDI7hngkbaph1NBiDyHz6tMkfXT1Hhv-Ozy0cWxerRoLVbHikMG1HvEVDyFyqzhltS1poWy-7dx284XN_WzB4sAWo",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 399.9,
+      "currency": "USD",
+      "text": "$399.90"
+     },
+     "product_id": "g_eyJpZCI6IjY2ODQ4MTEwMDMzMTAwMDYyNzQiLCJxIjoiRHJlc3NlciB3b29kLCB3aXRoIGNyZWRlbnphIG1pcnJvciIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": "Zinerasy",
+     "shop": "Walmart - Zinerasy",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Kselythan 6 Drawers Dresser with Mirror for Bedroom,Makeup Vanity with Light Mirror,Storage Drawer Unit for Bedroom,Farmhouse Modern Dressers,Chest of",
+     "url": "https://www.walmart.com/ip/Kselythan-6-Drawers-Dresser-Mirror-Bedroom-Makeup-Vanity-Light-Mirror-Storage-Drawer-Unit-Bedroom-Farmhouse-Modern-Dressers-Chest-Sliding-Barn-Doors/15241212207?wmlspartner=wlpa&selectedSellerId=102498737&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSpPlYb7NHYFDBAwv05kM6h6RJC-xcoa4PJfMcQhlvNRHU7l2G58ouEpo_7KJylxeMGdTguaH_Nybgg3TtPR0l1rxFCCx2tOKskLDjrM6U",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1750,
+      "currency": "USD",
+      "text": "$1,750.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2MTcyNzQ4MTAzMzExNTE5ODM3IiwicSI6IkRyZXNzZXIgd29vZCwgd2l0aCBjcmVkZW56YSBtaXJyb3IiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "Seller",
+     "shop": "Etsy - Seller",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "French Provincial Dresser with mirror/Dresser/Console/Tv console/Credenza/9 drawers/Nursery Dresser SOLD SOLD SOLD",
+     "url": "https://www.etsy.com/listing/1389994867/french-provincial-dresser-with?gpla=1&gao=1&"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81r+oUUuRrL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 625.99,
+      "currency": "USD",
+      "text": "$625.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 549.99,
+      "currency": "USD",
+      "text": "$549.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZDWTk1MVlW",
+     "rating": 4,
+     "review_count": 6,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Signature Design by Ashley 6 Drawer Double Dresser with Mirror, Gray",
+     "url": "https://www.amazon.com/dp/B0FCY951YV"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/61fF+OctNSL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 209.99,
+      "currency": "USD",
+      "text": "$209.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdYNUs2MjQx",
+     "rating": 4,
+     "review_count": 66,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "9 Drawers Dresser with LED Mirror for Bedroom, 59\" W Chest of Drawers",
+     "url": "https://www.amazon.com/dp/B0GX5K6241"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 12300.0,
+   "own_total": 12300.0,
+   "qty": 1.0,
+   "query": "Dresser wood, with credenza mirror",
+   "rcv": 1750.0,
+   "rcv_each": 1750.0,
+   "reason": "no brand; category plus markers (description)",
+   "rejected": [],
+   "room": "Furniture",
+   "row_no": 17,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Furniture, Other",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 6199.3333333333,
+   "age_raw": "-10",
+   "age_years": 5.0,
+   "as_of": "2026-12-02T20:26:00Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 9849.0,
+    "low": 2337.3,
+    "mid": 9299.0,
+    "n": 13,
+    "prices": [
+     2337.3,
+     2337.3,
+     3449.0,
+     3649.0,
+     3949.0,
+     4549.0,
+     6399.0,
+     6659.0,
+     7299.0,
+     8219.0,
+     8659.0,
+     9299.0,
+     9849.0
+    ]
+   },
+   "basis": "like-kind: upper end (90th percentile) for a top-tier marker, 13 comparables",
+   "brand": "aireloom",
+   "brand_check": "13 of 15 results carry 'aireloom'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.3333333333,
+   "desc": "CA King--Aireloom top of line",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Matress Set",
+   "kept": [
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2337.3,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Closeout! Hotel Collection by Aireloom Airtech 2 13.5\" Firm Tight Top Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 6399,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Ultra Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 8219,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Ultra Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3449,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Ultra Firm Tight Top Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2337.3,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Closeout! Hotel Collection by Aireloom Airtech 2 13.75\" Plush Tight Top Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3949,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Luxury Firm Streamline Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3649,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Plush Streamline Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 4549,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic HandMade CopperTech Silver ll 13.5\" Plush Luxetop Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 7299,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Plush Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 6659,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 12.5\" Streamline Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 9299,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Handmade 13\" Firm Luxe Top Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 9849,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Anniversary Latex Luxury Firm Mattress",
+     "url": "https://www.macys.com/shop/product/hotel-collection-by-aireloom-anniversary-latex-luxury-firm-mattress-set-california-king-exclusively-at-macys?ID=19255243"
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 8659,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Plush Mattress",
+     "url": null
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 9999.0,
+   "own_total": 9999.0,
+   "qty": 1.0,
+   "query": "aireloom Matress Set California King",
+   "rcv": 9299.0,
+   "rcv_each": 9299.0,
+   "reason": "brand 'aireloom', no model",
+   "rejected": [
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 299.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "KOW Luxury California King Size Mattress 14 Inch, Hybrid",
+      "url": null
+     },
+     "why": "different brand (asked for aireloom)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 239.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "California King Mattress, 12 Inch Cal King Mattress in a Box",
+      "url": null
+     },
+     "why": "different brand (asked for aireloom)"
+    }
+   ],
+   "room": "Furniture",
+   "row_no": 18,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "California King",
+   "sub": "Furniture, Other",
+   "tier": 1,
+   "tier_marker": "top of line",
+   "under_valued": null
+  },
+  {
+   "acv": 2133.0,
+   "age_raw": "-20",
+   "age_years": 10.0,
+   "as_of": "2026-12-02T20:26:00Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 9849.0,
+    "low": 2337.3,
+    "mid": 6399.0,
+    "n": 13,
+    "prices": [
+     2337.3,
+     2337.3,
+     3449.0,
+     3649.0,
+     3949.0,
+     4549.0,
+     6399.0,
+     6659.0,
+     7299.0,
+     8219.0,
+     8659.0,
+     9299.0,
+     9849.0
+    ]
+   },
+   "basis": "like-kind: median of comparables, 13 comparables",
+   "brand": "aireloom",
+   "brand_check": "13 of 15 results carry 'aireloom'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "10 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.6666666667,
+   "desc": "CA King--Aireloom, Vitagenic",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Matress Set",
+   "kept": [
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2337.3,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Closeout! Hotel Collection by Aireloom Airtech 2 13.5\" Firm Tight Top Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 6399,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Ultra Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 8219,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Ultra Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3449,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Ultra Firm Tight Top Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2337.3,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Closeout! Hotel Collection by Aireloom Airtech 2 13.75\" Plush Tight Top Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3949,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Luxury Firm Streamline Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3649,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic CopperTech Silver ll 13.5\" Plush Streamline Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 4549,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Vitagenic HandMade CopperTech Silver ll 13.5\" Plush Luxetop Mattress Set",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 7299,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Plush Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 6659,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 12.5\" Streamline Firm Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 9299,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Handmade 13\" Firm Luxe Top Mattress",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 9849,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom Anniversary Latex Luxury Firm Mattress",
+     "url": "https://www.macys.com/shop/product/hotel-collection-by-aireloom-anniversary-latex-luxury-firm-mattress-set-california-king-exclusively-at-macys?ID=19255243"
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 8659,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Hotel Collection by Aireloom 13\" Streamline Plush Mattress",
+     "url": null
+    }
+   ],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 4199.0,
+   "own_total": 4199.0,
+   "qty": 1.0,
+   "query": "aireloom Matress Set California King",
+   "rcv": 6399.0,
+   "rcv_each": 6399.0,
+   "reason": "brand 'aireloom', no model",
+   "rejected": [
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 299.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "KOW Luxury California King Size Mattress 14 Inch, Hybrid",
+      "url": null
+     },
+     "why": "different brand (asked for aireloom)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 239.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "California King Mattress, 12 Inch Cal King Mattress in a Box",
+      "url": null
+     },
+     "why": "different brand (asked for aireloom)"
+    }
+   ],
+   "room": "Furniture",
+   "row_no": 19,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": "California King",
+   "sub": "Furniture, Other",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "desc": "wood, ornate",
+   "item": "Secretary",
+   "lane": "C",
+   "own_price": 10900.0,
+   "qty": 1.0,
+   "query": "Secretary wood, ornate",
+   "reason": "not yet priced (no cached answer)",
+   "room": "Furniture",
+   "row_no": 20
+  },
+  {
+   "acv": 2133.3266666667,
+   "age_raw": "-10",
+   "age_years": 5.0,
+   "as_of": "2026-12-02T20:26:00Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 7848.0,
+    "low": 251.99,
+    "mid": 2399.0,
+    "n": 13,
+    "prices": [
+     251.99,
+     277.5,
+     289.99,
+     329.99,
+     1949.0,
+     1999.98,
+     2399.0,
+     2442.0,
+     2638.0,
+     2699.0,
+     3199.99,
+     4247.2,
+     7848.0
+    ]
+   },
+   "basis": "calibrated estimate: category range $252-$7,848, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "5 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.3333333333,
+   "desc": "Upholstered with chaise",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Sectional",
+   "kept": [
+    {
+     "other_market": false,
+     "price": {
+      "amount": 1999.98,
+      "currency": "USD"
+     },
+     "shop": "Ashley",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Ashley Larce Next-Gen Nuvella Performance Fabric Sectional with Chaise",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2442,
+      "currency": "USD"
+     },
+     "shop": "Joybird Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Wilder Sectional Right",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2699,
+      "currency": "USD"
+     },
+     "shop": "Macy's",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Radley Fabric 6-Piece Chaise Sectional with Wedge, Created for Macy's",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 7848,
+      "currency": "USD"
+     },
+     "shop": "Lulu and Georgia",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Lulu and Georgia Westlawn Chaise Sectional Sofa",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2399,
+      "currency": "USD"
+     },
+     "shop": "Castlery",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Castlery Hamilton Left-Facing Chaise Sectional Sofa",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 4247.2,
+      "currency": "USD"
+     },
+     "shop": "Povison",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Yellow L-Shaped Sectional Modern Cotton Linen Sofa with Clean Lines",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 2638,
+      "currency": "USD"
+     },
+     "shop": "Joybird Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Miller Sectional Left",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 1949,
+      "currency": "USD"
+     },
+     "shop": "west elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "West Elm Eddy Flip Sectional Poly",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 3199.99,
+      "currency": "USD"
+     },
+     "shop": "Ashley",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Ashley Stupendous Sectional Sofa",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 251.99,
+      "currency": "USD"
+     },
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Boneless Couch, Cloud Couch Sofa, Sectional Couches for Living Room",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 277.5,
+      "currency": "USD"
+     },
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "96.8\" Boneless Couch Cloud Modular Sectional Sofa with L Shaped Chaise",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 289.99,
+      "currency": "USD"
+     },
+     "shop": "Walmart - Lofka",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "110.2 inch Cloud Sectional Couch with L-Shape Chaise, Lofka Modern Modular Sofa",
+     "url": null
+    },
+    {
+     "other_market": false,
+     "price": {
+      "amount": 329.99,
+      "currency": "USD"
+     },
+     "shop": "Walmart - Furmax",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Furmax U-Shaped Sectional Sofa with Chaise 4 Seats Chenille Fabric Sofa",
+     "url": null
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 16395.0,
+   "own_total": 16395.0,
+   "qty": 1.0,
+   "query": "Sectional Upholstered with chaise",
+   "rcv": 3199.99,
+   "rcv_each": 3199.99,
+   "reason": "no brand; category plus markers (description)",
+   "rejected": [
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 4512.65,
+       "currency": "USD"
+      },
+      "shop": "Povison",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Cotton Linen L-Shaped Sofa with Removable Covers",
+      "url": null
+     },
+     "why": "bundle, not the item alone"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 4247.2,
+       "currency": "USD"
+      },
+      "shop": "Povison",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Couch with Removable Washable Covers",
+      "url": null
+     },
+     "why": "bundle, not the item alone"
+    }
+   ],
+   "room": "Furniture",
+   "row_no": 21,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Furniture, Other",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 4332.5,
+   "age_raw": "-5",
+   "age_years": 2.5,
+   "as_of": "2026-12-03T04:17:42Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 11000.0,
+    "low": 332.1,
+    "mid": 2109.0,
+    "n": 15,
+    "prices": [
+     332.1,
+     501.99,
+     639.99,
+     779.99,
+     1295.0,
+     1444.15,
+     1471.55,
+     2109.0,
+     2704.0,
+     2799.0,
+     3191.0,
+     4999.99,
+     5199.0,
+     6070.0,
+     11000.0
+    ]
+   },
+   "basis": "calibrated estimate: category range $332-$11,000, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "2 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.1666666667,
+   "desc": "Upholstered",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Sectional",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTs5iAcgGEqSXmjyDnFHC_CSJNwNKL4OCCzUl-5eUb9sCrEjIvnQFFC06rLPn77hbfeeef6CYJoo74lEn2ranVfAtFcmqTz8-wGdEKL0hkbSQvKwZKbtUr_Sw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 5199,
+      "currency": "USD",
+      "text": "$5,199.00"
+     },
+     "product_id": "g_eyJpZCI6Ijk5ODM3NzM0NDQ3MjgxMzk2MzgiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Sixpenny",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Neva Chaise Sectional Cotton Linen Poly",
+     "url": "https://sixpenny.com/products/neva-chaise-sectional-4pc?currency=USD&country=US&variant=34455570186284&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=ceac3acec2a3&srsltid=AYCX9vLx1OU5uDKGbkP6tOxF_iATIexBDEs2Ya-IvKlxf2iMDgduX9ihucQ"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTzgLDrQa_r6FuDMxIsG7wEkdv7yqheNYuBrvyot3IwE1SlKMGV1L8WFRiKCKQkV72Sw6MrqegPhjTnO2CKycZGUgwywSnalkBemqwmfSKvFppydmG6Foiw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4909,
+      "currency": "USD",
+      "text": "$4,909"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 3191,
+      "currency": "USD",
+      "text": "$3,191.00"
+     },
+     "product_id": "g_eyJpZCI6IjMzMjg2MjE4MDMzODM3MDk4NDAiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": 4.2,
+     "review_count": 4,
+     "seller": null,
+     "shop": "Burrow",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Burrow Russet Reversible Chaise Sectional",
+     "url": "https://burrow.com/products/russet-4-piece-reversible-chaise-sectional?variant=51208846442798&srsltid=AYCX9vJj0L-1x1zMzx1lGXfXZdtlzixDRW0uNAlqvGRL1t-HJCe26D9LnoI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQSKLuhy21cLbruJhFFw9WAo_NApx700U83GpparJgBKRR5UJVMf4f0R3GGcYQx4gCLblG1AHwjz23dZbhtk65B72_tOnPKYF9UkMO3qWTpwCAA3v9s_bscUA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1295,
+      "currency": "USD",
+      "text": "$1,295.00"
+     },
+     "product_id": "g_eyJpZCI6IjEwMzMyMzA5ODI2MjE5MzEyOTQ2IiwicSI6IlNlY3Rpb25hbCBVcGhvbHN0ZXJlZCIsImMiOiJVUyJ9",
+     "rating": 3,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Thuma",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Custom Signature Sectional",
+     "url": "https://www.thuma.co/products/custom-signature-sectional?variant=42361469403241&srsltid=AYCX9vK2GTSCb29i601lcQ2AXsEV9KMa7Wn4CgmTgKeMFxb2oOkbpYFcpYQ"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTo0GC1O6DW3XUSUBfunNk8vo1aG8KAJWKk4L0WFH022I8S45UfdqgeiCuarMMr07QyovGU3_tAsHh-L5z1-LjUCyFywqwqkTBYiGLtDDxI",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 2799,
+      "currency": "USD",
+      "text": "$2,799.00"
+     },
+     "product_id": "g_eyJpZCI6IjUyMzMzMzIxMDk4Mjk5MDg4MTIiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Article",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Article Upholstered Corner Sectional Overstuffed Removable Cushions",
+     "url": "https://www.article.com/pla/29141/tully-102-5-corner-sectional-savoy-ivory?forceCurrencyId=1&srsltid=AYCX9vKgjV7qrrinQJHdeie0CbfBGNHrTyouizZETLt0-6Jq-e0tPtjMPLg"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQTEJuhVPDZtCaC0WZqwYkDKIn7kqaF4ZykbQ-6Z2Un0GdbqrDJolmrV-TMgpIGGqeE8o4HbzoVMV_NKv6gEkUexhoWIm5LcnpLeWuMGc0I",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 6070,
+      "currency": "USD",
+      "text": "$6,070.00"
+     },
+     "product_id": "g_eyJpZCI6IjExNTI1MTA1NjU2OTY1MDU5NjI2IiwicSI6IlNlY3Rpb25hbCBVcGhvbHN0ZXJlZCIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Coley Home",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Coley Home The Upholstered Bradley Chaise Sectional",
+     "url": "https://www.coleyhome.com/collections/sectionals/products/the-upholstered-bradley-chaise-sectional?srsltid=AYCX9vL3k0pr3aTemKvV-XhKpYvbf3ymsL9Zmu_xFpyyxUdwD5eJPjHO-eA"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT7ho9HCYfUSuUL9QJ6aXJKYPfqioOcQOd-2bTGrW5cr13UGbpIFlXs4eR7__Vxrhi93NTNHJmcHCuQ2ag4JjbU1dM78Qx4OCCA8XDUAv3dzYpBF8sgFgGWJA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 4999.99,
+      "currency": "USD",
+      "text": "$4,999.99"
+     },
+     "product_id": "g_eyJpZCI6IjEwMzk4NzE4NjkxMjI2MDIyNjM3IiwicSI6IlNlY3Rpb25hbCBVcGhvbHN0ZXJlZCIsImMiOiJVUyJ9",
+     "rating": 4.8,
+     "review_count": 16,
+     "seller": null,
+     "shop": "Havertys Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Havertys Barbados Sectional Jessie Sectional",
+     "url": "https://www.havertys.com/products/product-page/jessie-sectional?srsltid=AYCX9vJzbeVNamOmw1JiTVcrVRewrbMn5w448-TqTMyeIPddjeh-3bode0s#5-2502-2152"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQTFDAj8NXB4hNtkrVvhwdDGKglNzOdE8dhdRQymZbBM9-8vK3L3yeIONCF-ONOjoElS4MrjXRH5Cs8OMIkQc1lQDv56lT-RlBio57w9hGQPA89N1uqEHtG",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2929,
+      "currency": "USD",
+      "text": "$2,929"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1471.55,
+      "currency": "USD",
+      "text": "$1,471.55"
+     },
+     "product_id": "g_eyJpZCI6IjEzODQzMTUzNDYxMjk1NzYxNzg3IiwicSI6IlNlY3Rpb25hbCBVcGhvbHN0ZXJlZCIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Luna Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Coaster Elysia Upholstered Modular Sectional Sofa",
+     "url": "https://www.lunafurn.com/products/elysia-green-5-piece-chenille-upholstered-modular-sectional-sofa-551895-seta-set-551895-2-551896-551898laf-551898raf-from-coaster?variant=45063547813942&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKCOQ76V2tlFOa9KCtg01dUb-ABHJsYbMjIw3-oaL1m9V3mrzZJip4"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSJpgNuHp5ywqKszqXGf1mYl8FDl35oQIc80jjHmcsy1k1YBP5RjmRSjT42307Fbg0xwMYe6h03ifddEyNIh_Uxu2Lv4ozt_v-ruHx2mA_Yi3aoZnQxod78",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4916,
+      "currency": "USD",
+      "text": "$4,916"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2704,
+      "currency": "USD",
+      "text": "$2,704.00"
+     },
+     "product_id": "g_eyJpZCI6IjU5NTUwOTI4MDYxNTk2NjQyNDgiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Joybird Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Miller Sectional Left",
+     "url": "https://joybird.com/sectionals/miller-sectional/?fabric=soul_in_pantone_11-4201_cloud_dancer&wood_stain=mocha&orientation=right&utm_source=google&utm_medium=cpc&utm_content=miller-sectional&utm_campaign=google_shopping_feed&srsltid=AYCX9vJa46cYpUA7u6mvN78H9CtQozCF_SapSF2OwhbK3udpdRk_huWMDiM"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTSGxMLTpDiMEDziIBuHQZohP0upeQ5l1rwjW_Nm5BND-03gnFSc_QyVMtsvNAf9NfuPDz81uXA95ei0PmAYQRMUIqcHmcnWNbd225WPMWuWFOAvnHyxpR_fQ",
+     "marketplace": false,
+     "original_price": {
+      "amount": 4296,
+      "currency": "USD",
+      "text": "$4,296"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2109,
+      "currency": "USD",
+      "text": "$2,109.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyOTAzNzExMzgzMjU1MTEzNzM3IiwicSI6IlNlY3Rpb25hbCBVcGhvbHN0ZXJlZCIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Bellamia Collections",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Bella L-Shape, Bella Saddle",
+     "url": "https://bellamiacollections.com/products/bella-l-shape?currency=USD&country=US&variant=51456248578389&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=42322a6486e4&srsltid=AYCX9vIqbmYMGQRuXT1gxBiQfbwRr99CrCs8lWcV-nod6H-XH-6yElOCi4k"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBFjwNAiWZ0zQ49PgD-_dPj9Cx8ZAjaWdVRisSqRy-CtiBbj_n55EiwPZSxb2o4GF2aXnzJAMMdworf_q5Oigq7tKiLBlzdTYLehkT-QY",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 11000,
+      "currency": "USD",
+      "text": "$11,000.00"
+     },
+     "product_id": "g_eyJpZCI6IjkxNjM5NzY5Nzc5Mzc2MjE3MDAiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Arhaus",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Arhaus Pavo Three Piece Sectional in Upholstered/Fabric",
+     "url": "https://www.arhaus.com/products/pavo-three-piece-sectional?variant=46402424242347&srsltid=AYCX9vKj5dhNXY8UyqO38Ts6sxv-MaqKCIi_FTuc1d98Kzw5s4jASf7vDRc"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT-bTilvQ3secjMtpUUTJgZo4H6m5oz1hbUZ7OjGR_9Qbp0HFkkXYtHaDUV6U-yn2a1RVUN1kpOe-WEjn4coboq7HHIZlloLUI7obeN4M4FEgLDq-wcn0y_-g",
+     "marketplace": false,
+     "original_price": {
+      "amount": 1899,
+      "currency": "USD",
+      "text": "$1,899"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1444.15,
+      "currency": "USD",
+      "text": "$1,444.15"
+     },
+     "product_id": "g_eyJpZCI6IjUwMjc4MjMzNTc1MzY3NzAxODUiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": 3.7,
+     "review_count": 9,
+     "seller": null,
+     "shop": "Jordan's Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Peak Living 106 Collection 2-Piece Sectional Sofa with Left Arm Facing Chaise Earth Gray",
+     "url": "https://www.jordans.com/product/living-room/living-room-seating/sectionals/peak-living-edson-2-piece-sectional---soft-polyester-fabric---wide-track-arms---three-toss-pillows---plush-textured-upholstery---cozy-chaise-amri-lz0310?variant=LZ0310664&srsltid=AYCX9vK46reqyUwFDOq2LngvyHdlasVt__nIXT5FXnZ7TCg-KkXDjk1dnsQ"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/A1cYMnI4wIL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 839.99,
+      "currency": "USD",
+      "text": "$839.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 779.99,
+      "currency": "USD",
+      "text": "$779.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgyVFdYNzI0",
+     "rating": 4.3,
+     "review_count": 74,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Sectional Sleeper Sofa with Pull Out Bed, Plush Corduroy 7 Seat Modular Sectional Sofa with Storage Chaise and Adjustable Backrest, Cloud Couches for Living Room, Apartment, Dark Grey",
+     "url": "https://www.amazon.com/dp/B0H2TWX724"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81O4vAEYuXL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 639.99,
+      "currency": "USD",
+      "text": "$639.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERXWEZaR0xC",
+     "rating": 4,
+     "review_count": 495,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "GOSUHI 108\" U-Shaped Modular Cloud Couch, Deep Seat, Linen Beige",
+     "url": "https://www.amazon.com/dp/B0DWXFZGLB"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSsfcjTGAhCv1OwPEJQ4P1-2n4AXBMCJ22yjSoDMhl-pzr2jSu89r6z4Xtsjc_6eMbcyi9fnmk6Y12n8Mi9KBuNaOa2o0NvjfdnR0gNJ5Q",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 501.99,
+      "currency": "USD",
+      "text": "$501.99"
+     },
+     "product_id": "g_eyJpZCI6Ijg3NDI1NzcyODYyMTEzNjM4NjgiLCJxIjoiU2VjdGlvbmFsIFVwaG9sc3RlcmVkIiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 1,
+     "seller": "LINSY HOME",
+     "shop": "Walmart - LINSY HOME",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Linsy Home Oversized 79in Boneless Sectional Couches for Living Room Cloud Couch Sofa with Corduroy Fabric",
+     "url": "https://www.walmart.com/ip/LINSY-HOME-95-W-Storage-Modular-Sectional-Sofa-Couch-with-Ottoman-RUBIK-III-Extra-Deep-3-Seat-L-Shaped-Sofa-Living-Room-Light-Gray/8961468066?wmlspartner=wlpa&selectedSellerId=101108617&selectedOfferId=086B29C0C17E34B784CF569C5313529B&conditionGroupCode=1&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ0bWjHc8cwzY5MKUM5svR-q-OnZU5WvVh65FZE2zNZjhaEaWbo9YK7Bw0eNsFeqXWLLn2ZYNPZDKJ4PVqLcFaJ3_fINQOHSQ5AeXDphdAG",
+     "marketplace": true,
+     "original_price": {
+      "amount": 369,
+      "currency": "USD",
+      "text": "$369"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 332.1,
+      "currency": "USD",
+      "text": "$332.10"
+     },
+     "product_id": "g_eyJpZCI6IjI1OTY0MzE3MTcyODA4NDU5OCIsInEiOiJTZWN0aW9uYWwgVXBob2xzdGVyZWQiLCJjIjoiVVMifQ",
+     "rating": 1.3,
+     "review_count": 1,
+     "seller": "Kelyda Home",
+     "shop": "Walmart - Kelyda Home",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Kelyda 106'' Modular L-Shaped Sectional Sofa Modern Faux Rabbit Fur Deep Seat Boneless Cloud Couches",
+     "url": "https://www.walmart.com/ip/Kelyda-106-Modular-L-Shaped-Sectional-Sofa-Modern-Faux-Rabbit-Fur-Deep-Seat-Boneless-Cloud-Couches-Black/17797520913?wmlspartner=wlpa&selectedSellerId=102889212&selectedOfferId=5511322FC3B135AE8453A8D7B9AB0260&conditionGroupCode=1&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 15910.0,
+   "own_total": 15910.0,
+   "qty": 1.0,
+   "query": "Sectional Upholstered",
+   "rcv": 5199.0,
+   "rcv_each": 5199.0,
+   "reason": "no brand; category plus markers (description)",
+   "rejected": [],
+   "room": "Furniture",
+   "row_no": 22,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Furniture, Other",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 30.499,
+   "age_raw": "-30",
+   "age_years": 15.0,
+   "as_of": "2026-12-03T04:17:42Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 304.99,
+    "low": 239.99,
+    "mid": 304.99,
+    "n": 2,
+    "prices": [
+     239.99,
+     304.99
+    ]
+   },
+   "basis": "no new equivalent exists (curved glass): the retail figure below is a floor, and this row needs a secondhand comparable or a maker's quote",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "low",
+   "dep_basis": "15 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.9,
+   "desc": "Wood. Curved Glass",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "china Cabinet",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81IFrRkYJGL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 349.99,
+      "currency": "USD",
+      "text": "$349.99"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 304.99,
+      "currency": "USD",
+      "text": "$304.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdUTEpMWFhL",
+     "rating": 4.4,
+     "review_count": 68,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "75'' Arched Cabinet Classic Farmhouse Design w/Three Glass Doors, Arch Cabinet w/Rattan Drawers and Anti-Tipping Device, Versatile Cupboard for Kitchen, Bathroom, Natural",
+     "url": "https://www.amazon.com/dp/B0GTLJLXXK"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81YFPNxEjXL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 239.99,
+      "currency": "USD",
+      "text": "$239.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdTNU1CODdC",
+     "rating": 4.4,
+     "review_count": 77,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Pamapic 71\" Tall Arched Cabinet with Glass Doors, Fluted Kitchen Pantry Cabinet, Modern Wood Storage Cabinet with Adjustable Shelves, Curio Display China Cabinet for Dining Room, Living Room(Walnut)",
+     "url": "https://www.amazon.com/dp/B0GS5MB87B"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 21319.0,
+   "own_total": 21319.0,
+   "qty": 1.0,
+   "query": "china Cabinet Wood. Curved Glass",
+   "rcv": 304.99,
+   "rcv_each": 304.99,
+   "reason": "no brand; category plus markers (curved glass)",
+   "rejected": [],
+   "room": "Furniture",
+   "row_no": 23,
+   "secondhand_basis": "curved glass",
+   "shop": null,
+   "spec": null,
+   "sub": "Furniture, Other",
+   "tier": 1,
+   "tier_marker": "curved glass",
+   "under_valued": null
+  },
+  {
+   "acv": 954.4,
+   "age_raw": "-30",
+   "age_years": 15.0,
+   "as_of": "2026-12-03T04:17:47Z",
+   "band": {
+    "basis": "upper end (90th percentile) for a top-tier marker",
+    "high": 1489.0,
+    "low": 138.0,
+    "mid": 1293.0,
+    "n": 15,
+    "prices": [
+     138.0,
+     329.99,
+     430.0,
+     475.0,
+     505.42,
+     542.99,
+     542.99,
+     619.99,
+     730.53,
+     735.95,
+     769.99,
+     1165.0,
+     1193.0,
+     1293.0,
+     1489.0
+    ]
+   },
+   "basis": "no new equivalent exists (ball and claw): the retail figure below is a floor, and this row needs a secondhand comparable or a maker's quote",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": true,
+   "confidence": "low",
+   "dep_basis": "15 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.9,
+   "desc": "Wood, Ball and claw",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Chair, dining room",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQcsIu-ckk7YrxtXdf9srOdf1Eyw-sjxGMkzssNt5g2UhmkGRQSyFjfivzBZLxbIIp9lJL3OtHEf1FSxP90cmQRQQgMroaVXyWQTkFhwRKwi5SPYaccMBbu",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 475,
+      "currency": "USD",
+      "text": "$475.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyNjU4NjAzNzMwNzk0NDA3OTkwIiwicSI6IkNoYWlyLCBkaW5pbmcgcm9vbSBXb29kLCBCYWxsIGFuZCBjbGF3IiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 7,
+     "seller": null,
+     "shop": "Laurel Crown Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Chippendale Mahogany Ball and Claw Chairs",
+     "url": "https://www.laurelcrown.com/chippendale-side-chair-with-ball-and-claw-feet?srsltid=AYCX9vJ5nc0Kq9EPC0dtbglOig4SQnPDm8oprpts6CAbfrbH8swnKgWIG7U"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ4ZC373Bj2p9S-dkt0X93cx6fY4XaJxUNufWBso6f8-hNpqq0CsMRzvKizlb7cSP7TVjAy_jbDBqqrdkWhiiT5nTSA_dPmsoGZbRN1BmM_0kgvej9eaDC3gQ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1165,
+      "currency": "USD",
+      "text": "$1,165.00"
+     },
+     "product_id": "g_eyJpZCI6IjIxNjY0OTMzMDA5OTE0OTYzNDgiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Bernadette Livingston Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Ball and claw foot dining chairs, high end solid mahogany 44",
+     "url": "https://bernadettelivingston.com/shop-by-room/dining-room-furniture/high-end-dining-chairs/ball-and-claw-foot-dining-chairs-high-end-solid-mahogany-44.html"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcThj-BHgsUL9ECFsOp2gOfMsBvee35pY8_0x84YJeKuPaUQ4k089idDtcT8QAd6TEavJroSSJyflJc0pKZaZR0kNP5RLIP5yfl9Ju27sVI",
+     "marketplace": true,
+     "original_price": {
+      "amount": 710,
+      "currency": "USD",
+      "text": "$710"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 542.99,
+      "currency": "USD",
+      "text": "$542.99"
+     },
+     "product_id": "g_eyJpZCI6IjczNTA4MDkwMjk5MDMwNDM1NSIsInEiOiJDaGFpciwgZGluaW5nIHJvb20gV29vZCwgQmFsbCBhbmQgY2xhdyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": "Changmusheng",
+     "shop": "Walmart - Changmusheng",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Classic Traditional Dining Chairs Cherry Solid Wood Damask Print Fabric Seat Intricate Back Design Ball & Claw Feet Set Of 2 Side Chairs",
+     "url": "https://www.walmart.com/ip/Set-of-2-Formal-Classic-Traditional-Dining-Side-Chairs-w-Cherry-Solid-Wood-Frame-Damask-Fabric-Seat-Intricate-Back-Design-Ball-Claw-Feet/20915710238?wmlspartner=wlpa&selectedSellerId=102484385&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS6tKN6RhmaMWhpMeW46ehGdM-El1F5KYzOKoklChC027rdMLzHs6HVTE5yDk1rNNQ6PUblz63xwVSnLU98387AChA4nLGujE8PdcKK-oNQ",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 619.99,
+      "currency": "USD",
+      "text": "$619.99"
+     },
+     "product_id": "g_eyJpZCI6IjE2MDk2MDA3NjUzNTg0NDI3NTAiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Wayfair",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Classic Traditional Dining Chairs Cherry Solid wood Damask Print Fabric Seat Intricate Back Design Ball & Claw Feet Set of 2 Side Chairs LIYU",
+     "url": "https://www.wayfair.com/LIYU--Formal-Classic-Traditional-Dining-Chairs-Cherry-Solid-wood-Damask-Print-Fabric-Seat-Intricate-Back-Design-Ball-and-Claw-Feet-Set-of-2-Side-Chairs-LIYU1B01172303-L592-K~LYUG1403.html?refid=FR49-LYUG1403"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQcK4OvwW8fnG7vOHNEhw0oK7f2pWdZBrV7No8YhpYK1ir28z0WQrcQnz0ep9Xe6l7JwbmMY3pH0lr4jzZV3HvnQWe5gGXO02QVsloLkchbDQVoG2xlz2sREw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1193,
+      "currency": "USD",
+      "text": "$1,193.00"
+     },
+     "product_id": "g_eyJpZCI6IjI2OTM0OTA5ODI3NTc0ODc3ODgiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Globus Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dining chair THEODORE ALEXANDER Classic Claw And Ball",
+     "url": "https://globus-china.com/products/136042/A"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSAGdoVFYKPfEDxQNjAv8TcfgWQ7UGSwuSQ0JFk6n6todbm3T4XWNSpKxfZDG2KbV40KwWUaX-qRkLsZmLOevH9b018S7YcPw",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1489,
+      "currency": "USD",
+      "text": "$1,489.00"
+     },
+     "product_id": "g_eyJpZCI6IjUyMjE4NDA1OTc2MjQyNzQ5MCIsInEiOiJDaGFpciwgZGluaW5nIHJvb20gV29vZCwgQmFsbCBhbmQgY2xhdyIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Furniture.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Antique Chippendale Ball & Claw Chair",
+     "url": "https://www.furniture.com/shop/antique-chippendale-ball-claw-chair-chez-vous-brown-one-kings-lane-okl-77662284"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTcQ6AoLWAVzgCKzn5awBLBgBpEGZUONRK17UWt6hWipdHJ0HXXRfFLjk34Nk6JPWafHtdDANP1KNzEMwlVCbqYOISziQk9rQM34fXj5Ug",
+     "marketplace": false,
+     "original_price": {
+      "amount": 215,
+      "currency": "USD",
+      "text": "$215/ct"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 430,
+      "currency": "USD",
+      "text": "$430.00"
+     },
+     "product_id": "g_eyJpZCI6IjgzMzgzMjYyNTY1OTI5NzU0NzAiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "English Elm",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Cherry Solid Wood Dining Chairs Set of 2 - Damask Padded Seats, Intricate Back, Ball & Claw Feet Finish",
+     "url": "https://englishelm.com/products/english-elm-formal-cherry-solid-wood-dining-chairs-set-of-2-damask-padded-seats-intricate-back-ball-claw-feet-finish?variant=47299337650343&srsltid=AYCX9vJrTENLASCxUwRFHqAcLnEWLml4kNKbCSRsCWVHus7LlH9_-HbcEuA"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRP2g5xjrLL_fRWAYvGlRDS78DmUa1dgjUGGfgJY5p5LZc3FcjiyAdWAJZim7QdARooS_ksbc_5zPVm6aHseD1vG4pLqOOBzZ-gQJhWCmCg",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 730.53,
+      "currency": "USD",
+      "text": "$730.53"
+     },
+     "product_id": "g_eyJpZCI6Ijc0MjI2NjM4MTcwNTc5NjQ4NzUiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "CaneCorner",
+     "shop": "Walmart - CaneCorner",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Solid Wood Ball Claw Feet Dining Room",
+     "url": "https://www.walmart.com/ip/Classic-Solid-Wood-Dining-Chairs-with-Ball-Claw-Feet-for-Dining-Room-Grace-Set-of-2/17779859998?wmlspartner=wlpa&selectedSellerId=102972150&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQQ1kIUmqwYEK_zIq_kzduGDtIa1H8ydRZFQfn0bQzdaPthRrkF7PfJyWv8jbvmuG4QL6IUXmBu0lIPywJpw2fJpvApmM-dt2ByZNu2yGg",
+     "marketplace": false,
+     "original_price": {
+      "amount": 385,
+      "currency": "USD",
+      "text": "$385/ct"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 769.99,
+      "currency": "USD",
+      "text": "$769.99"
+     },
+     "product_id": "g_eyJpZCI6IjEwNzQ0Mjk5NzY0MDU2MTgxOTk5IiwicSI6IkNoYWlyLCBkaW5pbmcgcm9vbSBXb29kLCBCYWxsIGFuZCBjbGF3IiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Wayfair",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Classic Traditional Dining Chairs Solid Wood Damask Fabric Seat Intricate Back Design Ball & Claw Feet Set Of 2 Side Chairs Bloomsbury",
+     "url": "https://www.wayfair.com/Bloomsbury-Market--Formal-Classic-Traditional-Dining-Chairs-Solid-Wood-Damask-Print-Fabric-Seat-Intricate-Back-Design-Ball-and-Claw-Feet-Set-Of-2-Side-Chairs-X224739114-L168-K~W113628003.html?refid=FR49-W113628003"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS_Ny6AY6yGgyWYOD1RsnnHc20p63ffhCMEhYFULAuu_oygO-T_YyzUkWAEHCboPfog5u6YREOIBfMwPcXTRn6Ktqg8anuQR_T3F7Wj8sv9dtAFaYsUq0nc",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 329.99,
+      "currency": "USD",
+      "text": "$329.99"
+     },
+     "product_id": "g_eyJpZCI6IjQ4ODk5OTE1OTY3MzAwMjM3MjEiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "High End Used Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HIGH END Solid Mahogany Traditional Chippendale Style Ball & Claw Dining Side Chair",
+     "url": "https://www.highendusedfurniture.com/product/high-end-solid-mahogany-traditional-chippendale-style-ball-claw-dining-side-chair/?srsltid=AYCX9vKkOfG9myls945TxlexNU9YJo1DAYmj6wi06Rve0icQsgJzrJ7fnAY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQn7uuZ5n3zG04DgDBHCrlg2EGk_3i4Kfe81oHPdLD14_rFITOmQalEFJ0kQBZ739HBBPtbPa6KZqAXG24PwEkOKHe7lM3yOCEnFnpWjslONHceR_h_Z4Pn6Qc",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1293,
+      "currency": "USD",
+      "text": "$1,293.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyNDIwMjIzMTEyMDcxNjMxNDgiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Globus Furniture",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Dining chair THEODORE ALEXANDER Classic Claw and Ball",
+     "url": "https://globus-china.com/products/137759"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS9SXiiw_cbh2uClCIBL4mYv7oKux_7lB3sooMR-qFyfDHadx74sxaHplCO5N0_AQAekVrG5kkCIVaAhkIZGfT6khV-BY2CFHzcFMmPgvJe",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 735.95,
+      "currency": "USD",
+      "text": "$735.95"
+     },
+     "product_id": "g_eyJpZCI6IjI1MDY3MTg2MDIxNzg3NzA2MzkiLCJxIjoiQ2hhaXIsIGRpbmluZyByb29tIFdvb2QsIEJhbGwgYW5kIGNsYXciLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "Seller",
+     "shop": "Walmart - Seller",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Classic Set of 2pc Arm Chairs Dining Room Cherry Solid wood Damask Print Fabric Seat Intricate Back Ball & Claw Feet, Size: 26, Brown",
+     "url": "https://www.walmart.com/ip/Formal-Classic-Set-of-2pc-Arm-Chairs-Dining-Room-Cherry-Solid-wood-Damask-Print-Fabric-Seat-Intricate-Back-Ball-Claw-Feet/21187209374?wmlspartner=wlpa&selectedSellerId=103262775&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81BXhuBHZML._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 542.99,
+      "currency": "USD",
+      "text": "$542.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEYyWlpYVjlH",
+     "rating": 5,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Formal Classic Traditional Dining Chairs Cherry Solid Wood Damask Print Fabric Seat Intricate Back Design Ball & Claw Feet Set of 2 Side Chairs",
+     "url": "https://www.amazon.com/dp/B0F2ZZXV9G"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/81aAoKZZaOL._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 505.42,
+      "currency": "USD",
+      "text": "$505.42"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBBVlVLSE40",
+     "rating": 4.3,
+     "review_count": 59,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Acme Furniture 60012 Dresden Side Chair, Cherry Oak Finish, Set of 2",
+     "url": "https://www.amazon.com/dp/B00AVUKHN4"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQcSHgcl-ExRbHUMswcOVE6qGZVUc8kqfwzUg0D87cEkNYPu_Wl1O-qo0kpNJ_uvBOUYVcF5gVKOK9vYCB8MLMs3EsavGOov0dRQaxNGz78VzRlKzwj1B3NOw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 69,
+      "currency": "USD",
+      "text": "$69/ct"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 138,
+      "currency": "USD",
+      "text": "$138.00"
+     },
+     "product_id": "g_eyJpZCI6IjEyNzQ4MTU0NTIyNTMxMDM3ODU0IiwicSI6IkNoYWlyLCBkaW5pbmcgcm9vbSBXb29kLCBCYWxsIGFuZCBjbGF3IiwiYyI6IlVTIn0",
+     "rating": 5,
+     "review_count": 1800,
+     "seller": null,
+     "shop": "Walmart",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "HomePop Parsons Dining Chair",
+     "url": "https://www.walmart.com/ip/HomePop-Parsons-Dining-Chair-Multiple-Colors/55569818?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 1800.0,
+   "own_total": 14400.0,
+   "qty": 8.0,
+   "query": "Chair, dining room Wood, Ball and claw",
+   "rcv": 9544.0,
+   "rcv_each": 1193.0,
+   "reason": "no brand; category plus markers (ball and claw); bulk line",
+   "rejected": [],
+   "room": "Furniture",
+   "row_no": 24,
+   "secondhand_basis": "ball and claw",
+   "shop": null,
+   "spec": null,
+   "sub": "Seating",
+   "tier": 1,
+   "tier_marker": "ball and claw",
+   "under_valued": null
+  },
+  {
+   "acv": 1483.3333333333,
+   "age_raw": "-20",
+   "age_years": 10.0,
+   "as_of": "2026-12-02T20:26:00Z",
+   "band": {
+    "basis": "taylor king is a premium maker with no listing of its own, placed at the 75th percentile of 10 real comparables (beside Room&Board, dreamsofa.com, Maiden Home)",
+    "high": 14618.0,
+    "low": 499.99,
+    "mid": 4450.0,
+    "n": 10,
+    "prices": [
+     499.99,
+     913.49,
+     1566.0,
+     1899.0,
+     1981.0,
+     4000.0,
+     4310.0,
+     4450.0,
+     6495.0,
+     14618.0
+    ]
+   },
+   "basis": "like-kind: taylor king is a premium maker with no listing of its own, placed at the 75th percentile of 10 real comparables (beside Room&Board, dreamsofa.com, Maiden Home), 10 comparables",
+   "brand": "taylor king",
+   "brand_check": "none of 10 results carry 'taylor king'",
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "10 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.6666666667,
+   "desc": "Taylor King upholstered",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Sofa",
+   "kept": [],
+   "lane": "B",
+   "model": null,
+   "model_col": null,
+   "own_price": 10488.0,
+   "own_total": 10488.0,
+   "qty": 1.0,
+   "query": "taylor king Sofa",
+   "rcv": 4450.0,
+   "rcv_each": 4450.0,
+   "reason": "brand 'taylor king', no model",
+   "rejected": [
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 1899,
+       "currency": "USD"
+      },
+      "shop": "west elm",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "West Elm Shelter Sofa Performance",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 6495,
+       "currency": "USD"
+      },
+      "shop": "Soho Home",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Soho Home Audrey Velvet",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 1566,
+       "currency": "USD"
+      },
+      "shop": "Burrow",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Burrow Nomad King Sofa",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 14618,
+       "currency": "USD"
+      },
+      "shop": "Serena & Lily",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Serena & Lily Norfolk Slope Arm U-Sectional",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 4310,
+       "currency": "USD"
+      },
+      "shop": "dreamsofa.com",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Custom Panel Sofa",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 4000,
+       "currency": "USD"
+      },
+      "shop": "Room&Board",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Room & Board Modern Cade 114\" Sofa w/ Left-Arm Chaise Fabric",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 4450,
+       "currency": "USD"
+      },
+      "shop": "Maiden Home",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Maiden Home The Warren Sofa",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 1981,
+       "currency": "USD"
+      },
+      "shop": "Interior Define",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Sloan Custom 2-Seat Sofa Performance",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 913.49,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Trinity Camel Back Sofa Nailhead Accents (Olive Green Performance Velvet)",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    },
+    {
+     "result": {
+      "other_market": false,
+      "price": {
+       "amount": 499.99,
+       "currency": "USD"
+      },
+      "shop": "Amazon",
+      "shop_country": null,
+      "sponsored": false,
+      "title": "Sleeper Sofa Bed 97.6\", Velvet Pull Out Couch, Chesterfield Sofa, Brown",
+      "url": null
+     },
+     "why": "brand not confirmed (asked for taylor king)"
+    }
+   ],
+   "room": "Furniture",
+   "row_no": 25,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Seating",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  },
+  {
+   "acv": 249.8,
+   "age_raw": "-30",
+   "age_years": 15.0,
+   "as_of": "2026-12-03T04:17:42Z",
+   "band": {
+    "basis": "median of comparables",
+    "high": 12393.0,
+    "low": 219.99,
+    "mid": 1987.0,
+    "n": 15,
+    "prices": [
+     219.99,
+     225.99,
+     313.46,
+     759.0,
+     819.0,
+     1433.6,
+     1554.57,
+     1987.0,
+     2102.4,
+     2317.19,
+     2332.0,
+     2424.39,
+     2498.0,
+     6433.0,
+     12393.0
+    ]
+   },
+   "basis": "calibrated estimate: category range $220-$12,393, placed at the household percentile",
+   "brand": null,
+   "brand_check": null,
+   "brand_col": null,
+   "bulk": false,
+   "confidence": "none",
+   "dep_basis": "15 of a 15-year useful life (furniture), ProofPrice default table",
+   "dep_fraction": 0.9,
+   "desc": "Wood, Double pedestal",
+   "disposition": null,
+   "insurer_price": null,
+   "item": "Table, Dining",
+   "kept": [
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQjR6LxDtVTFA_nqfWjr2aNolv1AzczOnRkIgMlaJfS6GySWR2LPWDFGGZ3PneQvSD2qMMfWYcArk7Ypsrxx_08Jx6L7_kBLl4Yx9l7gf8Nj1m1l36J4OONCw",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2649,
+      "currency": "USD",
+      "text": "$2,649"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 1987,
+      "currency": "USD",
+      "text": "$1,987.00"
+     },
+     "product_id": "g_eyJpZCI6IjY4MTYzNzUwODcyNTcyNzk2NTgiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "DutchCrafters.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Amish Oakland Double Pedestal Dining Table",
+     "url": "https://www.dutchcrafters.com/Amish-Chancellor-Double-Pedestal-Dining-Table/p/48459?so=1&utm_source=google&utm_medium=organic_shopping&utm_campaign=Amish%20Oakland%20Double%20Pedestal%20Dining%20Table&utm_term=48459&utm_content=235"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTUSNK1S3-Sz47RUr8MPSS-JWxmnlvmyFaSNV41r17IX-VoP7njyUr3VcpDUa_Ay2fIaMz_ICEW2GXjA3PdXJEZlC6OSLS82KFm3pL0fuEjIf-1SN3uWSgn",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2336,
+      "currency": "USD",
+      "text": "$2,336"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2102.4,
+      "currency": "USD",
+      "text": "$2,102.40"
+     },
+     "product_id": "g_eyJpZCI6IjI1MDIwNDk1NTcxNjQ4NjU4NjgiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Home and Timber",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Harrison Double Pedestal Dining Table | Home and Timber 48\" x 60\" / No Leaves / Cherry",
+     "url": "https://homeandtimber.com/products/harrison-double-pedestal-table?variant=8129265074265&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vItkIOl5zVvfx_AZc2kYcqJ8-elymZuiGinDKDm-GgzWIXZAXEhZmk"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT29ftefkRO4zFWzh9WNhikeCaIsHSCRJ_UJOFP-jQLWFDqXYDLb215bKvpUsXzYG9e41wpx3hyzeJWRAcjt1sLDfWMJQWk_ZGySW8Iz8Rv",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1554.57,
+      "currency": "USD",
+      "text": "$1,554.57"
+     },
+     "product_id": "g_eyJpZCI6IjM5NjU5NDc0NTk3ODMyNzMyODMiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": 4.2,
+     "review_count": 4,
+     "seller": null,
+     "shop": "Home Depot",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Furniture of America Shelun III Modern 82.5\" Rectangle Double Pedestal Wood Dining Table Rich Walnut",
+     "url": "https://www.homedepot.com/p/Furniture-of-America-Shelun-III-Rich-Walnut-Wood-82-5-in-Double-Pedestal-Base-Rectangle-Dining-Table-Seats-6-IDF-30003WN-T/333169782?source=shoppingads&locale=en-US&fp=ggl&srsltid=AYCX9vIbGikB5Z2ofMJPHRhSQVQeg7MuJLVwjkCFnNtUoxzzUES6xYu-SFs"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRKkk60sHlhn9TnwaIbiwcHOHhCl6xMrvTVNH1CTXrOfs3DgsAx7bi8pjwzQzHXnwp8U2g0fn64VacyYwoBa8UT1X_bf-57i9CeLbVZKKx5W5e3In27zHLT",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 6433,
+      "currency": "USD",
+      "text": "$6,433.00"
+     },
+     "product_id": "g_eyJpZCI6IjE3NDE3NTMzODUzODUxODYzNTI5IiwicSI6IlRhYmxlLCBEaW5pbmcgV29vZCwgRG91YmxlIHBlZGVzdGFsIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Cabinfield Woodworking",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Cabinfield Aviance Amish Double Pedestal Dining Table Brown Maple 48\" x 108",
+     "url": "https://www.cabinfield.com/product/dining-kitchen/aviance-amish-double-pedestal-dining-table-95439/variant-c4ca159f?srsltid=AYCX9vLY7wIk6uHwTS9FnlPAc4XBAMRSFgZ7-m6dHb5JLHQ86xjWxCae9Tc"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSujcRNJ5ZrJ5JOeQO1xkdhCEgOpeza-24cYLXgkS23_JFx-i0QDzKW4SmCJg3CdXzs3boZbEtWAixMW6er9y3YKAa6PsEtJQFf_8xWC6qKMveJN4m2NKgX",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 819,
+      "currency": "USD",
+      "text": "$819.00"
+     },
+     "product_id": "g_eyJpZCI6IjkzNjY5MDIzOTQ2NzU0MTczMTgiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Furniture Pick",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Jofran Brentwood Arbor Oak Double Pedestal Dining Table",
+     "url": "https://www.furniturepick.com/brentwood-arbor-oak-double-pedestal-dining-table-jofran-furniture-jo-2521-102b-102t.html?srsltid=AYCX9vLegiIXAEFoqLxlEV9FAZ7pc15PgTVRSKqDwqiIAlw5oyLNVWo2opI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRQU8kBRThbtwgc1Cg4mgG0yGnI7rQsz6HhfKjkfBV-wzZmP8VaJBWJNdhe0tzOT-sYRAEUYb13lPejVcwcYiaihGw_HxV2gHzzTKitaliivD9hjwHt3DgK",
+     "marketplace": false,
+     "original_price": {
+      "amount": 3331,
+      "currency": "USD",
+      "text": "$3,331"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2332,
+      "currency": "USD",
+      "text": "$2,332.00"
+     },
+     "product_id": "g_eyJpZCI6IjI1OTQ3ODEwNDIyNzk0MzgzMyIsInEiOiJUYWJsZSwgRGluaW5nIFdvb2QsIERvdWJsZSBwZWRlc3RhbCIsImMiOiJVUyJ9",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "DutchCrafters.com",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Amish Richville Double Pedestal Dining Table",
+     "url": "https://www.dutchcrafters.com/Amish-Richville-Double-Pedestal-Dining-Table/p/56059?so=1&utm_source=google&utm_medium=organic_shopping&utm_campaign=Amish%20Richville%20Double%20Pedestal%20Dining%20Table&utm_term=56059&utm_content=235"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRFSZtiI8OvM7kPJdkUbNFW6UPyWpwp3Tu7ZV0f-C9FmMuTqVPRhxd1zQbV1WVhxk8gzkhNf7tnuUjTFxpPb8HLq7v_jmUvEUBSlfEWGst5RPS4aePIiuML",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 2498,
+      "currency": "USD",
+      "text": "$2,498.00"
+     },
+     "product_id": "g_eyJpZCI6IjE0MDE2Njc1MzE2MTA5NDQ1MTEyIiwicSI6IlRhYmxlLCBEaW5pbmcgV29vZCwgRG91YmxlIHBlZGVzdGFsIiwiYyI6IlVTIn0",
+     "rating": 4.3,
+     "review_count": 11,
+     "seller": null,
+     "shop": "Anthropologie",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Scout Oval Double Pedestal Burl Wood Dining Table by Anthropologie",
+     "url": "https://www.anthropologie.com/shop/scout-oval-double-pedestal-burl-wood-dining-table?color=020&size=108%22&type=STANDARD&inventoryCountry=US&countryCode=US"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSN6URgYWF3f5xhftFW2y7NTORMPWy4auBBtV75zPxnzjVdLaZ9jx3ECHdt8fR9kvgeLY1IFEh_GDC7lDLRsibXobaJH_7-MEn_Y4P7ij2C",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 313.46,
+      "currency": "USD",
+      "text": "$313.46"
+     },
+     "product_id": "g_eyJpZCI6IjE2NjkwMDIxMTAyMTg3MzQ5ODQ1IiwicSI6IlRhYmxlLCBEaW5pbmcgV29vZCwgRG91YmxlIHBlZGVzdGFsIiwiYyI6IlVTIn0",
+     "rating": 1,
+     "review_count": 1,
+     "seller": null,
+     "shop": "Home Depot",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "ATHMILE Wood 78.74 in. Double Pedestal Dining Table Seats 8 with Adjustable Tabletop",
+     "url": "https://www.homedepot.com/p/ATHMILE-Natural-Wood-78-74-in-Double-Pedestal-Dining-Table-Seats-8-with-Adjustable-Tabletop-NAD-W6508H200-O/339535880?source=shoppingads&locale=en-US&fp=ggl&srsltid=AYCX9vJQUice1O45NVxLEaPnIwMbIyzfyXWvXDVF-je_26VXyu8ua6dl5XY"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRwN1oCg3rpKIvomMT9xUrUOfCQjHdgdXDk3e4ORyYstFvHgaacNjmK85cK8cjqj8utm1U5R1-fFS8uUE97UymBWRA0dtrCxYPE9pJ-LGC-dy2DWWjSoeHx",
+     "marketplace": false,
+     "original_price": {
+      "amount": 13770,
+      "currency": "USD",
+      "text": "$13,770"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 12393,
+      "currency": "USD",
+      "text": "$12,393.00"
+     },
+     "product_id": "g_eyJpZCI6IjQwMTQ0MzUxNDYwNjA3NzcxMDUiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Home and Timber",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Barrington Double Pedestal Table | Home and Timber 48\" x 72\" / 12 12\" Leaves / Walnut",
+     "url": "https://homeandtimber.com/products/barrington-double-pedestal-table?variant=45640797749439&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKOGPX9aSlZHHo2bHUH8PXwzGEPbLF0qwkphulP4LuyrU-8WsVxntI"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQCbHJEuG7CgRHIaaIvzP9by8yKQP5X3PfmXYIXpPhP3jsLxJ5pid0RLmJqGrB1QcbfgeJ2DOJ0C7s67K4sqoqW1JbGewqyu3Ecm1_jba53yd49pDKpDTmT",
+     "marketplace": false,
+     "original_price": {
+      "amount": 2896,
+      "currency": "USD",
+      "text": "$2,896"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2317.19,
+      "currency": "USD",
+      "text": "$2,317.19"
+     },
+     "product_id": "g_eyJpZCI6IjEzODA2ODc1NTYwNTk5NDY5NDAyIiwicSI6IlRhYmxlLCBEaW5pbmcgV29vZCwgRG91YmxlIHBlZGVzdGFsIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Bed Bath & Beyond",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Taran Designs Lawrence Solid Wood Double Pedestal Dining Table",
+     "url": "https://www.bedbathandbeyond.com/c/dining-furniture/dining-tables?t=24426&featuredproduct=41070690&featuredoption=84987075&ci_sku=44458606-000-001&cnc=US&srsltid=AYCX9vIhYPonjV5A0DYCgKFJa9ESdPyo6MBxc92AeZGpdaq4KkanXtehP6g"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSfop5pG8YWHM80ySsjr1MhuR0rKBS_H6slUg_JkwrFIAy3mUCTuHmsgqdlR3GB1VHlgXQrxEjtSWoaA3vB-lhCf_Bhb5f7D4FB_fqiVxTt590bLULp8zX4bA",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 759,
+      "currency": "USD",
+      "text": "$759.00"
+     },
+     "product_id": "g_eyJpZCI6IjE2NzE4NjgxNTIzODY2Nzk3MTE4IiwicSI6IlRhYmxlLCBEaW5pbmcgV29vZCwgRG91YmxlIHBlZGVzdGFsIiwiYyI6IlVTIn0",
+     "rating": null,
+     "review_count": null,
+     "seller": null,
+     "shop": "Furniture Pick",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Bernards Aurora Double Pedestal Table W/ Leaf",
+     "url": "https://www.furniturepick.com/everden-latte-double-pedestal-dining-table-bernards-bn-3198-500.html?srsltid=AYCX9vJ4sccMuem2ejIupof7WQSmwcnfoi8A8sliu7hiX2j0IgL6BT8v688"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/71u+D6H870L._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 219.99,
+      "currency": "USD",
+      "text": "$219.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhLNDhRMzVD",
+     "rating": 4,
+     "review_count": 6,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "71\" Oval Farmhouse Compact Dining Table for 6 People, Brown",
+     "url": "https://www.amazon.com/dp/B0HK48Q35C"
+    },
+    {
+     "availability": null,
+     "image_url": "https://m.media-amazon.com/images/I/71AEbJb7w1L._AC_UL320_.jpg",
+     "marketplace": false,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 225.99,
+      "currency": "USD",
+      "text": "$225.99"
+     },
+     "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdaVkpZMlhT",
+     "rating": 4.2,
+     "review_count": 21,
+     "seller": null,
+     "shop": "Amazon",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Oval Wood Dining Table for 4-8 with Double Pedestal Base, Kitchen Furniture",
+     "url": "https://www.amazon.com/dp/B0GZVJY2XS"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRlEh3hdrzDDjd1fpbHGCZc1T9WXosEkJVmMVj8rBQQ9SOCCyRwLb1L-ckj4ec5JRmL1Vfxs-V_wKjg0pGrRlEQCnS3G5kysNtcfCe6Wxla6PITiLJZs1WwRg",
+     "marketplace": true,
+     "original_price": null,
+     "other_market": false,
+     "price": {
+      "amount": 1433.6,
+      "currency": "USD",
+      "text": "$1,433.60"
+     },
+     "product_id": "g_eyJpZCI6IjQwMjExNjk1NTAxNTM0NzUzMDkiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "Bison Commerce",
+     "shop": "Walmart - Bison Commerce",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Taran Designs Elyria 75\" Live Edge Solid Wood Double Pedestal Dining Table",
+     "url": "https://www.walmart.com/ip/Taran-Designs-Bristol-75-Live-Edge-Solid-Wood-Dining-Table-in-Dark-Brown/5292375110?wmlspartner=wlpa&selectedSellerId=1377&veh=seo_fpl&cn=google"
+    },
+    {
+     "availability": null,
+     "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSgYia0flmG_dbnbccJr2YFEvB-xeyBDdUOT_io-rExQwGdTHR5ej3vxefYE08VVLuxWv0n7P7zt_5YM8VHeS-aQbvT7tIMQGdUZAeInkHT",
+     "marketplace": true,
+     "original_price": {
+      "amount": 2688,
+      "currency": "USD",
+      "text": "$2,688"
+     },
+     "other_market": false,
+     "price": {
+      "amount": 2424.39,
+      "currency": "USD",
+      "text": "$2,424.39"
+     },
+     "product_id": "g_eyJpZCI6Ijk4MTU0NTY0MzgxNDU3NDczNDgiLCJxIjoiVGFibGUsIERpbmluZyBXb29kLCBEb3VibGUgcGVkZXN0YWwiLCJjIjoiVVMifQ",
+     "rating": null,
+     "review_count": null,
+     "seller": "DecoTales",
+     "shop": "Walmart - DecoTales",
+     "shop_country": null,
+     "sponsored": false,
+     "title": "Homeroots 75 inch Dark Brown Wood Double Pedestal Base Dining Table",
+     "url": "https://www.walmart.com/ip/HomeRoots-554334-30-x-75-x-42-in-Dark-Brown-Wood-Double-Pedestal-Base-Dining-Table/21309911004?wmlspartner=wlpa&selectedSellerId=103088602&veh=seo_fpl&cn=google"
+    }
+   ],
+   "lane": "C",
+   "model": null,
+   "model_col": null,
+   "own_price": 14569.0,
+   "own_total": 14569.0,
+   "qty": 1.0,
+   "query": "Table, Dining Wood, Double pedestal",
+   "rcv": 2498.0,
+   "rcv_each": 2498.0,
+   "reason": "no brand; category plus markers (description)",
+   "rejected": [],
+   "room": "Furniture",
+   "row_no": 26,
+   "secondhand_basis": null,
+   "shop": null,
+   "spec": null,
+   "sub": "Tables",
+   "tier": 0,
+   "tier_marker": null,
+   "under_valued": null
+  }
+ ],
+ "sha256_keluaran_penuh": "43141bf10c010cd31045e8e6ba55a48232f3cc20cfc35b79ee6c5b0c59f82905"
+}
