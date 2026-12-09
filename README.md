@@ -1,0 +1,70 @@
+# ProofPrice
+
+Defensible replacement-cost pricing for home contents insurance claims.
+
+A contents claim arrives as a spreadsheet with the replacement-cost column
+empty. Someone has to fill it, and that figure has to survive an adjuster
+reading it line by line. ProofPrice reads the claim file, prices what it can
+against real listings, and **refuses the rows it cannot price** rather than
+inventing a number for them.
+
+The refusal is the point. A priced row carries its comparables, the date they
+were read, the discarded listings and the arithmetic. A refused row says why.
+
+## Run it
+
+```powershell
+pip install -r requirements.txt
+python -m streamlit run proofprice/app.py
+```
+
+Opens at http://localhost:8501. Pick **Sample claim → Hyde household
+inventory** to see it work without supplying a file.
+
+Prices are served from `proofprice/data/prices.json`, a committed cache, so a
+demo never needs the network or a key.
+
+## Fetching fresh prices
+
+Only needed to extend the cache. Copy `.env.example` to `.env` and fill in the
+key, or set it for the shell:
+
+```powershell
+$env:DATAWEBOT_API_KEY = "<key>"
+```
+
+The key is read from the environment only. It is never written to a file that
+git tracks — `.env` is gitignored, and there is no key anywhere in this tree.
+
+Pricing costs credits. Run without `--yes` first to see the cost:
+
+```powershell
+python -m proofprice.fetch_prices proofprice/samples/hyde-household-inventory.xls hyde --limit=64
+```
+
+## Layout
+
+| Path | What |
+|---|---|
+| `proofprice/app.py` | the Streamlit app, four screens |
+| `proofprice/readers.py`, `mapping.py` | read any claim workbook, map its columns |
+| `proofprice/classify.py`, `brands.py` | sort each row into a pricing lane |
+| `proofprice/fetch_prices.py` | the only module that spends credits |
+| `proofprice/pricing.py`, `valuation.py`, `secondhand.py` | price band, RCV, depreciation, ACV |
+| `proofprice/export.py` | write back to Excel with a Sources sheet |
+| `proofprice/data/prices.json` | cached listings, so the demo is offline |
+| `proofprice/samples/` | six real-shaped claim workbooks |
+| `docs/` | narration script and the written business case |
+
+`proofprice/README.md` goes into the engine in detail — the four lanes, what
+each stage costs, and how a row gets refused.
+
+## Data in this repo
+
+The sample workbooks ship as demo data. Their identity blocks have been
+scrubbed: the two Encircle exports carried a name and a claim id, now replaced
+with `A. Sample` and `DEMO-0001`; the Hyde inventory arrived already redacted
+to `__a`/`__b`; `riverside` is synthetic (`M. Alvarez`, `RR-4417`).
+
+No addresses, phone numbers or policy numbers appear in any of them. The
+identity block is not read by the app in any case -- it parses the item rows.

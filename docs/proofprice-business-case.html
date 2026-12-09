@@ -1,0 +1,1208 @@
+<title>ProofPrice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+/* Layout: centered reading column; dim charcoal bands alternating with white, app windows always light so they lift off the dim ground. */
+:root{
+  --bg:#FAFAF9; --surface:#FFFFFF; --surface-2:#F4F4F2; --surface-3:#EDEDEA;
+  --ink:#141414; --ink-2:#6B6B68; --ink-3:#9A9A96;
+  --line:#E8E8E5; --line-2:#DAD9D5;
+  --under:#9C4A3F; --under-bg:#FBF1EF;
+  --ok:#3F6B4F; --ok-bg:#F0F5F1;
+  --hold:#8A6A33; --hold-bg:#FAF4E9;
+  --dim-ground:#1C1C1A;
+  --shadow-sm:0 1px 2px rgba(20,20,20,.04), 0 2px 8px rgba(20,20,20,.04);
+  --shadow-lg:0 2px 4px rgba(20,20,20,.05), 0 24px 60px rgba(20,20,20,.12);
+  --f-display:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --f-body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121211; --surface:#1A1A18; --surface-2:#211F1E; --surface-3:#2A2A27;
+  --ink:#F2F1EE; --ink-2:#A3A29D; --ink-3:#77766F;
+  --line:#2A2A27; --line-2:#383834;
+  --under:#D98A7E; --under-bg:#2A1A17;
+  --ok:#8EB89C; --ok-bg:#16231A;
+  --hold:#D4B277; --hold-bg:#241D12;
+  --dim-ground:#090908;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --shadow-lg:0 2px 4px rgba(0,0,0,.4), 0 24px 60px rgba(0,0,0,.6);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#121211; --surface:#1A1A18; --surface-2:#211F1E; --surface-3:#2A2A27;
+  --ink:#F2F1EE; --ink-2:#A3A29D; --ink-3:#77766F;
+  --line:#2A2A27; --line-2:#383834;
+  --under:#D98A7E; --under-bg:#2A1A17;
+  --ok:#8EB89C; --ok-bg:#16231A;
+  --hold:#D4B277; --hold-bg:#241D12;
+  --dim-ground:#090908;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --shadow-lg:0 2px 4px rgba(0,0,0,.4), 0 24px 60px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7;margin:0;-webkit-font-smoothing:antialiased}
+
+/* dim band re-points the same tokens at a charcoal palette */
+.dim{
+  --surface:#242421; --surface-2:#1F1F1D; --surface-3:#2C2C29;
+  --ink:#F4F3F0; --ink-2:#A6A59F; --ink-3:#77766E;
+  --line:#2C2C29; --line-2:#3A3A36;
+  --under:#DD9084; --under-bg:#2A1A17;
+  --ok:#93BBA0; --ok-bg:#16231A;
+  --hold:#D7B67D; --hold-bg:#241D12;
+  background:var(--dim-ground);color:var(--ink);
+}
+
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.col{max-width:660px;margin:0 auto}
+.col-wide{max-width:960px;margin:0 auto}
+
+h1,h2,h3,h4{margin:0;text-wrap:balance}
+h1{font-family:var(--f-display);font-size:clamp(40px,7.6vw,80px);font-weight:400;line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(26px,4.4vw,40px);font-weight:500;line-height:1.16;letter-spacing:-.03em}
+h3{font-size:19px;font-weight:500;letter-spacing:-.018em;margin-bottom:10px}
+h4{font-size:14.5px;font-weight:500;letter-spacing:-.008em;margin-bottom:5px}
+p{margin:0 0 16px}
+a{color:var(--ink);text-decoration-color:var(--line-2);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--ink-3)}
+.serif{font-family:var(--f-display);font-weight:400}
+strong{font-weight:500;color:var(--ink)}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:26px}
+.logo{font-weight:500;font-size:17px;letter-spacing:-.03em;display:flex;align-items:center;gap:9px}
+.mk{width:17px;height:17px;flex:none;position:relative;display:inline-block}
+.mk i{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--ink);opacity:.82}
+.mk i:nth-child(1){left:0;top:0}
+.mk i:nth-child(2){right:0;top:1px;opacity:.5}
+.mk i:nth-child(3){left:3px;bottom:0;opacity:.66}
+.pill-btn{font-size:13.5px;font-weight:500;padding:9px 20px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);white-space:nowrap}
+
+.hero{text-align:center;padding-block:66px 48px}
+.hero .sub{font-size:18px;color:var(--ink-2);max-width:46ch;margin:24px auto 0;line-height:1.56}
+.hero .meta{font-size:13.5px;color:var(--ink-3);margin-top:34px}
+.hero .meta b{font-weight:500;color:var(--ink-2)}
+.statusline{max-width:620px;margin:26px auto 0;display:grid;gap:7px;font-size:13px;color:var(--ink-3);text-align:left}
+.statusline div{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.statusline span:first-child{color:var(--ink-3)}
+.statusline span:last-child{color:var(--ink-2)}
+
+.rail{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.rail-track{display:flex;gap:10px;width:max-content;animation:glide 52s linear infinite;padding-block:16px}
+@keyframes glide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.rail-track{animation:none}}
+.chip{display:flex;align-items:center;gap:11px;padding:11px 19px 11px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);white-space:nowrap}
+.chip svg{width:22px;height:22px;flex:none;stroke:var(--ink-2);stroke-width:1.25;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.chip .nm{font-size:14px;font-weight:500;letter-spacing:-.01em}
+.chip .pr{font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink-3);padding-left:11px;border-left:1px solid var(--line)}
+.chip .pr.hold{color:var(--hold)}
+
+section{padding-block:76px}
+section.tight{padding-block:48px}
+.eyebrow{font-size:13px;font-weight:500;color:var(--ink-3);margin-bottom:14px}
+.center{text-align:center}
+.lead{font-size:18px;color:var(--ink-2);max-width:48ch;margin:20px auto 0;line-height:1.58}
+.body{color:var(--ink-2);font-size:17px}
+.statement{font-family:var(--f-display);font-size:clamp(27px,4.6vw,44px);line-height:1.18;letter-spacing:-.02em;text-align:center;max-width:20ch;margin:0 auto}
+.statement em{font-style:italic;color:var(--ink-2)}
+
+.steps{display:grid;gap:14px;margin-top:40px}
+.stepcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:30px 1fr;gap:18px;align-items:start}
+.stepcard .n{font-size:13px;color:var(--ink-3);padding-top:3px;font-variant-numeric:tabular-nums}
+.stepcard .bd{min-width:0}
+.stepcard p{margin:0;color:var(--ink-2);font-size:15px}
+
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:14px;margin-top:40px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:var(--shadow-sm);text-align:center}
+.fig .v{font-family:var(--f-display);font-size:38px;line-height:1;display:block;letter-spacing:-.02em}
+.fig .l{font-size:14px;color:var(--ink-2);margin-top:13px;display:block;line-height:1.45}
+
+/* app window keeps the light product palette inside any band */
+.win{
+  --surface:#FFFFFF; --surface-2:#F5F5F3; --surface-3:#EDEDEA;
+  --ink:#141414; --ink-2:#6B6B68; --ink-3:#9A9A96;
+  --line:#E8E8E5; --line-2:#DAD9D5;
+  --under:#9C4A3F; --under-bg:#FBF1EF;
+  --ok:#3F6B4F; --ok-bg:#F0F5F1;
+  --hold:#8A6A33; --hold-bg:#FAF4E9;
+  border-radius:22px;background:var(--surface);color:var(--ink);
+  box-shadow:var(--shadow-lg);overflow:hidden;margin:26px 0 12px;border:1px solid var(--line)
+}
+.app{display:grid;grid-template-columns:216px 1fr}
+@media(max-width:720px){.app{grid-template-columns:1fr}.side{display:none}}
+.side{background:var(--surface-2);border-right:1px solid var(--line);padding:16px 12px;min-width:0}
+.side-top{display:flex;align-items:center;gap:8px;padding:0 6px 14px}
+.side-top .nm{font-weight:500;font-size:14.5px;letter-spacing:-.03em}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13.5px;color:var(--ink-3);margin-bottom:16px}
+.search svg{width:14px;height:14px;stroke:var(--ink-3);fill:none;stroke-width:1.6;flex:none}
+.side-lbl{font-size:12px;color:var(--ink-3);padding:2px 9px 9px}
+.sitem{display:flex;align-items:center;gap:11px;padding:10px;border-radius:14px;min-width:0}
+.sitem.on{background:var(--surface);box-shadow:var(--shadow-sm)}
+.sitem .av{width:29px;height:29px;border-radius:50%;background:var(--surface-3);flex:none;display:grid;place-items:center}
+.sitem .av svg{width:15px;height:15px;stroke:var(--ink-2);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.sitem .tx{min-width:0;flex:1}
+.sitem .t1{display:block;font-size:13.5px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sitem .t2{display:block;font-size:12px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.main{padding:26px 28px;min-width:0}
+.main-h{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.main-h .ttl{font-size:17.5px;font-weight:500;letter-spacing:-.028em}
+.main-h .mt{font-size:13px;color:var(--ink-3)}
+
+.go{display:inline-block;font-size:13.5px;font-weight:500;padding:10px 22px;border-radius:999px;background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.go.alt{background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-sm)}
+
+.drop{border:1px dashed var(--line-2);border-radius:18px;background:var(--surface-2);padding:42px 20px;text-align:center}
+.drop .t{font-size:16.5px;font-weight:500;letter-spacing:-.015em}
+.drop .s{font-size:13.5px;color:var(--ink-3);margin-top:5px}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:18px}
+.fbox label{display:block;font-size:12.5px;color:var(--ink-3);margin-bottom:6px;padding-left:3px}
+.fbox .b{border:1px solid var(--line);border-radius:999px;background:var(--surface-2);padding:8px 15px;font-size:13px}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(134px,1fr));gap:10px;margin-bottom:20px}
+.tile{border-radius:18px;padding:17px 18px;background:var(--surface-2)}
+.tile .l{font-size:12.5px;color:var(--ink-3);display:block}
+.tile .v{font-family:var(--f-display);font-size:29px;line-height:1.05;display:block;margin-top:8px;letter-spacing:-.02em}
+.tile .s{font-size:12px;color:var(--ink-3);display:block;margin-top:4px}
+
+.rows{display:grid;gap:3px}
+.row{display:grid;grid-template-columns:36px 1fr auto;gap:15px;align-items:center;padding:14px;border-radius:16px;min-width:0}
+.row.u{background:var(--under-bg)}
+.row.h{background:var(--surface-2)}
+.row .th{width:36px;height:36px;border-radius:50%;background:var(--surface-3);display:grid;place-items:center;flex:none}
+.row.u .th{background:var(--surface)}
+.row .th svg{width:18px;height:18px;stroke:var(--ink-2);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.row .mid{min-width:0}
+.row .n1{display:block;font-size:14.5px;font-weight:500;letter-spacing:-.012em;line-height:1.35;overflow-wrap:anywhere}
+.row .n2{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.4;overflow-wrap:anywhere}
+.row .end{display:flex;align-items:center;gap:14px;flex:none}
+.row .num{font-size:14px;font-variant-numeric:tabular-nums;text-align:right;min-width:58px}
+.row .num .sm{display:block;font-size:11.5px;color:var(--ink-3)}
+@media(max-width:560px){
+  .row{grid-template-columns:36px 1fr;row-gap:8px}
+  .row .end{grid-column:2;justify-content:flex-start;flex-wrap:wrap}
+  .row .num{text-align:left;min-width:0}
+}
+.rowhead{display:grid;grid-template-columns:36px 1fr auto;gap:15px;padding:0 14px 9px;font-size:12px;color:var(--ink-3)}
+.rowhead .end{display:flex;gap:14px}
+.rowhead .num{min-width:58px;text-align:right}
+@media(max-width:560px){.rowhead{display:none}}
+.rowsum{display:flex;justify-content:space-between;gap:14px;align-items:baseline;margin-top:12px;padding:15px 14px 0;border-top:1px solid var(--line);font-size:14px}
+.rowsum .lb{font-weight:500}
+.rowsum .vl{font-variant-numeric:tabular-nums;display:flex;gap:18px}
+
+.tag{display:inline-block;font-size:12px;font-weight:500;padding:3px 11px;border-radius:999px;white-space:nowrap;line-height:1.7}
+.t-u{color:var(--under);background:var(--under-bg)}
+.t-o{color:var(--ok);background:var(--ok-bg)}
+.t-h{color:var(--hold);background:var(--hold-bg)}
+.t-m{color:var(--ink-3);background:var(--surface-3)}
+
+.ev{border-radius:16px;background:var(--surface-2);padding:18px;margin-top:12px}
+.ev-h{font-size:12.5px;color:var(--ink-3);margin-bottom:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ln{display:flex;justify-content:space-between;gap:14px;padding:10px 0;font-size:14px}
+.ln+.ln{border-top:1px solid var(--line)}
+.ln .t{min-width:0;overflow-wrap:anywhere;line-height:1.5}
+.ln .sh{display:block;font-size:12px;color:var(--ink-3)}
+.ln .a{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+.cap{text-align:center;font-size:13.5px;color:var(--ink-3);max-width:58ch;margin:0 auto 44px;line-height:1.55}
+
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface);margin-top:30px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+th{text-align:left;font-weight:500;font-size:12.5px;color:var(--ink-3);padding:13px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+tbody tr:last-child td{border-bottom:0}
+tr.total td{border-top:1px solid var(--line-2);font-weight:500;background:var(--surface-2)}
+.r{text-align:right;font-variant-numeric:tabular-nums}
+.nums td.r,td.n{font-variant-numeric:tabular-nums}
+tr.hm td{background:var(--surface-2);color:var(--ink-3)}
+td b{font-weight:500}
+td .sub{display:block;font-size:12.5px;color:var(--ink-3);margin-top:2px}
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:var(--shadow-sm);margin-top:34px}
+.note h4{margin-top:0}
+.note p{color:var(--ink-2);font-size:15px}
+.note p:last-child{margin-bottom:0}
+.fine{font-size:13px;color:var(--ink-3);line-height:1.6}
+.ship{display:grid;gap:11px;margin-top:34px}
+.ship div{display:grid;grid-template-columns:20px 1fr;gap:14px;align-items:start;font-size:15.5px}
+.ship .d{width:7px;height:7px;border-radius:50%;background:var(--ink);margin-top:10px}
+.ship .d.o{background:transparent;border:1px solid var(--line-2)}
+hr.rule{border:0;border-top:1px solid var(--line);margin:0}
+
+/* --- additions for the full document --- */
+.pts{display:grid;gap:18px;margin-top:34px}
+.pt{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:start;padding-top:18px;border-top:1px solid var(--line)}
+.pt .k{font-size:14px;font-weight:500;letter-spacing:-.01em;padding-top:1px}
+.pt .v{font-size:15.5px;color:var(--ink-2);line-height:1.6}
+@media(max-width:560px){.pt{grid-template-columns:1fr;gap:6px}}
+
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:34px}
+.fl{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow-sm)}
+.fl .s{font-size:12px;color:var(--ink-3);display:block}
+.fl .n{font-size:15px;font-weight:500;letter-spacing:-.014em;display:block;margin:7px 0 6px}
+.fl .d{font-size:13.5px;color:var(--ink-2);line-height:1.5;display:block}
+
+.shot{margin:34px 0 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow-sm)}
+.shot img{display:block;width:100%;height:auto;background:#fff}
+.shot figcaption{font-size:13px;color:var(--ink-2);line-height:1.6;padding:16px 20px;border-top:1px solid var(--line);background:var(--surface-2)}
+.shot figcaption b{color:var(--ink);font-weight:500}
+
+.srcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:0 32px;margin-top:30px}
+.srcs a{display:block;font-size:14px;color:var(--ink-2);padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;line-height:1.45}
+.srcs a:hover{color:var(--ink)}
+
+.refs{display:grid;gap:14px;margin-top:30px}
+.ref{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:var(--shadow-sm)}
+.ref-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.ref-h .no{font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.ref-h .nm{font-size:15.5px;font-weight:500;letter-spacing:-.015em}
+.ref dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:8px 18px;font-size:14px}
+.ref dt{color:var(--ink-3)}
+.ref dd{margin:0;color:var(--ink-2);line-height:1.55}
+@media(max-width:560px){.ref dl{grid-template-columns:1fr;gap:2px}.ref dd{margin-bottom:8px}}
+.grp{font-size:13px;font-weight:500;color:var(--ink-3);margin:34px 0 -4px}
+code{font-family:inherit;font-weight:500;color:var(--ink);background:var(--surface-3);border-radius:5px;padding:1px 6px;font-size:.94em}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="i-tv"><rect x="6" y="10" width="36" height="23" rx="1.5"/><path d="M18 39h12M24 33v6"/></g>
+<g id="i-sofa"><path d="M8 25v11M40 25v11M8 28h32"/><path d="M11 25V17a3 3 0 013-3h20a3 3 0 013 3v8"/><path d="M8 36h32"/></g>
+<g id="i-lap"><rect x="11" y="12" width="26" height="18" rx="1.5"/><path d="M6 34h36l-3-4H9z"/></g>
+<g id="i-rice"><path d="M11 19h26v15a3 3 0 01-3 3H14a3 3 0 01-3-3z"/><path d="M9 19h30M20 14h8M24 10v4"/></g>
+<g id="i-shoe"><path d="M7 31c5 0 8-2 11-6s6-9 11-9c3 0 4 2 4 5 0 4 5 4 8 5v5z"/><path d="M7 31h34v4H7z"/></g>
+<g id="i-cof"><path d="M13 9h21v12a10.5 10.5 0 01-21 0z"/><path d="M34 13h4a3 3 0 010 6h-4M16 37h15"/></g>
+<g id="i-rug"><path d="M6 33l9-18h18l9 18z"/><path d="M15 24h18M12 28h24"/></g>
+<g id="i-chair"><path d="M16 10h12v14H16z"/><path d="M12 27h24M24 27v8"/><path d="M16 39l8-4 8 4"/></g>
+<g id="i-home"><path d="M8 22L24 9l16 13"/><path d="M12 20v18h24V20"/></g>
+</defs></svg>
+
+<div class="wrap">
+  <nav class="nav">
+    <div class="logo"><span class="mk"><i></i><i></i><i></i></span> ProofPrice</div>
+    <span class="pill-btn">Request access</span>
+  </nav>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <h1>Defensible pricing<br>for contents claims</h1>
+    <p class="sub">Upload a list of damaged items. Get like-kind replacement prices with store, link and date, the depreciated value, and an audit of the insurer&rsquo;s own estimate. Powered by datawebot.</p>
+    <div class="meta">datawebot Hackathon &middot; December 2026 &middot; Builder: <b>Teofilus Salomo Siauta</b> (Magpie)</div>
+    <div class="statusline">
+      <div><span>Status</span><span>Working prototype (Streamlit, demo mode), plus the first live datawebot test on 2 Dec 2026 &mdash; amazon.com, 6 credits.</span></div>
+      <div><span>Version</span><span>Full documentation, including answers to reviewer feedback: input, mock, estimate, real case.</span></div>
+    </div>
+  </header>
+</div>
+
+<div class="rail" aria-hidden="true">
+  <div class="rail-track">
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-tv"/></svg><span class="nm">55&quot; QLED TV</span><span class="pr">$573</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-sofa"/></svg><span class="nm">Sofa</span><span class="pr hold">needs photo</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-lap"/></svg><span class="nm">Dell XPS 13</span><span class="pr">$999</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-rice"/></svg><span class="nm">Rice cooker</span><span class="pr">$189</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-shoe"/></svg><span class="nm">Nike Pegasus 40</span><span class="pr">$130</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-cof"/></svg><span class="nm">Keurig K-Elite</span><span class="pr">$149</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-rug"/></svg><span class="nm">5&times;8 area rug</span><span class="pr hold">needs photo</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-chair"/></svg><span class="nm">Herman Miller Aeron</span><span class="pr">$1,495</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-tv"/></svg><span class="nm">55&quot; QLED TV</span><span class="pr">$573</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-sofa"/></svg><span class="nm">Sofa</span><span class="pr hold">needs photo</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-lap"/></svg><span class="nm">Dell XPS 13</span><span class="pr">$999</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-rice"/></svg><span class="nm">Rice cooker</span><span class="pr">$189</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-shoe"/></svg><span class="nm">Nike Pegasus 40</span><span class="pr">$130</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-cof"/></svg><span class="nm">Keurig K-Elite</span><span class="pr">$149</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-rug"/></svg><span class="nm">5&times;8 area rug</span><span class="pr hold">needs photo</span></div>
+    <div class="chip"><svg viewBox="0 0 48 48"><use href="#i-chair"/></svg><span class="nm">Herman Miller Aeron</span><span class="pr">$1,495</span></div>
+  </div>
+</div>
+
+<!-- 1. SUMMARY -->
+<div class="dim">
+  <div class="wrap">
+    <section>
+      <div class="col center">
+        <div class="eyebrow">01 &mdash; Summary</div>
+        <h2>The market already pays about a dollar an item</h2>
+      </div>
+      <div class="col-wide">
+        <div class="figs">
+          <div class="fig"><span class="v serif">62,582</span><span class="l">US damage-restoration businesses</span></div>
+          <div class="fig"><span class="v serif">$1.00</span><span class="l">paid to a human per line item priced</span></div>
+          <div class="fig"><span class="v serif">~$0.026</span><span class="l">datawebot data cost per item</span></div>
+          <div class="fig"><span class="v serif">3 layers</span><span class="l">of review every contents list goes through</span></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="pts">
+          <div class="pt"><span class="k">Problem</span><span class="v">After a flood or fire, every damaged item in a home must be listed with a replacement price for the insurance claim. Lists run to hundreds of items, are priced one by one by hand, and insurers often value items low.</span></div>
+          <div class="pt"><span class="k">Solution</span><span class="v">ProofPrice takes the list &mdash; Excel, CSV or pasted text &mdash; and returns, per item: a like-kind replacement, a low/mid/high price range across real stores, store with link and date checked, a like-kind rationale, RCV and ACV, a confidence label, and a flag when the insurer&rsquo;s price sits below market.</span></div>
+          <div class="pt"><span class="k">Who pays</span><span class="v">Businesses on the policyholder side: restoration companies, public adjusters, contents valuation consultants, and the VA and freelance back-offices that price lists for them. <strong>Not insurers</strong> &mdash; they are already served by Verisk and Cotality, and they are the counter-party our buyers negotiate with.</span></div>
+          <div class="pt"><span class="k">Why datawebot</span><span class="v">The work is literally searching online stores for each item. datawebot searches across shops &mdash; Amazon in 20 countries, Walmart, Best Buy, Target, Wayfair, Costco &mdash; and returns structured prices, so a 100-item claim costs about $2.60 in data.</span></div>
+          <div class="pt"><span class="k">Honest framing</span><span class="v">The output is a draft that is 90% done and fast to review &mdash; not a replacement for human sign-off. Every price carries a link and a date so reviewers, and the insurer, can verify it.</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- 2. BACKGROUND -->
+<div class="wrap">
+  <section>
+    <div class="col">
+      <div class="eyebrow">02 &mdash; Background</div>
+      <h2>How a contents claim actually works</h2>
+      <p class="body" style="margin-top:22px">A home insurance claim has two parts: <strong>the building</strong>, and <strong>the contents</strong> &mdash; furniture, electronics, clothing, appliances. For contents, the policyholder or their representative must produce an itemized list: what was lost, the quantity, the age, and the cost to replace it.</p>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Term</th><th>Meaning</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td><b>RCV</b><span class="sub">Replacement Cost Value</span></td><td>Price to buy a new, equivalent item today</td><td>Starting point of every line</td></tr>
+            <tr><td><b>ACV</b><span class="sub">Actual Cash Value</span></td><td>RCV minus depreciation for age and wear</td><td>What many policies pay first</td></tr>
+            <tr><td><b>LKQ</b><span class="sub">Like kind and quality</span></td><td>Replacement must be equivalent in brand tier, size and spec &mdash; not the cheapest</td><td>Main source of disputes</td></tr>
+            <tr><td><b>Schedule of Loss</b></td><td>The priced item list submitted to the insurer</td><td>The deliverable ProofPrice fills in</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="col">
+      <p class="body" style="margin-top:30px">Claims are frequent and large: US home insurance sees about <strong>5.53 property-damage claims per 100 insured homes per year, averaging $16,857 per claim</strong> (2019&ndash;2023) &mdash; <a href="https://www.hippo.com/learn-center/home-insurance-statistics">Hippo, citing III/ISO</a>.</p>
+      <h3 style="margin-top:40px">Why pricing contents is painful</h3>
+      <div class="steps" style="margin-top:20px">
+        <div class="stepcard"><span class="n">01</span><div class="bd"><h4>Slow</h4><p>CoreLogic writes that a personal-items estimate can take <em>months</em> of internet research to locate replacement prices (<a href="https://www.carriermanagement.com/features/2024/10/15/293516.htm">Carrier Management</a>). A fire victim on a forum describes adding to his spreadsheet for weeks before submitting it (<a href="https://www.garagejournal.com/forum/goto/post?id=7548263">Garage Journal</a>).</p></div></div>
+        <div class="stepcard"><span class="n">02</span><div class="bd"><h4>Inaccurate</h4><p>Even diligent adjusters still end up over- or under-pricing items (<a href="https://www.insurancejournal.com/perspectives/cotality/overcoming-the-challenges-of-personal-items-estimation.htm">Insurance Journal / CoreLogic</a>).</p></div></div>
+        <div class="stepcard"><span class="n">03</span><div class="bd"><h4>Lowballed</h4><p>A policyholder reports the insurer&rsquo;s system priced one item from its generic name at about <strong>40&times; less</strong> than the real replacement cost (<a href="https://uphelp.org/ask-an-expert/question/what-insurance-does-with-the-personal-property-list/">United Policyholders</a>). UP also warns that adjusters are trained to control payouts (<a href="https://uphelp.org/claim-guidance-publications/home-inventory-and-contents-claim-tips/">UP tips</a>).</p></div></div>
+        <div class="stepcard"><span class="n">04</span><div class="bd"><h4>No proof means you lose</h4><p>In a FEMA flood-claim appeal, policyholders who said they were paid for lower-quality furniture lost, because they submitted no evidence of quality and cost (<a href="https://www.floodsmart.gov/es/node/381">FloodSmart / FEMA</a>).</p></div></div>
+        <div class="stepcard"><span class="n">05</span><div class="bd"><h4>Emotional toll</h4><p>A family member describes a fire survivor becoming physically ill after sessions of remembering and pricing items (<a href="https://uphelp.org/claim-guidance-publications/survivors-speak-strategies-for-preparing-your-home-inventory/">UP Survivors Speak</a>).</p></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="dim">
+  <div class="wrap">
+    <section class="center">
+      <div class="col">
+        <p class="statement">After a fire, <em>it isn&rsquo;t only the things that are gone.</em></p>
+        <p class="lead">The proof is gone too. And without proof, whatever number the insurer offers becomes the number you accept.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- 3. HOW IT IS SOLVED TODAY -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">03 &mdash; Today</div>
+      <h2>How this work gets done now</h2>
+      <p class="lead">Five different kinds of supplier already sell the exact labour ProofPrice automates &mdash; which is the clearest evidence that the work is worth paying for.</p>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Method</th><th>Who does it</th><th>Cost signal</th></tr></thead>
+          <tbody>
+            <tr><td><b>Manual web search into Excel</b></td><td>Restoration staff and policyholders. UP even advises building &lsquo;mock shopping lists&rsquo; on retailer sites and saving PDFs (<a href="https://uphelp.org/claim-guidance-publications/home-inventory-and-contents-claim-tips/">UP</a>)</td><td>Hours to weeks per claim</td></tr>
+            <tr><td><b>Per-item pricing contractors</b></td><td>Accuserve Solutions hires remote &lsquo;1099 Pricing Specialists&rsquo; to review contents lists and research replacements (<a href="https://jobgether.com/offer/6a22604df8af0ea2c406e8cb-1099-pricing-specialist">Jobgether</a>)</td><td><b>$1.00 per line item</b></td></tr>
+            <tr><td><b>Freelancers</b></td><td>Upwork and Fiverr gigs selling claim-ready inventories and replacement-cost research (<a href="https://www.upwork.com/services/product/admin-customer-support-a-claim-ready-personal-property-inventory-and-report-2062395713097637928">Upwork</a>, <a href="https://fiverr.com/onalee_grey/create-your-renters-claim-ready-property-damage-report">Fiverr</a>)</td><td>+$50 add-on for replacement-cost research</td></tr>
+            <tr><td><b>VA back-offices</b></td><td>Outsource Access supplies Xactimate-trained remote specialists to restoration firms (<a href="https://outsourceaccess.com/xactimate-virtual-assistants/">Outsource Access</a>)</td><td>Monthly retainer</td></tr>
+            <tr><td><b>Valuation consultants</b></td><td><a href="https://www.yagroup.com/services/contents/">YA Group</a> (RCV/ACV valuations, inventory verification), MaxContents, and the Contents Pricing Network listed by <a href="https://uphelp.org/sponsor-category/contents-help/">UP</a></td><td>From $249 per estimate; <a href="https://itemassist.com/">Item Assist</a> from $75</td></tr>
+            <tr><td><b>Software</b></td><td>Contents.team, iCat, AdjustSquare, XactContents &mdash; see section 06</td><td>$250&ndash;$299/month plus setup and overage</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="col">
+      <div class="note">
+        <h4>The takeaway</h4>
+        <p>The market already pays roughly <strong>$1 per item</strong>, or $250&ndash;$299 a month, for exactly the work ProofPrice automates. datawebot data costs about <strong>2.6 cents per item</strong>.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 4. WHO WE SELL TO -->
+<div class="dim">
+  <div class="wrap">
+    <section>
+      <div class="col center">
+        <div class="eyebrow">04 &mdash; Buyers</div>
+        <h2>Who we sell to, and who we don&rsquo;t</h2>
+      </div>
+      <div class="col-wide">
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Segment</th><th>Who</th><th>Why they buy ProofPrice</th></tr></thead>
+            <tbody>
+              <tr><td><b>Restoration companies</b><span class="sub">primary</span></td><td>Franchise owners &mdash; SERVPRO, Paul Davis, ServiceMaster &mdash; and independents. They pack out, photograph and list contents</td><td>Turns days of pricing into minutes; a priced, sourced list gets approved and paid faster</td></tr>
+              <tr><td><b>Public adjusters</b></td><td>Licensed representatives hired by the homeowner, paid a percentage of the settlement; fee caps vary by state</td><td>The under-valued audit directly raises the settlement &mdash; and therefore their fee</td></tr>
+              <tr><td><b>Valuation consultants</b></td><td>YA Group, MaxContents, Contents Pricing Network</td><td>Paid per claim, so faster pricing means higher margin</td></tr>
+              <tr><td><b>VA and pricing back-offices</b></td><td>Outsource Access, Accuserve-type contractors, Upwork freelancers</td><td>One person handles many more lists</td></tr>
+              <tr><td><b>Secondary</b></td><td>Airbnb hosts (AirCover) and landlords making deposit deductions</td><td>Need receipts and links for replacement items (<a href="https://www.hostfully.com/blog/airbnb-damage-policy/">Hostfully</a>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col">
+        <div class="note">
+          <h4>Not a target: insurance carriers</h4>
+          <p>Xactware solutions are used by 22 of the top 25 US property insurers and all top-10 Canadian insurers (<a href="https://www.verisk.com/company/newsroom/property-losses-topped-$68-billion-in-2020-as-extreme-events-and-pandemic-drove-insurance-claims-xactwares-2020-property-report-found/">Verisk</a>). Cotality&rsquo;s Claims Workspace is used by ten of the top fifteen UK property insurers (<a href="https://www.cotality.com/uk/press-releases/axa-uk-collaborates-with-cotality-to-power-new-building-repair-network">Cotality</a>).</p>
+          <p>Insurers are the party our buyers negotiate <em>with</em>. Selling to both sides would make the product useless to the side that needs it.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- 5. MARKET SIZE -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">05 &mdash; Market</div>
+      <h2>How big the policyholder side is</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Indicator</th><th>Figure</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>Damage-restoration businesses (US)</td><td><b>62,582</b> (2025); no player above 5% share</td><td><a href="https://www.ibisworld.com/industry-statistics/number-of-businesses/damage-restoration-services-united-states/">IBISWorld</a></td></tr>
+            <tr><td>Claims adjusters, examiners, investigators (US)</td><td>~285,270</td><td><a href="https://insurancenewsnet.com/innarticle/insurance-adjusters-battle-low-pay-long-hours-declining-authority-trade-groups-say">InsuranceNewsNet / BLS</a></td></tr>
+            <tr><td>Property-damage claim frequency (US)</td><td>5.53 per 100 insured homes per year, averaging $16,857</td><td><a href="https://www.hippo.com/learn-center/home-insurance-statistics">Hippo / III-ISO</a></td></tr>
+            <tr><td>Verisk claims revenue (market leader)</td><td>$893M of $3,073M total (2025)</td><td><a href="https://www.barchart.com/story/news/276802/verisk-reports-fourth-quarter-and-full-year-2025-financial-results">Barchart / Verisk</a></td></tr>
+            <tr><td>Restoration businesses on Encircle</td><td>3,000+</td><td><a href="https://www.getencircle.com/?p=1275">Encircle</a></td></tr>
+            <tr><td>Airbnb hosts</td><td>5M+ hosts, 9M+ listings</td><td><a href="https://news.airbnb.com/about-us">Airbnb</a></td></tr>
+            <tr><td>Restoration companies listed per country</td><td>US 6,161 &middot; CA 477 &middot; AU 187 &middot; UK 173 &middot; DE 148 &middot; FR 83 &mdash; non-US markets roughly 10&times; smaller per country</td><td><a href="https://revenuebase.ai/companies/browse/insurance-claim-restoration-companies">RevenueBase</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="col">
+      <div class="note">
+        <h4>Go-to-market order</h4>
+        <p>United States first. Then Canada and Australia, since datawebot covers Amazon CA and AU. The UK comes later, because local players already partner with UK retailers.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="rule">
+
+<!-- 6. COMPETITIVE LANDSCAPE -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">06 &mdash; Competition</div>
+      <h2>Everyone good is pointed at the insurer</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Player</th><th>Serves</th><th>Price</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td><b><a href="https://www.xactware.com/products/xactcontents.html">XactContents</a></b><span class="sub">Verisk</span></td><td>Carriers, contents adjusters, replacement vendors</td><td>Subscription add-on to Xactimate</td><td>Has XactAI AutoPricing; searches Amazon, Google and retailers (US &amp; Canada)</td></tr>
+            <tr><td><b>Cotality Contents</b><span class="sub">with Artigem</span></td><td>Carriers and adjusters, strong in the UK</td><td>Negotiated</td><td><a href="https://www.cotality.com/press-releases/corelogic-and-artigem-align-to-launch-contents-estimation-capabilities-for-seamless-insurance-claims-management">Embedded in Claims Workspace</a></td></tr>
+            <tr><td><b><a href="https://www.enservio.com/about-us/about-enservio/">Enservio</a></b><span class="sub">Solera</span></td><td>Carriers</td><td>Negotiated</td><td>Software plus inventory and valuation services</td></tr>
+            <tr><td><b>AdjustSquare</b></td><td>Adjusters</td><td>Per seat</td><td>AI pricing from 500M+ US products</td></tr>
+            <tr><td><b><a href="https://contents.team/blog/best-total-loss-inventory-software">Contents.team</a></b></td><td>Contractors, public adjusters</td><td>$299/mo, then $0.80/item</td><td>Sourced, dated prices</td></tr>
+            <tr><td><b><a href="https://icatcontents.com/">iCat</a></b></td><td>Restoration contractors</td><td>$250/mo + $500 setup</td><td>Location-based LKQ</td></tr>
+            <tr class="hm"><td><b>Encircle</b></td><td>3,000+ restoration businesses</td><td>$250&ndash;$625/mo</td><td>Documentation and inventory &mdash; prices left mostly blank, see 07.5. <strong>A partner, not a rival.</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="col">
+      <h3 style="margin-top:44px">Where ProofPrice wins</h3>
+      <div class="pts" style="margin-top:18px">
+        <div class="pt"><span class="k">Policyholder side</span><span class="v">Verisk, Cotality and Enservio are built for insurers. The under-valued audit is built for the people negotiating against them.</span></div>
+        <div class="pt"><span class="k">Pay per claim</span><span class="v">No license. Aimed at small restoration firms, consultants and freelancers who do not subscribe to XactContents.</span></div>
+        <div class="pt"><span class="k">Proof per line</span><span class="v">Store, link, date and like-kind rationale on every price, with a low/mid/high range across shops.</span></div>
+        <div class="pt"><span class="k">Multi-country data</span><span class="v">datawebot covers Amazon in 20 countries plus major retailers. Most rivals use US data only.</span></div>
+        <div class="pt"><span class="k">Complementary</span><span class="v">Encircle and ContentsTrack capture items and export Excel. ProofPrice prices them.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 7. REVIEWER FEEDBACK -->
+<div class="dim">
+  <div class="wrap">
+    <section class="tight center">
+      <div class="col">
+        <div class="eyebrow">07 &mdash; Reviewer feedback</div>
+        <p class="statement" style="max-width:26ch">&ldquo;Show me a mock first. What does the estimate look like?&rdquo;</p>
+        <p class="lead">The questions asked were: how does it work, what is the input, what does a mock look like, what does the estimate look like, what type of input, and what does a real case look like. Each is answered below, with real formats from the field.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="col">
+      <div class="eyebrow">07.1</div>
+      <h2>How it works</h2>
+    </div>
+    <div class="col-wide">
+      <div class="flow">
+        <div class="fl"><span class="s">01</span><span class="n">Input</span><span class="d">Excel or CSV, or a pasted list, with optional insurer prices</span></div>
+        <div class="fl"><span class="s">02</span><span class="n">Search</span><span class="d">datawebot searches across shops, per item</span></div>
+        <div class="fl"><span class="s">03</span><span class="n">Match</span><span class="d">Candidates scored for like-kind: item, brand, model, spec</span></div>
+        <div class="fl"><span class="s">04</span><span class="n">Value</span><span class="d">Low/mid/high &rarr; RCV &rarr; depreciation &rarr; ACV, then compared to the insurer</span></div>
+        <div class="fl"><span class="s">05</span><span class="n">Output</span><span class="d">Review screen plus Excel: Summary, Items, Sources</span></div>
+      </div>
+    </div>
+
+    <div class="col" style="margin-top:72px">
+      <div class="eyebrow">07.2</div>
+      <h2>What can be fed in</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Input</th><th>Where it comes from</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><b>Excel / CSV item list</b></td><td>Exports from Encircle or ContentsTrack, insurer templates (State Farm, Citizens), or the homeowner&rsquo;s own spreadsheet</td><td><span class="tag t-o">built</span></td></tr>
+            <tr><td><b>Pasted text</b><span class="sub">one item per line</span></td><td>For example <em>2x Herman Miller Aeron chair</em>; the quantity prefix is optional</td><td><span class="tag t-o">built</span></td></tr>
+            <tr><td><b>Insurer price per unit</b><span class="sub">optional column</span></td><td>From the insurer&rsquo;s estimate, to run the under-valued audit</td><td><span class="tag t-o">built</span></td></tr>
+            <tr><td><b>Item photos</b></td><td>Pack-out photos. A vision model would identify the item, and datawebot would price it</td><td><span class="tag t-h">roadmap</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cap" style="margin-top:16px;margin-bottom:0">Recognized columns: Item, Quantity, Brand, Model, Size/Spec, Category, Room, Age in years, Insurer price per unit. Indonesian column names are also accepted.</p>
+    </div>
+
+    <div class="col" style="margin-top:72px">
+      <div class="eyebrow">07.3</div>
+      <h2>A mock input</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Item</th><th class="r">Qty</th><th>Brand</th><th>Model</th><th>Spec</th><th>Category</th><th class="r">Age</th><th class="r">Insurer $/unit</th></tr></thead>
+          <tbody>
+            <tr><td>TV</td><td class="r">1</td><td>Samsung</td><td>QN55Q60</td><td>55 inch</td><td>Electronics</td><td class="r">4</td><td class="r">380</td></tr>
+            <tr><td>Office chair</td><td class="r">2</td><td>Herman Miller</td><td>Aeron</td><td>Size B</td><td>Furniture</td><td class="r">5</td><td class="r">700</td></tr>
+            <tr><td>Coffee maker</td><td class="r">1</td><td>Keurig</td><td>K-Elite</td><td>&mdash;</td><td>Appliances</td><td class="r">2</td><td class="r">90</td></tr>
+            <tr><td>Running shoes</td><td class="r">3</td><td>Nike</td><td>Pegasus 40</td><td>&mdash;</td><td>Clothing</td><td class="r">1</td><td class="r">&mdash;</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="col" style="margin-top:72px">
+      <div class="eyebrow">07.4</div>
+      <h2>What comes back</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Item</th><th>Like-kind replacement</th><th>Store</th><th class="r">Low / Mid / High</th><th class="r">RCV</th><th class="r">Dep.</th><th class="r">ACV</th><th class="r">Insurer</th><th>Status</th><th>Conf.</th></tr></thead>
+          <tbody>
+            <tr><td><b>Samsung TV</b><span class="sub">real prices</span></td><td>Samsung M80H / QN70H 55&quot; QLED 4K</td><td>Amazon (2)</td><td class="r">398 / 573 / 748</td><td class="r">$573</td><td class="r">67%</td><td class="r">$191</td><td class="r">$380</td><td><span class="tag t-u">under-valued</span></td><td>Med</td></tr>
+            <tr><td>Aeron &times;2</td><td>Herman Miller Aeron B</td><td>Amazon</td><td class="r">1,395 / 1,495 / 1,805</td><td class="r">$2,990</td><td class="r">33%</td><td class="r">$1,993</td><td class="r">$700</td><td><span class="tag t-u">under-valued</span></td><td>High</td></tr>
+            <tr><td>Keurig</td><td>Keurig K-Elite</td><td>Walmart</td><td class="r">129 / 149 / 169</td><td class="r">$149</td><td class="r">17%</td><td class="r">$124</td><td class="r">$90</td><td><span class="tag t-u">under-valued</span></td><td>Med</td></tr>
+            <tr><td>Nike &times;3</td><td>Nike Pegasus 40</td><td>Amazon</td><td class="r">110 / 130 / 140</td><td class="r">$390</td><td class="r">20%</td><td class="r">$312</td><td class="r">&mdash;</td><td>&mdash;</td><td>High</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cap" style="margin-top:16px">Row 1 uses real datawebot prices from the live test on 2 December 2026, detailed in 07.8. Rows 2&ndash;4 are illustrative &mdash; they show the format. In production every row is priced live, like row 1. Store names are clickable links in the real output.</p>
+    </div>
+    <div class="col">
+      <div class="pts">
+        <div class="pt"><span class="k">Screen</span><span class="v">Metrics on top: total RCV, total ACV, items needing review, and total under-valuation against market.</span></div>
+        <div class="pt"><span class="k">Excel export</span><span class="v">Three sheets. <strong>Summary</strong> &mdash; claim details, totals, date checked, and the line &lsquo;prices from datawebot, best-effort snapshot&rsquo;. <strong>Items</strong> &mdash; one row per item. <strong>Sources</strong> &mdash; every price used, with store, URL, price and as-of date.</span></div>
+        <div class="pt"><span class="k">Rules</span><span class="v">Confidence is High at 0.75 or above, Medium at 0.5 or above, otherwise Low and marked &lsquo;needs review&rsquo;. An item is under-valued when the insurer price falls below Low &times; 0.98. Depreciation is age divided by useful life &mdash; Electronics 6 years, Appliances 12, Furniture 15, Clothing 5, Carpet 10, Jewelry none &mdash; and is editable.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="rule">
+
+<!-- 7.5 FIELD FORMATS -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">07.5</div>
+      <h2>The formats this actually lands in</h2>
+      <p class="lead">These are the real documents used in the field &mdash; and the empty column in two of them is the one ProofPrice exists to fill.</p>
+    </div>
+    <div class="col-wide">
+      <figure class="shot">
+        <img src="img/citizens-form.png" alt="Citizens Property Insurance Personal Property Inventory Form, filled example with four items">
+        <figcaption><b>Insurer-side form, filled example.</b> Citizens Property Insurance (Florida), &lsquo;Personal Property Inventory Form&rsquo;. The policyholder fills in description, make and model, purchase date and price, place of purchase, and cost to replace. The orange &lsquo;company use only&rsquo; columns &mdash; depreciation, RCV with tax, ACV &mdash; are completed by the insurer. Source: <a href="https://www.citizensfla.com/documents/20702/54161/personal-property-inventory-form-example.pdf/ddd2452b-80ce-4a7f-9e85-586566ac5825">citizensfla.com</a></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="img/encircle-schedule-of-loss.png" alt="Encircle Schedule of Loss sample spreadsheet with an almost entirely empty Replacement Cost Value column">
+        <figcaption><b>Restoration-side deliverable.</b> Encircle &lsquo;Schedule of Loss&rsquo; sample, as sent to the insurer: description, brand, model, quantity, age, purchase price, Replacement Cost Value, depreciation, ACV. Note that the Replacement Cost Value column is almost entirely empty &mdash; only one item, a $410 pedal, is priced with a link. <b>This is the column ProofPrice fills.</b> Source: <a href="https://help.encircleapp.com/hc/en-us/articles/360052629872-Creating-Reports">Encircle Help</a></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="img/encircle-detailed-spreadsheet.png" alt="Encircle Detailed Spreadsheet sample with photo thumbnails and blank retailer and replacement value columns">
+        <figcaption><b>Pack-out inventory.</b> Encircle &lsquo;Detailed Spreadsheet&rsquo; sample: room, box, photo, description, brand, disposition, model, serial, retailer, replacement source, replacement value, depreciation, ACV. The retailer and replacement columns are blank, which makes this a natural ProofPrice input. Source: <a href="https://help.encircleapp.com/hc/en-us/articles/360052629872-Creating-Reports">Encircle Help</a></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="img/encircle-carrier-formats.png" alt="Encircle menu listing dozens of carrier-specific Schedule of Loss export formats">
+        <figcaption><b>Every carrier wants its own layout.</b> Carrier-specific Schedule of Loss formats offered by Encircle: Allstate, Aviva, Travelers, State Farm, TD, Intact, Crawford, Erie Mutual, the Enservio ContentsExpress upload template, and more. ProofPrice export templates per carrier are on the roadmap. Source: <a href="https://help.encircleapp.com/hc/en-us/articles/360052629872-Creating-Reports">Encircle Help</a></figcaption>
+      </figure>
+      <p class="cap" style="margin-top:22px;margin-bottom:0">The Citizens and Encircle samples use demo names &mdash; &lsquo;Example&rsquo;, &lsquo;Hildy Johnson&rsquo; &mdash; but the column formats are the real ones used in practice.</p>
+    </div>
+  </section>
+</div>
+
+<hr class="rule">
+
+<!-- 7.6 + 7.7 -->
+<div class="wrap">
+  <section>
+    <div class="col">
+      <div class="eyebrow">07.6</div>
+      <h2>How the incumbent prices today</h2>
+      <p class="body" style="margin-top:22px">Xactware&rsquo;s own walkthrough of a burglary claim in XactContents: the adjuster emails an Excel template to the insured, the insured fills it in, the list is imported, and the adjuster then prices it item by item &mdash; scrolling vendor items to find the matching model number and double-clicking to attach the price (<a href="https://xactware.helpdocs.io/l/enUS/article/MgETRE37hz-how-to-estimate-a-burglary">Xactware Help</a>).</p>
+      <p class="body"><strong>Even inside the market leader, choosing the like-kind price is still a manual step on every line.</strong></p>
+
+      <div class="eyebrow" style="margin-top:72px">07.7</div>
+      <h2>The real case</h2>
+      <p class="body" style="margin-top:22px">United Policyholders publishes a complete household inventory spreadsheet donated by a survivor of the 2008 Freeway Complex Fire in California &mdash; every item listed and priced by a real claimant.</p>
+      <p class="body">The plan: take 10 to 15 of its items, run them through ProofPrice with live datawebot prices, and compare both against the survivor&rsquo;s own values and against the time it took them. Every reference file is listed with direct download links in Appendix A.</p>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>File</th><th>What it is</th><th>Link</th></tr></thead>
+          <tbody>
+            <tr><td><b>Hyde household inventory</b><span class="sub">.xls</span></td><td>Real, filled inventory from a 2008 fire survivor</td><td><a href="https://uphelp.org/wp-content/uploads/2020/09/household_inventory-hyde-complete.xls">Download .xls</a> &middot; <a href="https://uphelp.org/claim-guidance-publications/household-inventory-sample-spreadsheet/">page</a></td></tr>
+            <tr><td><b>FEMA FF-206 Contents Worksheet</b><span class="sub">.pdf</span></td><td>Official NFIP flood-claim contents form; opens in Adobe Reader</td><td><a href="https://www.fema.gov/sites/default/files/documents/fema_fi-personal-property-contents-worksheet-ff-206-fy-21-106.pdf">FEMA PDF</a></td></tr>
+            <tr><td><b>State Farm Contents Inventory Aids</b></td><td>Insurer template, Excel and PDF, English and Spanish</td><td><a href="https://www.statefarm.com/claims/home-and-property/homeowner-forms">statefarm.com</a></td></tr>
+            <tr><td><b>Citizens inventory form example</b></td><td>Filled insurer form, shown in 07.5</td><td><a href="https://www.citizensfla.com/documents/20702/54161/personal-property-inventory-form-example.pdf/ddd2452b-80ce-4a7f-9e85-586566ac5825">citizensfla.com</a></td></tr>
+            <tr><td><b>Encircle sample reports</b></td><td>Schedule of Loss, Detailed Spreadsheet, carrier formats</td><td><a href="https://help.encircleapp.com/hc/en-us/articles/360052629872-Creating-Reports">Encircle Help</a></td></tr>
+            <tr><td><b>XactContents import template</b></td><td>How insured lists are imported into XactContents</td><td><a href="https://xactware.helpdocs.io/l/enUS/article/yehoWSxpNA-import-template">Xactware Help</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 7.8 LIVE TEST + INTERFACE -->
+<div class="dim">
+  <div class="wrap">
+    <section>
+      <div class="col center">
+        <div class="eyebrow">07.8 &mdash; First live test</div>
+        <h2>Why matching is the product</h2>
+        <p class="lead">A live run against the datawebot API on 2 December 2026 at 13:10 UTC &mdash; amazon.com, US market, 6 credits. The query was <em>Samsung QN55Q60 55 inch QLED TV</em>: a model that is no longer sold, which is the hardest case in the product.</p>
+      </div>
+      <div class="col-wide">
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Result returned</th><th class="r">Price</th><th>Assessment</th></tr></thead>
+            <tbody>
+              <tr class="hm"><td>QN55QN80HA + HW-Q990F soundbar</td><td class="r">$2,001.00</td><td><span class="tag t-u">bundle &mdash; discard</span></td></tr>
+              <tr class="hm"><td>The Frame Pro LS03HW</td><td class="r">$1,297.99</td><td><span class="tag t-h">far higher tier</span></td></tr>
+              <tr class="hm"><td>QN55QN80HA + HW-B630F soundbar</td><td class="r">$1,169.99</td><td><span class="tag t-u">bundle &mdash; discard</span></td></tr>
+              <tr class="hm"><td>QN55QN80HA + HDMI cable</td><td class="r">$997.99</td><td><span class="tag t-u">bundle &mdash; discard</span></td></tr>
+              <tr class="hm"><td>QN80H Neo QLED</td><td class="r">$997.99</td><td><span class="tag t-h">higher tier</span></td></tr>
+              <tr class="hm"><td>M70H Mini LED</td><td class="r">&mdash;</td><td><span class="tag t-m">no price returned</span></td></tr>
+              <tr><td>QN70H Neo QLED</td><td class="r">$747.99</td><td><span class="tag t-o">comparable</span></td></tr>
+              <tr><td>M80H Mini LED</td><td class="r">$397.99</td><td><span class="tag t-o">comparable</span></td></tr>
+              <tr class="total"><td>Like-kind range after filtering</td><td class="r">$398 &ndash; $748</td><td>Mid $573</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cap" style="margin-top:16px">Ads returned separately &mdash; a $22.99 TV stand and a $59.99 wall bracket &mdash; were kept out of the organic results.</p>
+      </div>
+      <div class="col">
+        <div class="pts">
+          <div class="pt"><span class="k">What happened</span><span class="v">The exact model was not in any of the 8 results, and prices spanned about 5&times;. A raw median of roughly $1,000 would be badly wrong for an entry-tier set.</span></div>
+          <div class="pt"><span class="k">After filtering</span><span class="v">Removing bundles, ads and off-tier models leaves $398 / $573 / $748 &mdash; the real row 1 in 07.4.</span></div>
+          <div class="pt"><span class="k">The lesson</span><span class="v">Matching must use specifications &mdash; <code>get_product</code> returns 60+ structured attributes in <code>specs_raw</code>, plus GTIN/MPN and the shop&rsquo;s related products &mdash; not title text. Items with no brand, model or photo are flagged and excluded from totals rather than guessed.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tight center">
+      <div class="col">
+        <p class="statement">When it isn&rsquo;t sure, <em>this product doesn&rsquo;t guess.</em></p>
+        <p class="lead">A guessed price with a link attached is far more dangerous than an empty cell. One line caught being wrong can bring down the other ninety-nine.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:26px">
+      <div class="col center">
+        <div class="eyebrow">Interface</div>
+        <h2>Four screens</h2>
+        <p class="lead">The television row uses real prices from the test run on 2 December 2026. The other rows are still examples.</p>
+      </div>
+
+      <div class="col-wide" style="margin-top:44px">
+
+        <div class="win">
+          <div class="app">
+            <aside class="side">
+              <div class="side-top"><span class="mk"><i></i><i></i><i></i></span><span class="nm">ProofPrice</span></div>
+              <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg> Search claims</div>
+              <div class="side-lbl">Claims</div>
+              <div class="sitem on"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">New claim</span><span class="t2">no items yet</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0389</span><span class="t2">Oakwood Dr &middot; 64 items</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0372</span><span class="t2">Bay Street &middot; 118 items</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0341</span><span class="t2">Pine Ridge &middot; 27 items</span></span></div>
+            </aside>
+            <div class="main">
+              <div class="main-h"><span class="ttl">New claim</span><span class="mt">Step 1 of 3</span></div>
+              <div class="drop">
+                <div class="t">Drop an Excel or CSV file</div>
+                <div class="s">or paste the list as text, one item per line</div>
+                <div style="margin-top:22px"><span class="go">Choose file</span> <span class="go alt">Template</span></div>
+              </div>
+              <div class="frow">
+                <div class="fbox"><label>Country</label><div class="b">United States</div></div>
+                <div class="fbox"><label>Mode</label><div class="b">All stores</div></div>
+                <div class="fbox"><label>Currency</label><div class="b">USD</div></div>
+                <div class="fbox"><label>Claim no.</label><div class="b">CL-2026-0417</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cap">Columns accepted: Item, Quantity, Brand, Model, Size, Category, Room, Age, Insurer price.</p>
+
+        <div class="win">
+          <div class="app">
+            <aside class="side">
+              <div class="side-top"><span class="mk"><i></i><i></i><i></i></span><span class="nm">ProofPrice</span></div>
+              <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg> Search claims</div>
+              <div class="side-lbl">Claims</div>
+              <div class="sitem on"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0417</span><span class="t2">Maple Court &middot; 8 items</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0389</span><span class="t2">Oakwood Dr &middot; 64 items</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0372</span><span class="t2">Bay Street &middot; 118 items</span></span></div>
+            </aside>
+            <div class="main">
+              <div class="main-h"><span class="ttl">Review before running</span><span class="mt">8 items &middot; 208 credits &middot; $0.21</span></div>
+              <div class="rows">
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-tv"/></svg></span><span class="mid"><span class="n1">55&quot; QLED TV</span><span class="n2">Samsung &middot; QN55Q60 &middot; 4 yrs</span></span><span class="end"><span class="num">380<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+                <div class="row h"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-sofa"/></svg></span><span class="mid"><span class="n1">Sofa</span><span class="n2">brand and model missing &middot; 5 yrs</span></span><span class="end"><span class="num">600<span class="sm">insurer</span></span><span class="tag t-h">needs photo</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-lap"/></svg></span><span class="mid"><span class="n1">Laptop</span><span class="n2">Dell &middot; XPS 13 &middot; 3 yrs</span></span><span class="end"><span class="num">&mdash;<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-rice"/></svg></span><span class="mid"><span class="n1">Rice cooker</span><span class="n2">Zojirushi &middot; NS-TSC10 &middot; 5 yrs</span></span><span class="end"><span class="num">&mdash;<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-shoe"/></svg></span><span class="mid"><span class="n1">Running shoes &times;3</span><span class="n2">Nike &middot; Pegasus 40 &middot; 1 yr</span></span><span class="end"><span class="num">&mdash;<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-cof"/></svg></span><span class="mid"><span class="n1">Coffee maker</span><span class="n2">Keurig &middot; K-Elite &middot; 2 yrs</span></span><span class="end"><span class="num">90<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+                <div class="row h"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-rug"/></svg></span><span class="mid"><span class="n1">5&times;8 area rug</span><span class="n2">brand and model missing &middot; 7 yrs</span></span><span class="end"><span class="num">&mdash;<span class="sm">insurer</span></span><span class="tag t-h">needs photo</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-chair"/></svg></span><span class="mid"><span class="n1">Office chair &times;2</span><span class="n2">Herman Miller &middot; Aeron &middot; 5 yrs</span></span><span class="end"><span class="num">700<span class="sm">insurer</span></span><span class="tag t-o">ready</span></span></div>
+              </div>
+              <div style="margin-top:20px"><span class="go">Find prices &mdash; 208 credits</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="cap">The cost always appears before the button is pressed. Items with missing information are flagged here, not after the run.</p>
+
+        <div class="win">
+          <div class="app">
+            <aside class="side">
+              <div class="side-top"><span class="mk"><i></i><i></i><i></i></span><span class="nm">ProofPrice</span></div>
+              <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg> Search claims</div>
+              <div class="side-lbl">Claims</div>
+              <div class="sitem on"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0417</span><span class="t2">complete &middot; &minus;$1,622</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0389</span><span class="t2">complete &middot; &minus;$4,120</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-home"/></svg></span><span class="tx"><span class="t1">CL-2026-0372</span><span class="t2">complete &middot; &minus;$7,845</span></span></div>
+            </aside>
+            <div class="main">
+              <div class="main-h"><span class="ttl">CL-2026-0417</span><span class="mt">Checked 2 Dec 2026 &middot; 208 credits</span></div>
+              <div class="tiles">
+                <div class="tile"><span class="l">Replacement cost</span><span class="v serif">$5,290</span><span class="s">6 of 8 verified</span></div>
+                <div class="tile"><span class="l">After depreciation</span><span class="v serif">$3,230</span><span class="s">actual cash value</span></div>
+                <div class="tile"><span class="l">Under-valued</span><span class="v serif" style="color:var(--under)">$1,622</span><span class="s">across 3 items</span></div>
+                <div class="tile"><span class="l">Needs review</span><span class="v serif" style="color:var(--hold)">2</span><span class="s">missing information</span></div>
+              </div>
+              <div class="rowhead"><span></span><span>Item</span><span class="end"><span class="num">Replace</span><span class="num">Depr.</span><span class="num">Short</span></span></div>
+              <div class="rows">
+                <div class="row u"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-tv"/></svg></span><span class="mid"><span class="n1">Samsung QN55Q60</span><span class="n2">$398&ndash;$748 &middot; 2 comparables &middot; insurer $380</span></span><span class="end"><span class="num">573</span><span class="num">191</span><span class="num" style="color:var(--under)">&minus;193</span></span></div>
+                <div class="row h"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-sofa"/></svg></span><span class="mid"><span class="n1">Sofa</span><span class="n2">cannot be assessed &middot; no brand and no photograph</span></span><span class="end"><span class="num">&mdash;</span><span class="num">&mdash;</span><span class="num">&mdash;</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-lap"/></svg></span><span class="mid"><span class="n1">Dell XPS 13</span><span class="n2">$899&ndash;$1,149 &middot; 4 comparables</span></span><span class="end"><span class="num">999</span><span class="num">500</span><span class="num">&mdash;</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-rice"/></svg></span><span class="mid"><span class="n1">Zojirushi NS-TSC10</span><span class="n2">$169&ndash;$215 &middot; 3 comparables</span></span><span class="end"><span class="num">189</span><span class="num">110</span><span class="num">&mdash;</span></span></div>
+                <div class="row"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-shoe"/></svg></span><span class="mid"><span class="n1">Nike Pegasus 40 &times;3</span><span class="n2">$110&ndash;$140 &middot; 6 comparables</span></span><span class="end"><span class="num">390</span><span class="num">312</span><span class="num">&mdash;</span></span></div>
+                <div class="row u"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-cof"/></svg></span><span class="mid"><span class="n1">Keurig K-Elite</span><span class="n2">$129&ndash;$169 &middot; 3 comparables &middot; insurer $90</span></span><span class="end"><span class="num">149</span><span class="num">124</span><span class="num" style="color:var(--under)">&minus;39</span></span></div>
+                <div class="row h"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-rug"/></svg></span><span class="mid"><span class="n1">5&times;8 area rug</span><span class="n2">cannot be assessed &middot; no brand and no photograph</span></span><span class="end"><span class="num">&mdash;</span><span class="num">&mdash;</span><span class="num">&mdash;</span></span></div>
+                <div class="row u"><span class="th"><svg viewBox="0 0 48 48"><use href="#i-chair"/></svg></span><span class="mid"><span class="n1">Herman Miller Aeron &times;2</span><span class="n2">$1,395&ndash;$1,805 &middot; insurer $700 per unit</span></span><span class="end"><span class="num">2,990</span><span class="num">1,993</span><span class="num" style="color:var(--under)">&minus;1,390</span></span></div>
+              </div>
+              <div class="rowsum"><span class="lb">Total &mdash; 6 items verified</span><span class="vl"><span>$5,290</span><span>$3,230</span><span style="color:var(--under)">&minus;$1,622</span></span></div>
+              <div style="margin-top:20px"><span class="go">Download Excel</span> <span class="go alt">Download PDF</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="cap">Rows tinted red mark an insurer offer sitting below market. Dimmed rows cannot be assessed, and are deliberately left out of every total.</p>
+
+        <div class="win">
+          <div class="app">
+            <aside class="side">
+              <div class="side-top"><span class="mk"><i></i><i></i><i></i></span><span class="nm">ProofPrice</span></div>
+              <div class="side-lbl">CL-2026-0417</div>
+              <div class="sitem on"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-tv"/></svg></span><span class="tx"><span class="t1">Samsung QN55Q60</span><span class="t2">&minus;$193</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-sofa"/></svg></span><span class="tx"><span class="t1">Sofa</span><span class="t2">needs review</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-lap"/></svg></span><span class="tx"><span class="t1">Dell XPS 13</span><span class="t2">$999</span></span></div>
+              <div class="sitem"><span class="av"><svg viewBox="0 0 48 48"><use href="#i-chair"/></svg></span><span class="tx"><span class="t1">Herman Miller Aeron</span><span class="t2">&minus;$1,390</span></span></div>
+            </aside>
+            <div class="main">
+              <div class="main-h"><span class="ttl">Samsung QN55Q60</span><span class="mt">55-inch QLED TV &middot; 4 years old</span></div>
+              <div class="ev">
+                <div class="ev-h"><span>Equivalence reasoning</span><span class="tag t-h">medium confidence</span></div>
+                <p style="font-size:15px;margin:0;color:var(--ink-2)">The QN55Q60 is discontinued. The original was an entry-tier 55-inch QLED from 2020. Three results were discarded as bundles with a soundbar or a cable; The Frame Pro and the QN80H were discarded as higher tiers. The comparables used were the M80H and the QN70H &mdash; both 55-inch, QLED, 4K.</p>
+              </div>
+              <div class="ev">
+                <div class="ev-h"><span>Comparable prices</span><span>checked 2 Dec 2026, 13:10 UTC</span></div>
+                <div class="ln"><span class="t">Samsung 55&quot; QN70H Neo QLED Mini LED 4K<br><span class="sh">amazon.com</span></span><span class="a">$747.99</span></div>
+                <div class="ln"><span class="t">Samsung 55&quot; M80H Mini LED 4K<br><span class="sh">amazon.com</span></span><span class="a">$397.99</span></div>
+                <div class="ln"><span class="t" style="color:var(--ink-3)">Mid of comparables</span><span class="a">$573</span></div>
+              </div>
+              <div class="ev">
+                <div class="ev-h"><span>Calculation</span></div>
+                <div class="ln"><span class="t">Replacement cost new &mdash; $573 &times; 1 unit</span><span class="a">$573</span></div>
+                <div class="ln"><span class="t">Depreciation &mdash; 4 years of a 6-year useful life</span><span class="a">66.7%</span></div>
+                <div class="ln"><span class="t">Value after depreciation</span><span class="a">$191</span></div>
+                <div class="ln"><span class="t" style="color:var(--under)">Insurer $380 against lowest comparable $398</span><span class="a" style="color:var(--under)">&minus;$193</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cap" style="margin-bottom:0">This is what gets attached to the claim document. Reasoning a person can read, prices from real stores, links, and dates.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- 8. REALITY CHECK -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">08 &mdash; Reality check</div>
+      <h2>Every list is reviewed three times</h2>
+      <p class="lead">ProofPrice output is never accepted blindly. There are three review layers already &mdash; and ProofPrice is designed to make each one faster, not to remove it.</p>
+    </div>
+    <div class="col">
+      <div class="steps">
+        <div class="stepcard"><span class="n">01</span><div class="bd"><h4>Our buyer reviews first &mdash; it is their standard procedure</h4><p>Industry how-to guides tell restorers to review the completed inventory for accuracy and completeness before submitting (<a href="https://www.randrmagonline.com/articles/90730-how-to-inventory-a-total-loss">R&amp;R Magazine</a>). YA Group sells verification and auditing before final submission (<a href="https://www.yagroup.com/services/contents/">YA Group</a>).</p></div></div>
+        <div class="stepcard"><span class="n">02</span><div class="bd"><h4>The homeowner approves</h4><p>Homeowners having to review and approve detailed inventories is a common cause of delay (<a href="https://www.randrmagonline.com/articles/91932-why-contents-insurance-claims-break-down-and-how-to-prevent-delays">R&amp;R Magazine</a>).</p></div></div>
+        <div class="stepcard"><span class="n">03</span><div class="bd"><h4>The insurer audits</h4><p>Sedgwick offers audit and settlement of inventories submitted by the insured or their representative, pricing with AI that is then audited by a desk adjuster (<a href="https://wpdev.sedgwick.com/nl/solutions/property/loss-adjusting-and-claims-administration/contents">Sedgwick</a>). Insurers need not accept a public adjuster&rsquo;s estimate (<a href="https://insurance.maryland.gov/Consumer/Documents/publicnew/WORKING-WITH-THE-INSURANCE-ADJUSTER.pdf">Maryland Insurance Administration</a>), and templated lists draw extra scrutiny in court (<a href="https://www.propertyinsurancecoveragelaw.com/blog/want-to-prove-a-personal-property-claim-in-court-pick-the-right-lawyer/">Property Insurance Coverage Law</a>).</p></div></div>
+      </div>
+      <div class="note">
+        <h4>Designed for review, not around it</h4>
+        <p>Confidence labels point reviewers at the Low rows only. Every price carries a clickable link and a date. The like-kind rationale is written out in words. The table is editable before export.</p>
+        <p>The positioning is deliberately modest: <strong>a 90%-done draft in minutes, and a much faster review.</strong></p>
+        <p style="margin-top:18px">On photos &mdash; when items still exist, pack-out crews document and photograph each one (<a href="https://smcgov.org/dem/personal-property">San Mateo County</a>). In a total loss there are often no photos at all, and lists are rebuilt from memory, family photographs and purchase records (<a href="https://cl.cobar.org/features/proving-covered-personal-property-loss-under-a-homeowners-policy/">Colorado Lawyer</a>). So text input stays the primary path.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="rule">
+
+<!-- 9. UNIT ECONOMICS -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">09 &mdash; Unit economics</div>
+      <h2>Ten dollars covers two thirds of a claim</h2>
+      <p class="lead">Measured on the real Hyde file, not estimated. The question was never the per-row price &mdash; it is where to stop.</p>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Setting</th><th class="r">Rows priced</th><th class="r">Share of the claim</th><th class="r">Data cost</th></tr></thead>
+          <tbody>
+            <tr><td>Rows with an identifiable brand</td><td class="r">232</td><td class="r">12%</td><td class="r">$5.80</td></tr>
+            <tr><td><strong>Rows worth $500 or more</strong></td><td class="r">392</td><td class="r"><strong>68%</strong></td><td class="r"><strong>$9.80</strong></td></tr>
+            <tr><td>Every priceable row</td><td class="r">2,473</td><td class="r">84%</td><td class="r">$61.83</td></tr>
+            <tr><td>Rows under $50</td><td class="r">1,028</td><td class="r">1.6%</td><td class="r">$25.70</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cap" style="margin-top:16px">A cross-shop search is 25 credits, about $0.025 a row; a named shop is 5 credits. The answer is cached, so a row is never paid for twice, and the 892 rows refused before any search cost nothing. Pricing everything costs $52 more than stopping at $500 and buys sixteen more points of cover &mdash; which is why the threshold is the customer&rsquo;s to set.</p>
+    </div>
+    <div class="col">
+      <div class="note">
+        <h4>Proposed pricing, still to validate</h4>
+        <p>Reading, mapping and classifying a file is <strong>free</strong>: no search runs, so it costs nothing to give away. Paid by claim and by depth &mdash; <strong>$29</strong> triage, <strong>$79</strong> standard, <strong>$149</strong> full claim &mdash; with <strong>$199/month</strong> including five standard claims for steady volume.</p>
+        <p>What it is measured against: a contractor on Encircle plus one Xactimate seat is about $409 a month; ContentsTrack is $950 a year per seat; Accuserve pays humans $1 a line.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 10. DATAWEBOT -->
+<div class="dim">
+  <div class="wrap">
+    <section>
+      <div class="col center">
+        <div class="eyebrow">10 &mdash; The data layer</div>
+        <h2>How datawebot is used &mdash; and its limits</h2>
+      </div>
+      <div class="col">
+        <div class="pts">
+          <div class="pt"><span class="k">search_products</span><span class="v">With <code>site: any</code> at 25 credits for candidates across shops, or a named shop at 5 credits.</span></div>
+          <div class="pt"><span class="k">get_product</span><span class="v">At 1 credit, for offers from every shop selling the product, and the price range.</span></div>
+          <div class="pt"><span class="k">Coverage</span><span class="v">Amazon in 20 countries, Walmart US, Best Buy, Target, Costco, Wayfair, Etsy, Zalando, Mercado Libre &mdash; about 146,000 shops in 167 countries.</span></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="note">
+          <h4>Limits we state openly</h4>
+          <p>Prices are best-effort snapshots, not guarantees. Results expire after 7 days, so ProofPrice stores its own snapshot and export. There is no image search, so photo input needs a vision model in front of it.</p>
+          <p><strong>eBay was tested on 3 December and does not work for this job.</strong> It is reachable, but only its commercial listings surface: a search for an IBM ThinkPad T41 returned two 2026 laptops. The value of eBay for a claim is the private seller and the sold price, and neither is in reach.</p>
+          <p><strong>What does work for discontinued items:</strong> Chairish, 1stDibs and Reverb, at 5 credits each. A search for an antique curved-glass china cabinet returned seventeen comparable cabinets at $945&ndash;$18,000 against the $305 that new retail suggested. Those markets carry dealer listings, which do reach the shopping feed; eBay&rsquo;s private sellers do not.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- 11 + 12 -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">11 &mdash; Roadmap</div>
+      <h2>What comes next</h2>
+    </div>
+    <div class="col">
+      <div class="ship">
+        <div><span class="d"></span><span><strong>Done.</strong> Live datawebot runs on four real claim files &mdash; 93 answers cached, 250+ shops seen</span></div>
+        <div><span class="d"></span><span><strong>Done.</strong> Reads any spreadsheet with no profile written for it: the header row is found and each column mapped from its own name</span></div>
+        <div><span class="d"></span><span><strong>Done.</strong> Writes the answer back into the customer&rsquo;s own Schedule of Loss, leaving every other cell untouched</span></div>
+        <div><span class="d"></span><span><strong>Done.</strong> A confidence grade and a stated reason on every row, and a second-hand lane for items no longer sold new</span></div>
+        <div><span class="d o"></span><span style="color:var(--ink-3)">Correcting a mis-mapped column from the interface, not just remembering the detected one</span></div>
+        <div><span class="d o"></span><span style="color:var(--ink-3)">Photo &rarr; item identification &rarr; price, with a vision model in front of datawebot</span></div>
+        <div><span class="d o"></span><span style="color:var(--ink-3)">Carrier-specific exports &mdash; Allstate, State Farm, Travelers &mdash; and an XactContents-compatible import file</span></div>
+        <div><span class="d o"></span><span style="color:var(--ink-3)">Auction archives for antiques, where sold prices live; a &lsquo;reviewed by&rsquo; column and audit trail</span></div>
+      </div>
+    </div>
+
+    <div class="col center" style="margin-top:86px">
+      <div class="eyebrow">12 &mdash; Status</div>
+      <h2>Where this stands today</h2>
+    </div>
+    <div class="col-wide">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Area</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><b>Prototype</b></td><td>Working Streamlit app. Upload any layout, see the column map, choose what to price with the credit cost shown first, then results, per-row evidence and two Excel downloads &mdash; the evidence pack and the customer&rsquo;s own file filled in.</td></tr>
+            <tr><td><b>Live data</b></td><td>1,100 credits spent across four claim files, 2&ndash;3 December 2026. <b>93 answers cached</b> from 250+ different shops. Every figure in the app is reproducible from that cache without touching the network.</td></tr>
+            <tr><td><b>What it caught</b></td><td>A Taylor King sofa where 0 of 10 results carried the brand. An Aireloom mattress at &minus;7% against the claimant. A second Aireloom the claimant had <b>under-valued by $2,200</b>. An antique cabinet priced $305 on new retail where the real market is $945&ndash;$18,000.</td></tr>
+            <tr><td><b>What broke, and was fixed</b></td><td>The query sent to search was too long and returned the wrong products: &lsquo;breville BES870XL Espresso machine&rsquo; returned no Breville at all, while &lsquo;Breville BES870XL&rsquo; returns the machine at $549.95. Shortening queries moved the Schedule of Loss from 7 priced rows of 15 to 15 of 15.</td></tr>
+            <tr><td><b>Validation</b><span class="sub">next 30 days</span></td><td>Offer 3 free claims to 30 small US restoration firms; contact public adjusters via <a href="https://www.napia.com/about-napia">NAPIA</a>; pilot with 2&ndash;3 freelancers and pricing back-offices.</td></tr>
+            <tr><td><b>Open questions</b></td><td>How thoroughly buyers review &mdash; every line, or a sample. Public-adjuster fee levels by state. Preferred export formats.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+
+<hr class="rule">
+
+<!-- 13. SOURCES -->
+<div class="wrap">
+  <section>
+    <div class="col center">
+      <div class="eyebrow">13 &mdash; Sources</div>
+      <h2>Everything above is cited</h2>
+      <p class="lead">All sources read November&ndash;December 2026.</p>
+    </div>
+    <div class="col-wide">
+      <div class="srcs">
+        <a href="https://www.hippo.com/learn-center/home-insurance-statistics">Hippo &mdash; Home insurance statistics</a>
+        <a href="https://www.ibisworld.com/industry-statistics/number-of-businesses/damage-restoration-services-united-states/">IBISWorld &mdash; Damage restoration businesses (US)</a>
+        <a href="https://insurancenewsnet.com/innarticle/insurance-adjusters-battle-low-pay-long-hours-declining-authority-trade-groups-say">InsuranceNewsNet &mdash; Adjuster workforce (BLS)</a>
+        <a href="https://www.barchart.com/story/news/276802/verisk-reports-fourth-quarter-and-full-year-2025-financial-results">Barchart &mdash; Verisk FY2025 results</a>
+        <a href="https://www.verisk.com/company/newsroom/property-losses-topped-$68-billion-in-2020-as-extreme-events-and-pandemic-drove-insurance-claims-xactwares-2020-property-report-found/">Verisk &mdash; Xactware 2020 property report</a>
+        <a href="https://www.xactware.com/products/xactcontents.html">Xactware &mdash; XactContents</a>
+        <a href="https://xactware.helpdocs.io/l/enUS/article/MgETRE37hz-how-to-estimate-a-burglary">Xactware Help &mdash; Burglary walkthrough</a>
+        <a href="https://www.cotality.com/uk/press-releases/axa-uk-collaborates-with-cotality-to-power-new-building-repair-network">Cotality &mdash; AXA UK / Claims Workspace</a>
+        <a href="https://www.cotality.com/press-releases/corelogic-and-artigem-align-to-launch-contents-estimation-capabilities-for-seamless-insurance-claims-management">Cotality &mdash; Artigem contents estimation</a>
+        <a href="https://www.carriermanagement.com/features/2024/10/15/293516.htm">Carrier Management &mdash; CoreLogic on personal-items estimation</a>
+        <a href="https://www.insurancejournal.com/perspectives/cotality/overcoming-the-challenges-of-personal-items-estimation.htm">Insurance Journal &mdash; CoreLogic / Cotality</a>
+        <a href="https://uphelp.org/claim-guidance-publications/home-inventory-and-contents-claim-tips/">United Policyholders &mdash; Contents claim tips</a>
+        <a href="https://uphelp.org/ask-an-expert/question/what-insurance-does-with-the-personal-property-list/">United Policyholders &mdash; Insurer list valued 40&times; lower</a>
+        <a href="https://uphelp.org/claim-guidance-publications/household-inventory-sample-spreadsheet/">United Policyholders &mdash; Household inventory sample (real)</a>
+        <a href="https://uphelp.org/claim-guidance-publications/survivors-speak-strategies-for-preparing-your-home-inventory/">United Policyholders &mdash; Survivors Speak</a>
+        <a href="https://www.floodsmart.gov/es/node/381">FloodSmart / FEMA &mdash; Appeal decision</a>
+        <a href="https://jobgether.com/offer/6a22604df8af0ea2c406e8cb-1099-pricing-specialist">Jobgether &mdash; Accuserve 1099 Pricing Specialist ($1/line)</a>
+        <a href="https://www.upwork.com/services/product/admin-customer-support-a-claim-ready-personal-property-inventory-and-report-2062395713097637928">Upwork &mdash; Claim-ready inventory gig</a>
+        <a href="https://www.yagroup.com/services/contents/">YA Group &mdash; Contents services</a>
+        <a href="https://help.encircleapp.com/hc/en-us/articles/360052629872-Creating-Reports">Encircle Help &mdash; Creating reports (samples)</a>
+        <a href="https://www.citizensfla.com/documents/20702/54161/personal-property-inventory-form-example.pdf/ddd2452b-80ce-4a7f-9e85-586566ac5825">Citizens (FL) &mdash; Inventory form example</a>
+        <a href="https://wpdev.sedgwick.com/nl/solutions/property/loss-adjusting-and-claims-administration/contents">Sedgwick &mdash; Contents adjusting</a>
+        <a href="https://www.randrmagonline.com/articles/90730-how-to-inventory-a-total-loss">R&amp;R Magazine &mdash; How to inventory a total loss</a>
+        <a href="https://wifitalents.com/best/contents-estimating-software/">WifiTalents &mdash; Contents estimating software ranking</a>
+        <a href="https://contents.team/blog/best-total-loss-inventory-software">Contents.team &mdash; Pricing</a>
+        <a href="https://datawebot.com/llms.txt">datawebot &mdash; llms.txt (pricing &amp; coverage)</a>
+        <a href="https://www.ibisworld.com/united-states/market-research-reports/damage-restoration-services-industry/">IBISWorld &mdash; Damage restoration market size ($7.7bn, 2026)</a>
+        <a href="https://icatcontents.com/">iCat Contents &mdash; $250/month plus $500 setup</a>
+        <a href="https://icatcontents.com/how-to-create-contents-valuation-for-insurance-claim/">iCat &mdash; What a contents valuation must show</a>
+        <a href="https://itemassist.com/">Item Assist &mdash; Manual research from $75</a>
+        <a href="https://www.getencircle.com/pricing-calculator-preferred/">Encircle &mdash; Pricing calculator</a>
+        <a href="https://www.pavadotech.com/blog/how-much-does-restoration-software-cost">Pavado &mdash; What restoration software actually costs</a>
+        <a href="https://iriedu.com/restoration-software-tracker.html">IRI &mdash; Restoration software tracker (ContentsTrack $950/yr)</a>
+        <a href="https://contents.team/blog/contents-inventory-software-guide">Contents.team &mdash; Contents inventory software guide</a>
+        <a href="https://thomasmarshallfire.substack.com/p/insurance-round-ii">Thomas Marshall Fire &mdash; A fire victim with no basis to challenge</a>
+        <a href="https://amp.insurancejournal.com/blogs/cotality/2024/10/15/797226.htm">CoreLogic &mdash; Months of research to price personal items</a>
+        <a href="https://www.hostfully.com/blog/airbnb-damage-policy/">Hostfully &mdash; AirCover evidence and the 14-day window</a>
+        <a href="https://rentalinspectionreport.com/answers/airbnb-damage-evidence-requirements/">Rental Inspection Report &mdash; What AirCover reviewers look for</a>
+        <a href="https://tenantscreeningbackgroundcheck.com/how-to-handle-security-deposit-dispute/">TenantScreening &mdash; Deposit deductions and burden of proof</a>
+        <a href="https://uphelp.org/sponsor-category/contents-help/">United Policyholders &mdash; Contents help providers</a>
+        <a href="https://www.napia.com/about-napia">NAPIA &mdash; National Association of Public Insurance Adjusters</a>
+        <a href="https://www.fema.gov/sites/default/files/documents/fema_fi-personal-property-contents-worksheet-ff-206-fy-21-106.pdf">FEMA &mdash; FF-206 personal property contents worksheet</a>
+        <a href="https://www.statefarm.com/claims/home-and-property/homeowner-forms">State Farm &mdash; Contents inventory aids</a>
+        <a href="https://fiverr.com/onalee_grey/create-your-renters-claim-ready-property-damage-report">Fiverr &mdash; Claim-ready damage report gig</a>
+        <a href="https://services.autoclubmo.aaa.com/InsuranceAux/Forms/AR/HomeOwners/HO049004-91.html">ISO HO 04 90 &mdash; Personal property replacement cost endorsement</a>
+        <a href="https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/ho-00-03-04-91.pdf">ISO HO 00 03 &mdash; Homeowners 3 special form</a>
+        <a href="https://www.propertycasualty360.com/fcs/2024/11/04/no-labor-depreciation-without-express-statement-in-policy/">PropertyCasualty360 &mdash; Labor depreciation splits by state</a>
+        <a href="https://www.mwl-law.com/rcv-acv-and-the-depreciation-of-labor/">MWL Law &mdash; RCV, ACV and the depreciation of labor</a>
+        <a href="https://law.justia.com/cases/oklahoma/supreme-court/2002/365470.html">Oklahoma Supreme Court &mdash; Redcorn (broad evidence rule)</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- APPENDIX A -->
+<div class="dim">
+  <div class="wrap">
+    <section>
+      <div class="col center">
+        <div class="eyebrow">Appendix A</div>
+        <h2>Reference files</h2>
+        <p class="lead">Every file below is clickable. Links marked <em>direct</em> download the file immediately; the rest open the page or sample on the publisher&rsquo;s site.</p>
+      </div>
+      <div class="col-wide">
+
+        <div class="grp">A &mdash; Real filled inventories, policyholder side</div>
+        <div class="refs">
+          <div class="ref">
+            <div class="ref-h"><span class="no">#1</span><span class="nm">Hyde household inventory &mdash; complete</span><span class="tag t-m">.xls direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>A complete household contents inventory, every item listed and priced, donated by a survivor of the 2008 Freeway Complex Fire in California.</dd>
+              <dt>From</dt><dd><a href="https://uphelp.org/claim-guidance-publications/household-inventory-sample-spreadsheet/">United Policyholders</a>, a non-profit for policyholders &mdash; <a href="https://uphelp.org/wp-content/uploads/2020/09/household_inventory-hyde-complete.xls">download .xls</a></dd>
+              <dt>Used by</dt><dd>Homeowners and their representatives &mdash; restorers, public adjusters &mdash; preparing a claim; submitted to the insurer.</dd>
+              <dt>Why it matters</dt><dd><strong>The real case.</strong> Run 10&ndash;15 of its items through ProofPrice and compare with the survivor&rsquo;s own prices.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#2</span><span class="nm">UP sample home inventory, by room</span><span class="tag t-m">.xlsx direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Room-by-room inventory spreadsheet donated by a fire survivor; works as both a memory jogger and a column template.</dd>
+              <dt>From</dt><dd><a href="https://uphelp.org/claim-guidance-publications/sample-home-inventory/">United Policyholders</a> &mdash; <a href="https://uphelp.org/wp-content/uploads/2025/07/UP-PRINT-LIST-HOME-INVENTORY.xlsx">download .xlsx</a></dd>
+              <dt>Used by</dt><dd>Homeowners starting an inventory after a loss.</dd>
+              <dt>Why it matters</dt><dd>Shows the columns real claimants use &mdash; room, item, quantity, age, price. The ProofPrice importer should accept this layout.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="grp">B &mdash; Insurer and government templates</div>
+        <div class="refs">
+          <div class="ref">
+            <div class="ref-h"><span class="no">#3</span><span class="nm">Citizens Property Insurance &mdash; Personal Property Inventory Form</span><span class="tag t-m">.pdf direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Insurer form with 4 example items. The policyholder fills description, make and model, purchase date and price, place of purchase, and cost to replace; the insurer fills depreciation, RCV and ACV.</dd>
+              <dt>From</dt><dd><a href="https://www.citizensfla.com/documents/20702/54161/personal-property-inventory-form-example.pdf/ddd2452b-80ce-4a7f-9e85-586566ac5825">Citizens Property Insurance Corporation</a>, the Florida state-backed insurer</dd>
+              <dt>Used by</dt><dd>Filled by the policyholder or their representative; reviewed and completed by the insurer.</dd>
+              <dt>Why it matters</dt><dd>Exactly the &lsquo;cost to replace&rsquo; column ProofPrice fills, and the RCV/ACV logic the insurer applies. Screenshot in 07.5.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#4</span><span class="nm">FEMA FF-206 Personal Property (Contents) Worksheet</span><span class="tag t-m">.pdf direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Official form to list flood-damaged contents: quantity, description, ACV and amount of loss. Opens in Adobe Reader.</dd>
+              <dt>From</dt><dd><a href="https://www.fema.gov/sites/default/files/documents/fema_fi-personal-property-contents-worksheet-ff-206-fy-21-106.pdf">FEMA</a> / National Flood Insurance Program</dd>
+              <dt>Used by</dt><dd>Policyholders with NFIP flood policies; reviewed by the flood insurer&rsquo;s adjuster.</dd>
+              <dt>Why it matters</dt><dd>The government standard: replacement must be the current retail price of an identical or like-kind item &mdash; which is what ProofPrice outputs.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#5</span><span class="nm">State Farm Contents Inventory Aids</span><span class="tag t-m">Excel + PDF, EN/ES</span></div>
+            <dl>
+              <dt>What it is</dt><dd>State Farm&rsquo;s own inventory aid with lists of common household items, in Excel to fill electronically or PDF to print.</dd>
+              <dt>From</dt><dd><a href="https://www.statefarm.com/claims/home-and-property/homeowner-forms">State Farm</a>, the largest US home insurer</dd>
+              <dt>Used by</dt><dd>State Farm policyholders; returned to the claim handler by email or Claims Hub.</dd>
+              <dt>Why it matters</dt><dd>A template an insurer actually accepts. The site blocks automated access, so it must be downloaded from the page in a browser.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="grp">C &mdash; Restoration-software outputs (Encircle samples)</div>
+        <div class="refs">
+          <div class="ref">
+            <div class="ref-h"><span class="no">#6</span><span class="nm">Encircle &mdash; Detailed Spreadsheet</span><span class="tag t-m">sample</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Full pack-out inventory: room, box, photo, description, brand, model, serial, retailer, replacement source, replacement value, depreciation, ACV.</dd>
+              <dt>From</dt><dd><a href="https://go.getencircle.com/sample-encircle-detailed-spreadsheet-april-2026">Encircle</a>, the field documentation app used by 3,000+ restoration businesses</dd>
+              <dt>Used by</dt><dd>Restoration contractors; shared with the adjuster and the homeowner.</dd>
+              <dt>Why it matters</dt><dd>Retailer and replacement-value columns are blank, making it an ideal ProofPrice input. Screenshot in 07.5.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#7</span><span class="nm">Encircle &mdash; Schedule of Loss</span><span class="tag t-m">sample</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Non-restorable items list sent to the insurer: description, brand, model, quantity, age, purchase price, RCV, depreciation, ACV, balance of claim.</dd>
+              <dt>From</dt><dd><a href="https://go.getencircle.com/sample-schedule-of-loss-april-2026">Encircle</a></dd>
+              <dt>Used by</dt><dd>Restoration contractors and public adjusters, who pass it to the insurer.</dd>
+              <dt>Why it matters</dt><dd>The deliverable ProofPrice fills &mdash; the RCV column is almost entirely empty in the sample. Screenshot in 07.5.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#8</span><span class="nm">Encircle &mdash; XactContents Import</span><span class="tag t-m">sample</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Item list formatted for import into Verisk&rsquo;s XactContents.</dd>
+              <dt>From</dt><dd><a href="https://go.getencircle.com/sample-xact-contents-import-report-april-2026">Encircle</a></dd>
+              <dt>Used by</dt><dd>Contractors handing lists to adjusters who use XactContents.</dd>
+              <dt>Why it matters</dt><dd>Target export format, so ProofPrice output drops straight into the incumbent tool.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#9</span><span class="nm">Encircle &mdash; Contents Photo Sheet</span><span class="tag t-m">sample</span></div>
+            <dl>
+              <dt>What it is</dt><dd>PDF of item photos organised by room and disposition.</dd>
+              <dt>From</dt><dd><a href="https://go.getencircle.com/sample-contents-photo-sheet-april-2026">Encircle</a></dd>
+              <dt>Used by</dt><dd>Contractors, passed to the adjuster and homeowner as photo evidence.</dd>
+              <dt>Why it matters</dt><dd>Photo source for the roadmap photo &rarr; item &rarr; price feature.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="grp">D &mdash; Incumbent (Verisk / XactContents)</div>
+        <div class="refs">
+          <div class="ref">
+            <div class="ref-h"><span class="no">#10</span><span class="nm">Xactware &mdash; burglary inventory training sample</span><span class="tag t-m">.xls direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Sample loss inventory an insured fills in and the adjuster imports into XactContents, taken from Xactware&rsquo;s own walkthrough.</dd>
+              <dt>From</dt><dd><a href="https://xactware.helpdocs.io/l/enUS/article/MgETRE37hz-how-to-estimate-a-burglary">Xactware / Verisk</a> &mdash; <a href="http://xactcontents.xactware.help/Christina%20Travers%20Burglary%20Inventory.xls">download .xls</a></dd>
+              <dt>Used by</dt><dd>The insured fills it; the carrier adjuster imports and prices it item by item.</dd>
+              <dt>Why it matters</dt><dd>Shows the incumbent&rsquo;s input format, and that like-kind pricing is still picked manually on every line.</dd>
+            </dl>
+          </div>
+          <div class="ref">
+            <div class="ref-h"><span class="no">#11</span><span class="nm">Verisk &mdash; XactContents case study, top-20 carrier theft team</span><span class="tag t-m">.pdf direct</span></div>
+            <dl>
+              <dt>What it is</dt><dd>Case study: a top-20 insurer&rsquo;s theft-loss team moved contents estimating from outside vendors to XactContents.</dd>
+              <dt>From</dt><dd><a href="https://www.verisk.com/siteassets/media/downloads/property-estimating/top-10-xactcontents-case-study.pdf">Verisk</a></dd>
+              <dt>Used by</dt><dd>Insurance carriers &mdash; Verisk&rsquo;s customers.</dd>
+              <dt>Why it matters</dt><dd>Proof that pricing work is outsourced and valuable, and that carriers are already served &mdash; so we sell to the other side.</dd>
+            </dl>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- CLOSING -->
+<div class="wrap">
+  <section class="center">
+    <div class="col">
+      <p class="statement" style="max-width:24ch">Prices change. The date does not.</p>
+      <p class="lead">Every price is a snapshot on one date, not a guarantee in perpetuity &mdash; and every line carries its date. That is what lets anyone re-check the number, including the party who wants to dispute it.</p>
+      <p class="fine" style="margin-top:46px;text-align:left">The Samsung television prices on this page come from a real datawebot API call on 2 December 2026 at 13:10 UTC, amazon.com, US market. Other item prices are illustrative and have not been tested. Item icons in the mockups are line drawings because this page is not permitted to load images from external servers; in the real application, thumbnails use the product photographs datawebot returns. The Citizens and Encircle screenshots are the publishers&rsquo; own demo files.</p>
+    </div>
+  </section>
+</div>

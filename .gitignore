@@ -1,0 +1,38 @@
+# --- rahasia: jangan pernah masuk ke riwayat git ---
+.env
+.env.*
+!.env.example
+*.pem
+*-key.json
+credentials*.json
+secrets*
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- cadangan editor ---
+*.bak
+*.bak[0-9]
+*.orig
+*~
+
+# --- aset presentasi (besar, dibangun ulang dari skrip) ---
+video/
+suara/
+slides/
+shots/
+*.mp4
+*.wav
+*.mp3
+
+# --- sistem ---
+.DS_Store
+Thumbs.db
+desktop.ini

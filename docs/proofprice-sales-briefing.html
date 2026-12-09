@@ -1,0 +1,245 @@
+<title>The Column Nobody Fills</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: one scrolling column of numbered sections. Evidence sits in
+     hairline tables; nothing is a card unless it is a quoted figure. */
+  :root {
+    --paper: #F7F8F7;
+    --ink: #16211C;
+    --ink-2: #5A6660;
+    --ink-3: #8A948E;
+    --rule: #DDE2DF;
+    --raise: #FFFFFF;
+    --green: #1F6B45;
+    --green-soft: #E8F1EC;
+    --clay: #9C4A3F;
+    --clay-soft: #F8EDEB;
+    --amber: #8A6A33;
+    --f-head: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #111714; --ink: #EAEFEB; --ink-2: #A3AEA8; --ink-3: #78837D;
+      --rule: #263029; --raise: #19211D; --green: #6FC095; --green-soft: #15241C;
+      --clay: #D98C7E; --clay-soft: #2A1A17; --amber: #C9A862;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #111714; --ink: #EAEFEB; --ink-2: #A3AEA8; --ink-3: #78837D;
+    --rule: #263029; --raise: #19211D; --green: #6FC095; --green-soft: #15241C;
+    --clay: #D98C7E; --clay-soft: #2A1A17; --amber: #C9A862;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: var(--f-body); font-size: 15px; line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 50rem; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 2.5rem 4rem;
+  }
+
+  h1, h2, h3 { font-family: var(--f-head); text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(2rem, 5.4vw, 2.9rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.04; }
+  h2 { font-size: 1.22rem; font-weight: 700; letter-spacing: -.02em; }
+  h3 { font-size: .97rem; font-weight: 600; letter-spacing: -.01em; margin-bottom: .2rem; }
+  p { margin: 0; }
+  strong { font-weight: 600; }
+  .lede { color: var(--ink-2); max-width: 46ch; margin-top: .8rem; font-size: 1.02rem; }
+  .eyebrow {
+    font-family: var(--f-head); font-size: .68rem; font-weight: 700;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3);
+  }
+
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 1.5rem; }
+  section { border-top: 1px solid var(--rule); padding-block: 2rem; display: grid; gap: 1rem; }
+  .head { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; }
+
+  table { width: 100%; border-collapse: collapse; font-size: .89rem; }
+  .scroll { overflow-x: auto; }
+  th {
+    text-align: left; font-family: var(--f-head); font-size: .7rem; font-weight: 700;
+    letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3);
+    padding: 0 .7rem .4rem 0; border-bottom: 1px solid var(--rule); white-space: nowrap;
+  }
+  td { padding: .55rem .7rem .55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td:last-child, th:last-child { padding-right: 0; }
+  .r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.pick td { background: var(--green-soft); }
+  tr.pick td:first-child { box-shadow: inset 3px 0 0 var(--green); padding-left: .7rem; }
+
+  .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem 1.6rem; }
+  .fact { border-left: 2px solid var(--rule); padding-left: .8rem; min-width: 0; }
+  .fact .v { font-family: var(--f-head); font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; display: block; }
+  .fact .k { font-size: .76rem; color: var(--ink-3); }
+  .fact.good { border-left-color: var(--green); } .fact.good .v { color: var(--green); }
+  .fact.flag { border-left-color: var(--clay); } .fact.flag .v { color: var(--clay); }
+
+  .curve { display: grid; gap: .35rem; }
+  .row { display: grid; grid-template-columns: 5rem 1fr 4.2rem; gap: .7rem; align-items: center; font-size: .82rem; }
+  .row .bar { height: 14px; border-radius: 3px; background: var(--rule); overflow: hidden; min-width: 0; }
+  .row .bar i { display: block; height: 100%; border-radius: 3px; background: var(--green); opacity: .85; }
+  .row .lab, .row .cost { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+  .row .cost { text-align: right; }
+  .row.peak .bar i { background: var(--amber); }
+
+  .proof { background: var(--raise); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.1rem; display: grid; gap: .4rem; }
+  .proof .big { font-family: var(--f-head); font-size: 1.7rem; font-weight: 700; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+  .proof.a .big { color: var(--clay); }
+  .proof.b .big { color: var(--green); }
+  .proof p { font-size: .88rem; color: var(--ink-2); }
+
+  ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .4rem; }
+  li::marker { color: var(--ink-3); }
+  .note { font-size: .82rem; color: var(--ink-3); }
+  a { color: var(--green); text-underline-offset: 2px; }
+  footer { border-top: 1px solid var(--rule); padding-top: 1.2rem; margin-top: 2rem; }
+</style>
+
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">ProofPrice &middot; contents pricing</span>
+    <h1>The column nobody fills</h1>
+    <p class="lede">On a Schedule of Loss, Replacement Cost Value is the column that decides the
+      settlement — and the one that arrives empty. We fill it from real listings, show the
+      listings, and refuse the rows we cannot stand behind.</p>
+  </header>
+
+  <section>
+    <div class="head"><span class="eyebrow">01</span><h2>Replacement cost, then depreciation</h2></div>
+    <p>RCV is what it costs to buy the item new today. ACV is that figure minus depreciation.
+      Whichever basis the policy settles on, the replacement figure has to be found first — and
+      it has to survive an adjuster reading it line by line.</p>
+    <div class="pair">
+      <div class="fact"><span class="v">$9,299</span><span class="k">RCV — Aireloom CA King, matched like for like</span></div>
+      <div class="fact"><span class="v">33%</span><span class="k">Depreciation — 5 years of a 15-year useful life</span></div>
+      <div class="fact good"><span class="v">$6,199</span><span class="k">ACV — the figure after depreciation</span></div>
+    </div>
+    <p class="note">The depreciation table is yours to set. Point it at your carrier's schedule
+      and every figure recalculates, with the table named on each line of the report.</p>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">02</span><h2>Send the file you already have</h2></div>
+    <p>No template to adopt and no re-keying. Encircle, ContentsTrack, an insurer form or a
+      spreadsheet somebody in your office built — the header row is found and each column is read
+      from what it is called. You confirm the mapping once; the next file from the same source
+      needs nothing.</p>
+    <p>Reading the file and sorting it costs nothing and happens before any price is pulled.
+      On a real 3,365-row fire claim, <strong>892 rows were set aside</strong> at that stage:
+      software licences, cables, lines counted elsewhere, rows a Disposition column marked as
+      cleaned rather than replaced.</p>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">03</span><h2>Three rules, and what they caught</h2></div>
+    <div class="pair">
+      <div class="proof a">
+        <span class="eyebrow">Brand presence</span>
+        <span class="big">0 of 10</span>
+        <p>A search for a Taylor King sofa returned ten real sofas and not one carried the brand.
+          Nothing in the data said so. Taking the median of that mixture would have priced a
+          $10,488 sofa against a flat-pack. It is placed among premium makers instead, beside
+          Room &amp; Board and Maiden Home, and the reason travels with the figure.</p>
+      </div>
+      <div class="proof b">
+        <span class="eyebrow">Tier placement</span>
+        <span class="big">&minus;7%</span>
+        <p>A claimant wrote &ldquo;CA King — Aireloom, top of line&rdquo; and priced it at $9,999.
+          The comparables ran $2,337 to $9,849; their median would have cut the row by 73%.
+          Reading the tier marker puts it at $9,299 — 7% from the claimant's own figure.</p>
+      </div>
+      <div class="proof">
+        <span class="eyebrow">The right market</span>
+        <span class="big">$945&ndash;$18,000</span>
+        <p>An antique curved-glass china cabinet priced $305 against new retail, which is the
+          wrong shelf entirely. Seventeen comparable cabinets on Chairish and 1stDibs run $945 to
+          $18,000. The policy form settles antiques on that basis, and so do we.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">04</span><h2>What comes back</h2></div>
+    <ul>
+      <li><strong>Your own file, filled in.</strong> We copy your Schedule of Loss and write into
+        the Replacement Cost Value, Depreciation and Actual Cash Value columns. Nothing else in
+        the sheet is touched.</li>
+      <li><strong>An evidence pack.</strong> Four sheets: a summary, a line per row with the
+        basis for its figure, every source listing with its shop, link and the date it was read,
+        and every listing that was discarded with the reason.</li>
+      <li><strong>A grade on every row.</strong> Strong where the brand was confirmed against five
+        or more comparables, thin where it was not, and the reason stated either way. You decide
+        what to submit.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">05</span><h2>What the data costs, and where to stop</h2></div>
+    <p>A search runs once per row and the answer is kept, so a row is never paid for twice.
+      Refused rows cost nothing. On the 3,365-row claim above, this is how far the money goes:</p>
+
+    <div class="curve" role="img" aria-label="Share of the claim covered as more rows are priced: 25 rows reach 24 percent for 62 cents, 392 rows reach 68 percent for $9.80, and all 2,473 priceable rows reach 84 percent for $61.83.">
+      <div class="row"><span class="lab">25 rows</span><span class="bar"><i style="width:28.8%"></i></span><span class="cost">$0.62</span></div>
+      <div class="row"><span class="lab">100 rows</span><span class="bar"><i style="width:53.4%"></i></span><span class="cost">$2.50</span></div>
+      <div class="row"><span class="lab">200 rows</span><span class="bar"><i style="width:68.2%"></i></span><span class="cost">$5.00</span></div>
+      <div class="row peak"><span class="lab">392 rows</span><span class="bar"><i style="width:81.3%"></i></span><span class="cost">$9.80</span></div>
+      <div class="row"><span class="lab">500 rows</span><span class="bar"><i style="width:85.6%"></i></span><span class="cost">$12.50</span></div>
+      <div class="row"><span class="lab">2,473 rows</span><span class="bar"><i style="width:100%"></i></span><span class="cost">$61.83</span></div>
+    </div>
+    <p class="note">Bar length is the share of the claim's $1.31M covered, against the 83.9%
+      that pricing every row reaches. The amber bar is the $500 threshold.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Setting</th><th>Rows priced</th><th class="r">Covers</th><th class="r">Data cost</th></tr></thead>
+        <tbody>
+          <tr><td>Rows with an identifiable brand</td><td>232</td><td class="r">12%</td><td class="r">$5.80</td></tr>
+          <tr class="pick"><td><strong>Rows worth $500 or more</strong></td><td>392</td><td class="r">68%</td><td class="r">$9.80</td></tr>
+          <tr><td>Every priceable row</td><td>2,473</td><td class="r">84%</td><td class="r">$61.83</td></tr>
+          <tr><td>Rows under $50</td><td>1,028</td><td class="r">1.6%</td><td class="r">$25.70</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Pricing every row costs $52 more than stopping at $500 and buys sixteen more points of
+      cover. That is your call to make, not ours, and the cost is shown before anything runs.</p>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">06</span><h2>What it does not do</h2></div>
+    <ul>
+      <li>Prices are dated snapshots from the day they were read, not guarantees. The date sits
+        beside every figure.</li>
+      <li>Private seller listings and sold prices are out of reach. For discontinued items we
+        search curated second-hand markets, which works for furniture, antiques and instruments,
+        and not for everything.</li>
+      <li>This is not a certified appraisal. High-value antiques and collections still need an
+        appraiser, and the report says so on those rows instead of inventing a figure.</li>
+      <li>The brand list is explicit and incomplete by design. You can read it, and we extend it
+        as your files bring new names.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="head"><span class="eyebrow">07</span><h2>See it on a real claim</h2></div>
+    <p>Four claim files are loaded and ready to open: a 3,365-row household fire claim with the
+      survivor's own prices to score against, an Encircle Schedule of Loss, a 27-column pack-out
+      inventory, and one small company's own spreadsheet that no profile was ever written for.</p>
+    <p>Bring a file of your own and we will read it in front of you.</p>
+  </section>
+
+  <footer>
+    <p class="note">Figures on this page come from <strong>hyde-household-inventory.xls</strong>,
+      a real 2008 fire claim of 3,365 rows and $1.31M, and from 93 stored search answers read on
+      2 and 3 December 2026. Every one of them is reproducible in the application.</p>
+  </footer>
+
+</div>
