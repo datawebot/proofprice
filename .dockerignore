@@ -1,0 +1,40 @@
+# secrets never enter the build context
+.env
+.env.*
+*.pem
+*-key.json
+credentials*.json
+secrets*
+.streamlit/secrets.toml
+
+# not needed at runtime
+.git
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+docs/
+golden/
+tools/
+proofprice/README.md
+# local layout memory; may hold filenames from real claims
+proofprice/data/mappings.json
+
+# python / editor / OS noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.bak
+*~
+.DS_Store
+video/
+suara/
+slides/
+shots/
+*.mp4
+*.wav
+*.mp3

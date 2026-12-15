@@ -24,6 +24,32 @@ inventory** to see it work without supplying a file.
 Prices are served from `proofprice/data/prices.json`, a committed cache, so a
 demo never needs the network or a key.
 
+## Hosted version
+
+**https://proofprice.datawebot.dev** runs the cached demo on Google Cloud Run.
+
+- Prices come only from the committed cache, `proofprice/data/prices.json`.
+  Each listing carries the date it was read (the current cache was fetched on
+  2026-12-02 and 2026-12-03), and that date is shown beside every comparable.
+- No Datawebot key is on the server and nothing is fetched live. A row the
+  cache has no answer for is shown as not priced, never guessed.
+- You can upload your own claim workbook (`.xls`/`.xlsx`, up to 20 MB). It is
+  held in your session only; the readers touch the disk for a moment in a
+  private temp directory that is deleted straight after. "Remember this
+  layout" is switched off on the hosted demo, since that store is shared.
+
+The image sets `PROOFPRICE_PUBLIC=1`, which turns on that hosted behaviour.
+Server settings shared by local and container runs live in
+`.streamlit/config.toml`.
+
+Run the same container locally:
+
+```bash
+docker build -t proofprice .
+docker run --rm -p 8080:8080 -e PORT=8080 proofprice
+# http://localhost:8080   health check: http://localhost:8080/_stcore/health
+```
+
 ## Fetching fresh prices
 
 Only needed to extend the cache. Copy `.env.example` to `.env` and fill in the
@@ -53,6 +79,7 @@ python -m proofprice.fetch_prices proofprice/samples/hyde-household-inventory.xl
 | `proofprice/pricing.py`, `valuation.py`, `secondhand.py` | price band, RCV, depreciation, ACV |
 | `proofprice/export.py` | write back to Excel with a Sources sheet |
 | `proofprice/data/prices.json` | cached listings, so the demo is offline |
+| `Dockerfile`, `.streamlit/config.toml` | the hosted image and the Streamlit server settings |
 | `proofprice/samples/` | six real-shaped claim workbooks |
 | `docs/` | narration script and the written business case |
 
