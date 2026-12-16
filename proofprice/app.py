@@ -25,7 +25,20 @@ from proofprice.fetch_prices import categories_in, choose_slice, filter_categori
 # is written anywhere another visitor could read it.
 PUBLIC = os.environ.get("PROOFPRICE_PUBLIC", "").strip().lower() in ("1", "true", "yes")
 
-st.set_page_config(page_title="ProofPrice", page_icon="•", layout="wide")
+st.set_page_config(
+    page_title="ProofPrice: replacement-cost pricing for contents claims",
+    page_icon="🧾", layout="wide")
+
+# The guide on datawebot.com that explains this app. Tagged so datawebot.com
+# can tell visits from this app apart from other referrals.
+GUIDE_URL = ("https://www.datawebot.com/apps/replacement-cost-estimator"
+             "?utm_source=datawebot.dev&utm_medium=referral"
+             "&utm_campaign=proofprice")
+BUILT_WITH = ('<p class="sub" style="margin-top:.9rem">'
+              '<a href="%s" target="_blank" rel="noopener">Built with datawebot</a>'
+              ' · <a href="https://github.com/datawebot/proofprice" '
+              'target="_blank" rel="noopener">Code on GitHub</a></p>'
+              % GUIDE_URL.replace("&", "&amp;"))
 st.markdown(theme.css(), unsafe_allow_html=True)
 
 
@@ -373,6 +386,7 @@ with st.sidebar:
              'credit cost before spending anything.</p>')
     html('<p class="sub" style="margin-top:.9rem"><span class="pulse"></span>'
          '&nbsp;&nbsp;cache holds %d answers</p>' % len(pricing.load_cache()))
+    html(BUILT_WITH)
 
 profile_choice = (sample_profile or "detect") if opened else "detect"
 
@@ -565,6 +579,7 @@ if source == "Home" and not opened:
                 ]))
             st.button("Open this claim", key="open_%s" % _name,
                       on_click=_use_sample, args=(_name,))
+    html(BUILT_WITH)
     st.stop()
 
 
