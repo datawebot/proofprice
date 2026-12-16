@@ -10,6 +10,7 @@ Every number on every screen is computed from the file in front of it. The
 moving parts are decoration; the figures are not.
 """
 import os
+import shutil
 import tempfile
 
 import pandas as pd
@@ -18,6 +19,11 @@ import streamlit as st
 from proofprice import (classify, export, mapping, pricing, readers, theme,
                         valuation)
 from proofprice.fetch_prices import categories_in, choose_slice, filter_categories
+
+# Set in the container image. On a public host the app is the cached demo:
+# no datawebot key is present, nothing is fetched, and nothing a visitor does
+# is written anywhere another visitor could read it.
+PUBLIC = os.environ.get("PROOFPRICE_PUBLIC", "").strip().lower() in ("1", "true", "yes")
 
 st.set_page_config(page_title="ProofPrice", page_icon="•", layout="wide")
 st.markdown(theme.css(), unsafe_allow_html=True)
@@ -42,23 +48,51 @@ def html(markup):
     st.markdown(markup, unsafe_allow_html=True)
 
 
-@st.cache_data(show_spinner=False)
+class _Scratch:
+    """A private temp dir for one piece of work, removed when it is done.
+
+    The readers and the Excel writer want paths, so an upload has to touch the
+    disk for a moment. Each use gets its own mkdtemp() directory (mode 0700,
+    random name) and it is deleted on exit, so one visitor's file is never at a
+    path another visitor could reach, and nothing piles up on a host whose
+    disk is memory.
+    """
+
+    def __enter__(self):
+        self.dir = tempfile.mkdtemp(prefix="proofprice-")
+        return self
+
+    def path(self, name):
+        return os.path.join(self.dir, os.path.basename(name))
+
+    def write(self, name, data):
+        path = self.path(name)
+        with open(path, "wb") as handle:
+            handle.write(data)
+        return path
+
+    def __exit__(self, *exc):
+        shutil.rmtree(self.dir, ignore_errors=True)
+
+
+def _upload_name(filename):
+    return "upload" + (os.path.splitext(filename)[1] or ".xlsx")
+
+
+# Keyed on the file's bytes, so a cached answer is only ever served back to
+# someone holding the identical file. max_entries bounds the memory it holds.
+@st.cache_data(show_spinner=False, max_entries=32)
 def inspect_columns(file_bytes, filename):
     """What the column mapper made of this file, for the panel on screen."""
-    suffix = os.path.splitext(filename)[1] or ".xlsx"
-    with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as handle:
-        handle.write(file_bytes)
-        path = handle.name
-    return mapping.inspect(path)
+    with _Scratch() as scratch:
+        return mapping.inspect(scratch.write(_upload_name(filename), file_bytes))
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=32)
 def load_rows(file_bytes, filename, profile):
-    suffix = os.path.splitext(filename)[1] or ".xlsx"
-    with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as handle:
-        handle.write(file_bytes)
-        path = handle.name
-    profile, rows = readers.read(path, profile)
+    with _Scratch() as scratch:
+        path = scratch.write(_upload_name(filename), file_bytes)
+        profile, rows = readers.read(path, profile)
     return profile, classify.classify_all(rows)
 
 
@@ -328,9 +362,15 @@ with st.sidebar:
              'claims you can open to see it work.</p>')
 
     st.divider()
-    html('<p class="sub">Prices are read from the local cache, so a demo never '
-         'depends on the network. A live run is opt-in and shows its credit cost '
-         'before spending anything.</p>')
+    if PUBLIC:
+        html('<p class="sub">Hosted demo: prices are read from a cache of '
+             'listings fetched earlier, each dated where it is shown. Nothing '
+             'is fetched live, and an uploaded file stays in your session only.'
+             '</p>')
+    else:
+        html('<p class="sub">Prices are read from the local cache, so a demo '
+             'never depends on the network. A live run is opt-in and shows its '
+             'credit cost before spending anything.</p>')
     html('<p class="sub" style="margin-top:.9rem"><span class="pulse"></span>'
          '&nbsp;&nbsp;cache holds %d answers</p>' % len(pricing.load_cache()))
 
@@ -701,6 +741,12 @@ with workings_slot:
             if found["remembered"]:
                 html(theme.provenance("This layout was confirmed before and is "
                                       "remembered, so it was not guessed again."))
+            elif PUBLIC:
+                # The store is one file shared by every visitor; on a public
+                # host a confirmed layout would leak one visitor's headers and
+                # filename to the next.
+                html('<p class="sub" style="margin-top:.5rem">Remembering a '
+                     'layout is switched off in the hosted demo.</p>')
             elif st.button("Remember this layout", type="secondary"):
                 mapping.save_mapping(found["fingerprint"], found["columns"],
                                      found["targets"], found["header_row"],
@@ -782,9 +828,14 @@ with results_slot:
                    "results to show. Everything above was free: the file was read, "
                    "every row was classified, and %s rows were refused before any "
                    "search could run." % format(summary["D"]["rows"], ","))
-        st.caption("To fill the cache for this file, set DATAWEBOT_API_KEY and run:  "
-                   "python -m proofprice.fetch_prices <file> %s --limit=%d --yes"
-                   % (profile, limit))
+        if PUBLIC:
+            st.caption("The hosted demo serves prices from its cache only and "
+                       "never fetches new ones. Try one of the sample claims, "
+                       "or run ProofPrice locally to price this file.")
+        else:
+            st.caption("To fill the cache for this file, set DATAWEBOT_API_KEY and run:  "
+                       "python -m proofprice.fetch_prices <file> %s --limit=%d --yes"
+                       % (profile, limit))
         st.stop()
 
     priced_rows = []
@@ -998,34 +1049,37 @@ with results_slot:
     XLSX_MIME = ("application/vnd.openxmlformats-officedocument."
                  "spreadsheetml.sheet")
 
-    report = os.path.join(tempfile.gettempdir(), "proofprice-report.xlsx")
-    export.write_report(valued, calibration, uploaded.name, report)
     buttons = st.columns([1, 1, 2])
-    with open(report, "rb") as handle:
-        buttons[0].download_button("Download the evidence pack", handle.read(),
-                                   file_name="proofprice-report.xlsx",
-                                   mime=XLSX_MIME)
+    # Written into a private scratch dir per run, read back into memory, and
+    # deleted: a fixed name in the shared temp dir would let two visitors'
+    # reports overwrite each other, and one download the other's.
+    with _Scratch() as scratch:
+        report = scratch.path("proofprice-report.xlsx")
+        export.write_report(valued, calibration, uploaded.name, report)
+        with open(report, "rb") as handle:
+            buttons[0].download_button("Download the evidence pack", handle.read(),
+                                       file_name="proofprice-report.xlsx",
+                                       mime=XLSX_MIME)
 
-    # The strongest thing we can hand back is not our workbook, it is theirs with
-    # the empty column filled. Only the Schedule of Loss has that column.
-    if profile == "encircle_sol":
-        source = os.path.join(tempfile.gettempdir(), "proofprice-source.xlsx")
-        with open(source, "wb") as handle:
-            handle.write(uploaded.getvalue())
-        filled_path = os.path.join(tempfile.gettempdir(), "proofprice-filled.xlsx")
-        try:
-            _, filled_n = export.fill_schedule_of_loss(valued, source, filled_path)
-            with open(filled_path, "rb") as handle:
-                buttons[1].download_button(
-                    "Download your own file, filled", handle.read(),
-                    file_name="schedule-of-loss-filled.xlsx", mime=XLSX_MIME)
-            buttons[2].caption("%d of %d rows written back into the Replacement "
-                               "Cost Value, Depreciation and Actual Cash Value "
-                               "columns. Nothing else in the sheet is touched."
-                               % (filled_n, len(valued)))
-        except Exception as problem:
-            buttons[2].caption("Could not write back into the source file: %s"
-                               % problem)
+        # The strongest thing we can hand back is not our workbook, it is theirs
+        # with the empty column filled. Only the Schedule of Loss has that column.
+        if profile == "encircle_sol":
+            source = scratch.write("proofprice-source.xlsx", uploaded.getvalue())
+            filled_path = scratch.path("proofprice-filled.xlsx")
+            try:
+                _, filled_n = export.fill_schedule_of_loss(valued, source,
+                                                           filled_path)
+                with open(filled_path, "rb") as handle:
+                    buttons[1].download_button(
+                        "Download your own file, filled", handle.read(),
+                        file_name="schedule-of-loss-filled.xlsx", mime=XLSX_MIME)
+                buttons[2].caption("%d of %d rows written back into the Replacement "
+                                   "Cost Value, Depreciation and Actual Cash Value "
+                                   "columns. Nothing else in the sheet is touched."
+                                   % (filled_n, len(valued)))
+            except Exception as problem:
+                buttons[2].caption("Could not write back into the source file: %s"
+                                   % problem)
 
 st.divider()
 

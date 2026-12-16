@@ -1,0 +1,12 @@
+# Shared by `streamlit run` locally and by the container image.
+# Port, address and headless mode are set by the Dockerfile only, so a local
+# run still opens a browser on http://localhost:8501.
+
+[server]
+# Claim workbooks are small; 20 MB is generous and keeps one upload from
+# eating a small container's memory.
+maxUploadSize = 20
+maxMessageSize = 50
+
+[browser]
+gatherUsageStats = false
