@@ -16,6 +16,8 @@ README.md
 docs/
 golden/
 tools/
+# build-time patch for the Streamlit HTML shell (see Dockerfile)
+!tools/seo_shell.py
 proofprice/README.md
 # local layout memory; may hold filenames from real claims
 proofprice/data/mappings.json

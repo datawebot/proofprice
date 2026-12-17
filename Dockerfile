@@ -21,6 +21,8 @@ RUN pip install -r requirements.txt
 
 RUN useradd --create-home --uid 10001 app
 COPY --chown=root:root . .
+# Real title, description and crawlable text in Streamlit's HTML shell.
+RUN python tools/seo_shell.py && python tools/seo_shell.py --check
 USER app
 
 EXPOSE 8080
