@@ -123,6 +123,13 @@ p, li, label, .stMarkdown{color:var(--ink-2);}
             color:var(--ink);}
 .win-h .mt{font-size:.82rem; color:var(--ink-3);}
 
+/* The sign-in link is an anchor so it opens in this tab. */
+a.signin, a.signin:visited{display:block; text-align:center; padding:.55rem 1rem;
+  border-radius:999px; background:var(--ink); color:#fff !important;
+  text-decoration:none !important; font-weight:600; font-size:.9rem;}
+a.signin:hover{opacity:.84;}
+button[data-testid="stBaseButton-primary"] p{color:#fff !important;}
+
 /* ---------- buttons: pills ---------- */
 .stButton > button, .stDownloadButton > button, .stFormSubmitButton > button{
   border-radius:999px !important; padding:.55rem 1.4rem !important;

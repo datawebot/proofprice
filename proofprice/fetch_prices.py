@@ -24,13 +24,24 @@ ENDPOINT = "https://mcp.datawebot.com/mcp"
 CROSS_SHOP = "any"
 COUNTRY = "US"
 MAX_CREDITS_PER_SEARCH = 25
-THREADS = 6
+# A free account may run 5 Jobs at once; one is left for its other work.
+THREADS = 4
 POLL_SECONDS = 4
-POLL_TRIES = 15
+POLL_TRIES = 40
+BUSY_SECONDS = 5
+BUSY_TRIES = 24
 
 
 class NoKey(RuntimeError):
     pass
+
+
+class DatawebotError(RuntimeError):
+    """A refusal or failure datawebot reported, with its error code."""
+
+    def __init__(self, code, message=""):
+        super().__init__("%s: %s" % (code, message))
+        self.code = code
 
 
 ENV_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
@@ -98,22 +109,55 @@ def _call(tool, arguments, key):
         except urllib.error.HTTPError as error:
             detail = error.read()[:300].decode(errors="replace")
             last = RuntimeError("HTTP %s from datawebot: %s" % (error.code, detail))
+            if error.code == 401:
+                raise DatawebotError("unauthorized", "the key was not accepted")
             if error.code < 500:
                 raise last
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
             last = RuntimeError("%s talking to datawebot: %s"
                                 % (type(error).__name__, error))
+            # A search that timed out here may still be running there, and
+            # asking again could charge for it twice.
+            if tool == "search_products" and "timed out" in str(error).lower():
+                raise last
         time.sleep(2 * (attempt + 1))
     else:
         raise last
     if "error" in payload:
         raise RuntimeError("datawebot error: %s" % payload["error"])
-    return payload.get("result", {}).get("structuredContent", {}).get("data", {})
+    result = payload.get("result") or {}
+    content = result.get("structuredContent") or {}
+    # A failed tool call still arrives as HTTP 200. Read as an answer it has no
+    # products, and a row was cached as "nothing found" when nothing was read.
+    if result.get("isError") or content.get("error"):
+        error = content.get("error") or {}
+        if not isinstance(error, dict):
+            error = {"message": str(error)}
+        raise DatawebotError(error.get("code") or "failed", error.get("message") or "")
+    data = dict(content.get("data") or {})
+    data.setdefault("as_of", (content.get("meta") or {}).get("as_of"))
+    return data
+
+
+def _when_free(tool, arguments, key):
+    """Wait for a free Job slot instead of failing the row at the limit."""
+    for attempt in range(BUSY_TRIES + 1):
+        try:
+            return _call(tool, arguments, key)
+        except DatawebotError as problem:
+            if problem.code not in ("job_limit", "wallet_busy") or attempt == BUSY_TRIES:
+                raise
+        time.sleep(BUSY_SECONDS)
+
+
+def credits_left(key):
+    """Credits on the key's account. Free to ask."""
+    return _call("get_account", {}, key).get("credits")
 
 
 def search(query, key, site=CROSS_SHOP, country=COUNTRY, limit=15):
     """One search, following the working/get_results handshake."""
-    data = _call("search_products", {
+    data = _when_free("search_products", {
         "query": query, "site": site, "country": country,
         "limit": limit, "max_credits": MAX_CREDITS_PER_SEARCH,
     }, key)
@@ -125,6 +169,8 @@ def search(query, key, site=CROSS_SHOP, country=COUNTRY, limit=15):
             data = _call("get_results", {"request_id": request_id}, key)
             if data.get("status") != "working":
                 break
+        else:
+            raise DatawebotError("timeout", "the search took too long")
     return {
         "products": data.get("products") or [],
         "sponsored": data.get("sponsored") or [],

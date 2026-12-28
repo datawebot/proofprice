@@ -1,10 +1,12 @@
-# ProofPrice -- the cached demo, for Cloud Run.
+# ProofPrice, for Cloud Run.
 #
 #   docker build -t proofprice .
 #   docker run --rm -p 8080:8080 -e PORT=8080 proofprice
 #
-# No datawebot key goes into this image or the service: the app serves prices
-# from proofprice/data/prices.json and never fetches.
+# No datawebot key goes into this image or the service: the samples use
+# proofprice/data/prices.json, and a visitor's own file is priced on the key
+# that visitor signs in with. Sessions and sign-ins live in memory, so run one
+# instance, or turn on session affinity.
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
