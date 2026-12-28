@@ -9,20 +9,25 @@ and shows its cost before it spends anything.
 Every number on every screen is computed from the file in front of it. The
 moving parts are decoration; the figures are not.
 """
+import json
 import os
+import re
 import shutil
 import tempfile
+import time
 
 import pandas as pd
 import streamlit as st
 
-from proofprice import (classify, export, mapping, pricing, readers, theme,
-                        valuation)
-from proofprice.fetch_prices import categories_in, choose_slice, filter_categories
+from proofprice import (classify, export, live, mapping, pricing, readers,
+                        signin, theme, valuation)
+from proofprice.fetch_prices import (MAX_CREDITS_PER_SEARCH, categories_in,
+                                     choose_slice, credits_left,
+                                     filter_categories)
 
-# Set in the container image. On a public host the app is the cached demo:
-# no datawebot key is present, nothing is fetched, and nothing a visitor does
-# is written anywhere another visitor could read it.
+# Set in the container image. On a public host the samples come from the
+# cache, a visitor's own file is priced on that visitor's own datawebot key,
+# and nothing a visitor does is written anywhere another visitor could read it.
 PUBLIC = os.environ.get("PROOFPRICE_PUBLIC", "").strip().lower() in ("1", "true", "yes")
 
 st.set_page_config(
@@ -39,7 +44,117 @@ BUILT_WITH = ('<p class="sub" style="margin-top:.9rem">'
               ' · <a href="https://github.com/datawebot/proofprice" '
               'target="_blank" rel="noopener">Code on GitHub</a></p>'
               % GUIDE_URL.replace("&", "&amp;"))
+HELP_LINKS = ('<p class="sub"><a href="mailto:hello@datawebot.com?subject=ProofPrice">'
+              'Get help</a> · <a href="https://www.datawebot.com/privacy" '
+              'target="_blank" rel="noopener">Privacy</a> · '
+              '<a href="https://www.datawebot.com/terms" target="_blank" '
+              'rel="noopener">Terms</a></p>')
+BUY_URL = "https://www.datawebot.com/dashboard?view=billing"
 st.markdown(theme.css(), unsafe_allow_html=True)
+
+
+# ------------------------------------------------- the visitor's account --
+def log_step(event, **more):
+    """One line per main step. Never an email, key, file name, item or IP."""
+    if PUBLIC:
+        print(json.dumps({"app": "proofprice", "event": event, **more}), flush=True)
+
+
+@st.cache_resource
+def pending_signins():
+    return signin.Pending()
+
+
+def browser_id():
+    return signin.browser_token(st.context.cookies.get("_streamlit_xsrf"))
+
+
+def signin_link():
+    """A sign-in address for this session, or None where it cannot work."""
+    if not PUBLIC or not (st.context.url or "").startswith(signin.APP) or not browser_id():
+        return None
+    held = st.session_state.get("signin_link")
+    if not held or held[1] < time.time():
+        held = (pending_signins().start(browser_id()),
+                time.time() + signin.PENDING_SECONDS / 2)
+        st.session_state["signin_link"] = held
+    return held[0]
+
+
+def set_key(key):
+    st.session_state["dwb_key"] = key
+    st.session_state.pop("credits", None)
+
+
+def refresh_credits():
+    try:
+        st.session_state["credits"] = credits_left(st.session_state["dwb_key"])
+    except Exception:
+        st.session_state["credits"] = None
+
+
+def _use_pasted_key():
+    typed = (st.session_state.pop("typed_key", "") or "").strip()
+    if re.fullmatch(r"dwb_[A-Za-z0-9_\-]{8,200}", typed):
+        set_key(typed)
+        st.session_state.pop("signin_note", None)
+    elif typed:
+        st.session_state["signin_note"] = "Datawebot keys start with dwb_."
+
+
+def _sign_out():
+    set_key(None)
+
+
+def account_panel():
+    """Sign in, or who is paying. Drawn once per page, in the sidebar."""
+    if st.session_state.get("signin_note"):
+        st.warning(st.session_state["signin_note"])
+    if st.session_state.get("dwb_key"):
+        if "credits" not in st.session_state:
+            refresh_credits()
+        left = st.session_state["credits"]
+        html('<p class="sub"><b>Signed in</b>%s</p>'
+             % ("" if left is None else " · %s credits left" % format(left, ",")))
+        st.button("Sign out", on_click=_sign_out, use_container_width=True)
+        return
+    link = signin_link()
+    if link:
+        # An anchor, not st.link_button: that opens a second tab.
+        html('<p><a class="signin" href="%s" target="_self">Continue with '
+             'email</a></p>' % link.replace("&", "&amp;"))
+        html('<p class="sub">To price your own file. New datawebot accounts '
+             'get 200 free credits, no card. Sign in before you add a file: '
+             'the page reloads.</p>')
+    with st.expander("Use a datawebot key"):
+        st.text_input("Key", type="password", key="typed_key",
+                      placeholder="dwb_…", on_change=_use_pasted_key,
+                      help="Kept in this session only, and sent only to datawebot.")
+
+
+def finish_signin():
+    """Datawebot sent the visitor back: swap the code, then tidy the address."""
+    params = st.query_params.to_dict()
+    if not PUBLIC or "state" not in params:
+        return
+    st.query_params.clear()
+    try:
+        set_key(pending_signins().finish(params, browser_id()))
+        st.session_state.pop("signin_note", None)
+        st.session_state["source"] = "Upload a file"
+        log_step("signed_in")
+    except signin.SignInError as problem:
+        st.session_state["signin_note"] = str(problem)
+        log_step("signin_failed")
+
+
+if "seen" not in st.session_state:
+    st.session_state["seen"] = True
+    if "state" not in st.query_params:
+        _tags = {k: st.query_params.get("utm_" + k, "") for k in ("source", "campaign")}
+        log_step("opened", **{k: v for k, v in _tags.items()
+                              if re.fullmatch(r"[\w.-]{1,60}", v)})
+finish_signin()
 
 
 def money(value):
@@ -331,10 +446,77 @@ def _use_sample(name):
     """
     st.session_state["opened"] = name
     st.session_state["source"] = "Home"
+    log_step("example_opened")
 
 
 def _close_sample():
     st.session_state["opened"] = None
+
+
+PRICE_CHOICES = (4, 8, 16, 32)
+
+
+def live_panel(chosen, cache, answers):
+    """Price some of the visitor's own rows, for a cost shown first."""
+    left_over = live.unpriced(chosen, cache)
+    note = st.session_state.pop("live_note", None)
+    if note:
+        getattr(st, note[0])(note[1])
+        if note[0] == "error" and "credits" in note[1]:
+            html('<p class="sub"><a href="%s" target="_blank" rel="noopener">'
+                 'Add credits</a></p>' % BUY_URL.replace("&", "&amp;"))
+    if not left_over:
+        return
+    with st.container(border=True):
+        html(theme.window_header("Price rows from your file",
+                                 "live listings, on your credits"))
+        if not st.session_state.get("dwb_key"):
+            html('<p class="sub">%s rows can be searched. Sign in from the left '
+                 'panel to price them. Signing in reloads the page, so you will '
+                 'add this file again.</p>' % format(len(left_over), ","))
+            return
+        choices = sorted({min(n, len(left_over)) for n in PRICE_CHOICES})
+        count = st.pills("Rows to price now", choices, key="live_count",
+                         default=choices[min(1, len(choices) - 1)]) or choices[0]
+        todo = left_over[:count]
+        html('<p class="sub">Up to %d credits, %d a row, starting with rows that '
+             'name a brand and model. A search that fails is not charged; one '
+             'that finds nothing is. The item descriptions of these rows are sent '
+             'to datawebot as searches.</p>'
+             % (live.cost(todo), MAX_CREDITS_PER_SEARCH))
+        with st.expander("What will be searched"):
+            st.dataframe(pd.DataFrame([{"Item": r.get("item"), "Search": r["query"]}
+                                       for r in todo]),
+                         hide_index=True, use_container_width=True)
+        if not st.button("Price %d row%s for up to %d credits"
+                         % (count, "" if count == 1 else "s", live.cost(todo)),
+                         type="primary"):
+            return
+        bar = st.progress(0.0, "Searching. Each row can take a minute or two.")
+        failed, fatal = live.price(
+            todo, st.session_state["dwb_key"], answers,
+            lambda done, total: bar.progress(done / total, "%d of %d rows searched"
+                                             % (done, total)))
+    priced = count - len(failed)
+    log_step("out_of_credits" if fatal == "insufficient_credits" else
+             "check_finished" if priced else "check_failed",
+             rows=count, priced=priced)
+    if fatal == "unauthorized":
+        _sign_out()
+        st.session_state["live_note"] = (
+            "error", "Your sign-in has ended after %d of %d rows. Sign in again "
+            "to go on." % (priced, count))
+    elif fatal:
+        st.session_state["live_note"] = (
+            "error", "Your account ran out of credits after %d of %d rows. The "
+            "rows already priced are below." % (priced, count))
+    elif failed:
+        st.session_state["live_note"] = (
+            "warning", "%d of %d searches failed and were not charged. Press the "
+            "button again to retry them." % (len(failed), count))
+    if fatal != "unauthorized":
+        refresh_credits()
+    st.rerun()
 
 
 with st.sidebar:
@@ -376,10 +558,10 @@ with st.sidebar:
 
     st.divider()
     if PUBLIC:
-        html('<p class="sub">Hosted demo: prices are read from a cache of '
-             'listings fetched earlier, each dated where it is shown. Nothing '
-             'is fetched live, and an uploaded file stays in your session only.'
-             '</p>')
+        account_panel()
+        html('<p class="sub">The sample claims use listings fetched earlier, '
+             'each dated where it is shown. Your own file is priced only when '
+             'you press the button, on your own credits.</p>')
     else:
         html('<p class="sub">Prices are read from the local cache, so a demo '
              'never depends on the network. A live run is opt-in and shows its '
@@ -387,6 +569,7 @@ with st.sidebar:
     html('<p class="sub" style="margin-top:.9rem"><span class="pulse"></span>'
          '&nbsp;&nbsp;cache holds %d answers</p>' % len(pricing.load_cache()))
     html(BUILT_WITH)
+    html(HELP_LINKS)
 
 profile_choice = (sample_profile or "detect") if opened else "detect"
 
@@ -627,9 +810,16 @@ with st.container(border=True):
 # Nothing dropped yet on the upload page: the card above is the whole page.
 # Without this the script ran on to read a file that was not there.
 if not uploaded:
-    html('<p class="sub" style="margin-top:1rem">Drop a file above and the '
-         'result appears here. Nothing is sent anywhere and no credits are '
-         'spent: prices come from answers already stored on this machine.</p>')
+    if PUBLIC:
+        html('<p class="sub" style="margin-top:1rem">Drop a file above. Reading '
+             'and sorting it is free, and the file stays in your session: it is '
+             'gone when you close the page. When you choose to price rows, the '
+             'item descriptions of those rows are sent to datawebot as searches. '
+             'The rest of the file is not.</p>')
+    else:
+        html('<p class="sub" style="margin-top:1rem">Drop a file above and the '
+             'result appears here. Nothing is sent anywhere and no credits are '
+             'spent: prices come from answers already stored on this machine.</p>')
     st.stop()
 
 # Reading and classifying a 3,365-row file takes a moment, and a live price
@@ -650,7 +840,7 @@ try:
         st.write("Sorted into lanes — %s"
                  % ", ".join("%s: %s" % (k, format(lanes[k], ","))
                              for k in sorted(lanes)))
-        st.write("Prices come from the local cache, so nothing is fetched now.")
+        st.write("Nothing is fetched while reading.")
     status.update(label="Read %s — %s rows"
                   % (uploaded.name, format(len(rows), ",")),
                   state="complete", expanded=False)
@@ -834,19 +1024,23 @@ st.divider()
 with results_slot:
     st.subheader("2 · Results")
 
-    cache = pricing.load_cache()
+    answers = st.session_state.setdefault("live_answers", {})
+    cache = {**pricing.load_cache(), **answers}
+    if PUBLIC and not is_sample:
+        live_panel(chosen, cache, answers)
+        cache.update(answers)
     have = sum(1 for r in chosen
                if r.get("query") and pricing.cache_key(r["query"]) in cache)
 
     if have == 0:
-        st.warning("Nothing in this selection has been priced yet, so there are no "
-                   "results to show. Everything above was free: the file was read, "
+        st.info("Nothing in this selection has been priced yet, so there are no "
+                "results to show. Everything above was free: the file was read, "
                    "every row was classified, and %s rows were refused before any "
                    "search could run." % format(summary["D"]["rows"], ","))
         if PUBLIC:
-            st.caption("The hosted demo serves prices from its cache only and "
-                       "never fetches new ones. Try one of the sample claims, "
-                       "or run ProofPrice locally to price this file.")
+            st.caption("The sample claims on the home page show what a priced "
+                       "file looks like." if not is_sample else
+                       "This sample has no stored prices for this selection.")
         else:
             st.caption("To fill the cache for this file, set DATAWEBOT_API_KEY and run:  "
                        "python -m proofprice.fetch_prices <file> %s --limit=%d --yes"
@@ -895,7 +1089,10 @@ with results_slot:
             entries.append((r.get("item") or "item", money(r["rcv_each"]),
                             "" if r["lane"] in ("A", "B") else "hold"))
         else:
-            entries.append((r.get("item") or "item", "cannot assess", "under"))
+            waiting = r.get("reason") == "not yet priced"
+            entries.append((r.get("item") or "item",
+                            "not priced yet" if waiting else "cannot assess",
+                            "hold" if waiting else "under"))
     html(theme.rail(entries))
 
     checked_on = next((r.get("as_of") for r in valued if r.get("as_of")), "—")

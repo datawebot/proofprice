@@ -26,13 +26,22 @@ demo never needs the network or a key.
 
 ## Hosted version
 
-**https://proofprice.datawebot.dev** runs the cached demo on Google Cloud Run.
+**https://proofprice.datawebot.dev** runs on Google Cloud Run. Sessions and
+sign-ins are held in memory, so the service needs one instance or session
+affinity.
 
-- Prices come only from the committed cache, `proofprice/data/prices.json`.
+- The sample claims use the committed cache, `proofprice/data/prices.json`.
   Each listing carries the date it was read (the current cache was fetched on
   2026-12-02 and 2026-12-03), and that date is shown beside every comparable.
-- No Datawebot key is on the server and nothing is fetched live. A row the
-  cache has no answer for is shown as not priced, never guessed.
+- To price your own file, choose **Continue with email** (Datawebot sign-in,
+  OAuth with PKCE) or paste a Datawebot key. You pick how many rows to price and
+  see the most it can cost first: up to 25 credits a row. The item descriptions
+  of those rows are sent to Datawebot as searches; the rest of the file is not.
+- No Datawebot key is stored on the server. Yours, and the prices you paid for,
+  are held in your session only and are gone when you close the page. A row
+  with no answer is shown as not priced, never guessed.
+- The server logs one line per main step (opened, example opened, sign-in, rows
+  priced, out of credits) with no email, key, file name, item or IP in it.
 - You can upload your own claim workbook (`.xls`/`.xlsx`, up to 20 MB). It is
   held in your session only; the readers touch the disk for a moment in a
   private temp directory that is deleted straight after. "Remember this

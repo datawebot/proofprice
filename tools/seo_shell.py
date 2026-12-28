@@ -5,15 +5,22 @@ from st.set_page_config only once JavaScript runs, so crawlers and link
 previews that read the raw HTML see "Streamlit" and an empty page. The
 Dockerfile runs this once at build time to patch that file in the image.
 
+It also adds oauth-client.json, the file datawebot reads to recognise the app
+when someone signs in.
+
     python tools/seo_shell.py            # patch the installed Streamlit
     python tools/seo_shell.py --check    # exit 1 if not patched
 """
 import html
+import json
 import os
 import re
 import sys
 
 import streamlit
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from proofprice.signin import CLIENT_DOCUMENT  # noqa: E402
 
 URL = "https://proofprice.datawebot.dev/"
 TITLE = "ProofPrice: replacement-cost pricing for contents claims"
@@ -53,9 +60,12 @@ NOSCRIPT = f"""<noscript>
 
 def main():
     path = os.path.join(os.path.dirname(streamlit.__file__), "static", "index.html")
+    client = os.path.join(os.path.dirname(path), "oauth-client.json")
     doc = open(path, encoding="utf-8").read()
     if "--check" in sys.argv:
-        sys.exit(0 if MARK in doc else 1)
+        sys.exit(0 if MARK in doc and os.path.exists(client) else 1)
+    with open(client, "w", encoding="utf-8") as handle:
+        json.dump(CLIENT_DOCUMENT, handle, indent=2)
     if MARK in doc:
         print("already patched:", path)
         return
