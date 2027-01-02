@@ -15,7 +15,7 @@ were read, the discarded listings and the arithmetic. A refused row says why.
 
 ```powershell
 pip install -r requirements.txt
-python -m streamlit run proofprice/app.py
+python -m streamlit run proofprice/server.py
 ```
 
 Opens at http://localhost:8501. Pick **Sample claim → Hyde household
@@ -26,9 +26,8 @@ demo never needs the network or a key.
 
 ## Hosted version
 
-**https://proofprice.datawebot.dev** runs on Google Cloud Run. Sessions and
-sign-ins are held in memory, so the service needs one instance or session
-affinity.
+**https://proofprice.datawebot.dev** runs on Google Cloud Run. Sessions are held
+in memory, so the service needs one instance or session affinity.
 
 - The sample claims use the committed cache, `proofprice/data/prices.json`.
   Each listing carries the date it was read (the current cache was fetched on
@@ -37,11 +36,21 @@ affinity.
   OAuth with PKCE) or paste a Datawebot key. You pick how many rows to price and
   see the most it can cost first: up to 25 credits a row. The item descriptions
   of those rows are sent to Datawebot as searches; the rest of the file is not.
-- No Datawebot key is stored on the server. Yours, and the prices you paid for,
-  are held in your session only and are gone when you close the page. A row
-  with no answer is shown as not priced, never guessed.
+- Signing in lasts 30 days. `server.py` keeps two HttpOnly cookies in your
+  browser: the 24-hour Datawebot key and a refresh token that renews it on the
+  next page load. Nothing about the sign-in is stored on the server, and
+  **Sign out** clears both cookies. A pasted key lasts for the session only.
+- **Save this claim** (results page) stores the priced table in your Datawebot
+  account for 90 days: every row, its figures and the listings kept or
+  rejected behind each price, gzip-compressed (Datawebot `/v1/app-reports`,
+  up to 1.5 MB a claim). Your file itself is never kept. **Your claims** in
+  the left panel reopens a saved claim, free, and downloads the evidence pack
+  (Excel) or the items as CSV, both rebuilt from the saved table. To fill your
+  own Schedule of Loss, add the file again.
+- A row with no answer is shown as not priced, never guessed.
 - The server logs one line per main step (opened, example opened, sign-in, rows
-  priced, out of credits) with no email, key, file name, item or IP in it.
+  priced, claim saved, out of credits), with the utm source and campaign the
+  visitor arrived with, with no email, key, file name, item or IP in it.
 - You can upload your own claim workbook (`.xls`/`.xlsx`, up to 20 MB). It is
   held in your session only; the readers touch the disk for a moment in a
   private temp directory that is deleted straight after. "Remember this

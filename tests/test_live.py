@@ -88,45 +88,57 @@ class LivePricing(unittest.TestCase):
         self.assertEqual([r["query"] for r in left], ["item 1", "item 2"])
 
 
+TOKENS = {"access_token": "dwb_" + "k" * 64, "refresh_token": "dwr_" + "a" * 64, "expires_in": 86400}
+
+
 class SignIn(unittest.TestCase):
     def setUp(self):
-        self.pending, self.sent = signin.Pending(), []
+        self.sent = []
+
+    def reply(self, body=TOKENS):
+        def answer(request, timeout):
+            self.sent.append(dict(urllib.parse.parse_qsl(request.data.decode())))
+            return io.BytesIO(json.dumps(body).encode())
+        return mock.patch("urllib.request.urlopen", answer)
 
     def begin(self):
-        return dict(urllib.parse.parse_qsl(self.pending.start("browser-a").split("?", 1)[1]))
+        url, started = signin.start()
+        return dict(urllib.parse.parse_qsl(url.split("?", 1)[1])), started
 
-    def finish(self, params, browser="browser-a"):
-        def reply(request, timeout):
-            self.sent.append(dict(urllib.parse.parse_qsl(request.data.decode())))
-            return io.BytesIO(json.dumps({"access_token": KEY}).encode())
-        with mock.patch("urllib.request.urlopen", reply):
-            return self.pending.finish(params, browser)
-
-    def test_swaps_the_code_once(self):
-        asked = self.begin()
-        back = {"state": asked["state"], "code": "c", "iss": signin.AUTH}
-        self.assertEqual(self.finish(back), KEY)
+    def test_swaps_the_code_for_a_key_and_a_refresh_token(self):
+        asked, started = self.begin()
+        self.assertEqual(asked["redirect_uri"], signin.CALLBACK)
+        with self.reply():
+            tokens = signin.finish({"state": asked["state"], "code": "c", "iss": signin.AUTH}, started)
+        self.assertEqual(tokens["key"], TOKENS["access_token"])
+        self.assertEqual(tokens["refresh"], TOKENS["refresh_token"])
+        self.assertLess(tokens["seconds"], 86400, "the key cookie ends before the key")
         digest = hashlib.sha256(self.sent[0]["code_verifier"].encode()).digest()
         self.assertEqual(asked["code_challenge"], base64.urlsafe_b64encode(digest).decode().rstrip("="))
-        with self.assertRaises(signin.SignInError):
-            self.finish(back)
+        self.assertEqual(self.sent[0]["client_id"], signin.CLIENT_ID)
 
-    def test_knows_the_browser_after_the_cookie_is_masked_again(self):
-        # one browser's cookie before and after a page load, from Streamlit 1.68
-        before = signin.browser_token("2|4955c436|e5c89452e66c916728bae76aa4595a25|1798450360")
-        after = signin.browser_token("2|721f4f66|de821f02dd261a3713f06c3a9f13d175|1798450360")
-        self.assertTrue(before)
-        self.assertEqual(before, after)
-        for odd in (None, "", "abc", "2|zz|zz|1", "1|4955c436|e5c89452e66c916728bae76aa4595a25|1"):
-            self.assertEqual(signin.browser_token(odd), "")
-
-    def test_refuses_what_it_did_not_start(self):
-        for change, browser in (({}, "browser-b"), ({}, ""), ({"iss": "https://evil.example"}, "browser-a"),
-                                ({"state": "other"}, "browser-a"), ({"code": ""}, "browser-a")):
-            back = {"state": self.begin()["state"], "code": "c", "iss": signin.AUTH, **change}
-            with self.assertRaises(signin.SignInError):
-                self.finish(back, browser)
+    def test_refuses_what_this_browser_did_not_start(self):
+        asked, started = self.begin()
+        _, other = self.begin()
+        for params, cookie in (({"state": asked["state"], "code": "c", "iss": signin.AUTH}, other),
+                               ({"state": asked["state"], "code": "c", "iss": signin.AUTH}, None),
+                               ({"state": asked["state"], "code": "c", "iss": "https://evil.example"}, started),
+                               ({"state": asked["state"], "code": "", "iss": signin.AUTH}, started)):
+            with self.reply(), self.assertRaises(signin.SignInError):
+                signin.finish(params, cookie)
         self.assertEqual(self.sent, [])
+
+    def test_refresh_gives_new_tokens_or_none(self):
+        with self.reply():
+            self.assertEqual(signin.refresh("dwr_" + "1" * 64)["key"], TOKENS["access_token"])
+        self.assertEqual(self.sent[0]["grant_type"], "refresh_token")
+        with self.reply({"error": "invalid_grant"}):
+            self.assertIsNone(signin.refresh("dwr_" + "1" * 64))
+        self.assertIsNone(signin.refresh("not-a-token"))
+
+    def test_the_client_document_allows_refresh_and_only_the_callback(self):
+        self.assertEqual(signin.CLIENT_DOCUMENT["redirect_uris"], [signin.CALLBACK])
+        self.assertIn("refresh_token", signin.CLIENT_DOCUMENT["grant_types"])
 
 
 if __name__ == "__main__":
