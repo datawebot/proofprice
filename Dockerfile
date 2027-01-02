@@ -31,4 +31,4 @@ EXPOSE 8080
 
 # sh -c so $PORT expands (Cloud Run sets PORT=8080); exec so streamlit
 # replaces the shell as PID 1 and receives SIGTERM directly.
-CMD ["sh", "-c", "exec python -m streamlit run proofprice/app.py --server.port=\"${PORT:-8080}\" --server.address=0.0.0.0 --server.headless=true --server.fileWatcherType=none --browser.gatherUsageStats=false --client.toolbarMode=viewer"]
+CMD ["sh", "-c", "exec python -m streamlit run proofprice/server.py --server.port=\"${PORT:-8080}\" --server.address=0.0.0.0 --server.headless=true --server.fileWatcherType=none --browser.gatherUsageStats=false --client.toolbarMode=viewer"]

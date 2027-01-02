@@ -7,7 +7,7 @@ flags the rows it will not price rather than guessing them.
 ## Run the app
 
 ```powershell
-python -m streamlit run proofprice/app.py
+python -m streamlit run proofprice/server.py
 ```
 
 Opens at http://localhost:8501. Pick **Sample claim → Hyde household inventory**

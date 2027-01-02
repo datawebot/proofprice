@@ -1,6 +1,6 @@
 """ProofPrice -- the four screens, running on the real pipeline.
 
-    streamlit run proofprice/app.py
+    streamlit run proofprice/server.py   (server.py adds the sign-in routes)
 
 Upload, review before running, results, evidence. Prices come from the local
 cache by default, so a demo never depends on the network; a live run is opt-in
@@ -15,12 +15,13 @@ import re
 import shutil
 import tempfile
 import time
+import urllib.parse
 
 import pandas as pd
 import streamlit as st
 
-from proofprice import (classify, export, live, mapping, pricing, readers,
-                        signin, theme, valuation)
+from proofprice import (claims, classify, export, live, mapping, pricing,
+                        readers, signin, theme, valuation)
 from proofprice.fetch_prices import (MAX_CREDITS_PER_SEARCH, categories_in,
                                      choose_slice, credits_left,
                                      filter_categories)
@@ -54,31 +55,33 @@ st.markdown(theme.css(), unsafe_allow_html=True)
 
 
 # ------------------------------------------------- the visitor's account --
+def campaign_tags():
+    """The ad or link tags this browser arrived with, kept an hour by server.py."""
+    raw = st.context.cookies.get("pp_tags") or ""
+    tags = dict(urllib.parse.parse_qsl(raw))
+    return {k: v for k, v in tags.items()
+            if k in ("source", "campaign") and re.fullmatch(r"[\w.-]{1,60}", v)}
+
+
 def log_step(event, **more):
-    """One line per main step. Never an email, key, file name, item or IP."""
+    """One line per main step. Never an email, key, file name, item or IP.
+    Carries the campaign tags, so a finished check can be counted per ad."""
     if PUBLIC:
-        print(json.dumps({"app": "proofprice", "event": event, **more}), flush=True)
-
-
-@st.cache_resource
-def pending_signins():
-    return signin.Pending()
-
-
-def browser_id():
-    return signin.browser_token(st.context.cookies.get("_streamlit_xsrf"))
+        print(json.dumps({"app": "proofprice", "event": event, **campaign_tags(), **more}),
+              flush=True)
 
 
 def signin_link():
-    """A sign-in address for this session, or None where it cannot work."""
-    if not PUBLIC or not (st.context.url or "").startswith(signin.APP) or not browser_id():
+    """The sign-in address, or None where it cannot work (not the hosted app)."""
+    if not PUBLIC or not (st.context.url or "").startswith(signin.APP):
         return None
-    held = st.session_state.get("signin_link")
-    if not held or held[1] < time.time():
-        held = (pending_signins().start(browser_id()),
-                time.time() + signin.PENDING_SECONDS / 2)
-        st.session_state["signin_link"] = held
-    return held[0]
+    return "/auth/signin"
+
+
+def cookie_key():
+    """The key from a lasting sign-in (an HttpOnly cookie set by server.py)."""
+    key = st.context.cookies.get(signin.KEY_COOKIE) or ""
+    return key if PUBLIC and signin.KEY_RE.fullmatch(key) else ""
 
 
 def set_key(key):
@@ -104,6 +107,8 @@ def _use_pasted_key():
 
 def _sign_out():
     set_key(None)
+    # a lasting sign-in's cookie is not used again in this session
+    st.session_state["cookie_ended"] = True
 
 
 def account_panel():
@@ -116,16 +121,21 @@ def account_panel():
         left = st.session_state["credits"]
         html('<p class="sub"><b>Signed in</b>%s</p>'
              % ("" if left is None else " · %s credits left" % format(left, ",")))
-        st.button("Sign out", on_click=_sign_out, use_container_width=True)
+        if st.session_state.get("via_cookie"):
+            # The cookies are HttpOnly, so only the server can forget them.
+            html('<p><a class="signin ghost" href="/auth/signout" target="_self">Sign out</a></p>')
+        else:
+            st.button("Sign out", on_click=_sign_out, use_container_width=True)
         return
     link = signin_link()
     if link:
         # An anchor, not st.link_button: that opens a second tab.
         html('<p><a class="signin" href="%s" target="_self">Continue with '
              'email</a></p>' % link.replace("&", "&amp;"))
-        html('<p class="sub">To price your own file. New datawebot accounts '
-             'get 200 free credits, no card. Sign in before you add a file: '
-             'the page reloads.</p>')
+        html('<p class="sub">To price your own file and save claims to your '
+             'account. New datawebot accounts get 200 free credits, no card. '
+             'Sign in before you add a file: the page reloads. You stay signed '
+             'in on this browser for 30 days.</p>')
     with st.expander("Use a datawebot key"):
         st.text_input("Key", type="password", key="typed_key",
                       placeholder="dwb_…", on_change=_use_pasted_key,
@@ -133,28 +143,39 @@ def account_panel():
 
 
 def finish_signin():
-    """Datawebot sent the visitor back: swap the code, then tidy the address."""
+    """server.py sent the visitor back from datawebot: note how it went."""
     params = st.query_params.to_dict()
-    if not PUBLIC or "state" not in params:
+    if not PUBLIC or not ({"signed_in", "signin_error"} & set(params)):
         return
     st.query_params.clear()
-    try:
-        set_key(pending_signins().finish(params, browser_id()))
+    if params.get("signed_in"):
         st.session_state.pop("signin_note", None)
+        st.session_state.pop("cookie_ended", None)
         st.session_state["source"] = "Upload a file"
         log_step("signed_in")
-    except signin.SignInError as problem:
-        st.session_state["signin_note"] = str(problem)
+    else:
+        st.session_state["signin_note"] = params.get("signin_error", "")[:200]
         log_step("signin_failed")
+
+
+def use_cookie_key():
+    """A lasting sign-in: take the key the server put in the cookie."""
+    if st.session_state.get("dwb_key") or st.session_state.get("cookie_ended"):
+        return
+    key = cookie_key()
+    if key:
+        set_key(key)
+        st.session_state["via_cookie"] = True
 
 
 if "seen" not in st.session_state:
     st.session_state["seen"] = True
-    if "state" not in st.query_params:
+    if not ({"signed_in", "signin_error"} & set(st.query_params.to_dict())):
         _tags = {k: st.query_params.get("utm_" + k, "") for k in ("source", "campaign")}
         log_step("opened", **{k: v for k, v in _tags.items()
                               if re.fullmatch(r"[\w.-]{1,60}", v)})
 finish_signin()
+use_cookie_key()
 
 
 def money(value):
@@ -433,7 +454,7 @@ SAMPLES = {
 st.session_state.setdefault("source", "Home")
 # "Sample claim" was a page once. A session that still holds it would render
 # a pill that is no longer there.
-if st.session_state.get("source") not in ("Home", "Upload a file"):
+if st.session_state.get("source") not in ("Home", "Upload a file", "Your claims"):
     st.session_state["source"] = "Home"
 st.session_state.setdefault("opened", None)
 
@@ -526,7 +547,10 @@ with st.sidebar:
          'pricing for home contents claims</p>')
     st.write("")
 
-    source = st.pills("Source", ["Home", "Upload a file"],
+    pages = ["Home", "Upload a file"] + (["Your claims"] if PUBLIC and st.session_state.get("dwb_key") else [])
+    if st.session_state.get("source") not in pages:
+        st.session_state["source"] = "Home"
+    source = st.pills("Source", pages,
                       key="source", label_visibility="collapsed") or "Home"
 
     uploaded, sample_profile, blurb = None, None, None
@@ -552,6 +576,9 @@ with st.sidebar:
                           use_container_width=True)
     elif source == "Upload a file":
         html('<p class="sub">Drop your file in the middle of the page.</p>')
+    elif source == "Your claims":
+        html('<p class="sub">Claims you saved, kept in your datawebot account '
+             'for 90 days. Opening one is free.</p>')
     else:
         html('<p class="sub">What this is, how it reads a file, and the '
              'claims you can open to see it work.</p>')
@@ -572,6 +599,141 @@ with st.sidebar:
     html(HELP_LINKS)
 
 profile_choice = (sample_profile or "detect") if opened else "detect"
+
+# ------------------------------------------------------- your claims --
+XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+
+def _short_date(iso):
+    try:
+        return time.strftime("%d %b %Y", time.strptime((iso or "")[:10], "%Y-%m-%d")).lstrip("0")
+    except ValueError:
+        return ""
+
+
+def _open_claim(claim_id):
+    st.session_state["claim_open"] = claim_id
+
+
+def _close_claim():
+    st.session_state.pop("claim_open", None)
+
+
+def _delete_claim(claim_id):
+    try:
+        claims.delete_claim(st.session_state["dwb_key"], claim_id)
+        st.session_state["claims_note"] = ("success", "Claim deleted.")
+        log_step("claim_deleted")
+    except claims.ClaimError as problem:
+        st.session_state["claims_note"] = ("error", str(problem))
+    st.session_state.pop("claim_open", None)
+
+
+def claim_table(rows):
+    """The saved table as the results page shows it: one row per claim row."""
+    return pd.DataFrame([{
+        "Row": r.get("row_no"), "Item": r.get("item"),
+        "Description": (r.get("desc") or "")[:60], "Qty": r.get("qty"),
+        "Low": (r.get("band") or {}).get("low"), "Mid": (r.get("band") or {}).get("mid"),
+        "High": (r.get("band") or {}).get("high"),
+        "RCV total": r.get("rcv"), "ACV": r.get("acv"), "Claimant": r.get("own_price"),
+        "Grade": r.get("confidence"), "Sources": len(r.get("kept") or []),
+        "Basis or reason": r.get("reason") or r.get("basis"),
+    } for r in rows])
+
+
+def your_claims():
+    key = st.session_state.get("dwb_key")
+    note = st.session_state.pop("claims_note", None)
+    if note:
+        getattr(st, note[0])(note[1])
+    opened_id = st.session_state.get("claim_open")
+    if opened_id:
+        try:
+            claim = claims.get_claim(key, opened_id)
+        except claims.ClaimError as problem:
+            st.error(str(problem))
+            st.button("← All your claims", on_click=_close_claim)
+            return
+        log_step("claim_opened")
+        rows, t = claim["rows"], claims.totals(claim["rows"])
+        st.button("← All your claims", on_click=_close_claim)
+        st.subheader(claim["title"] or "Contents claim")
+        html('<p class="sub">Saved %s · kept until %s · prices read %s. The '
+             'listings may have changed since.</p>'
+             % (_short_date(claim["created_at"]), _short_date(claim["expires_at"]),
+                _short_date(t["as_of"]) or "—"))
+        cols = st.columns(4)
+        cols[0].metric("Rows priced", "%s of %s" % (format(t["priced"], ","), format(t["rows"], ",")))
+        cols[1].metric("Replacement cost", short_money(t["rcv"]))
+        cols[2].metric("After depreciation", short_money(t["acv"]))
+        cols[3].metric("Refused", format(t["refused"], ","))
+        show = st.pills("Show", ["All rows", "Priced", "Not priced"], default="All rows",
+                        key="claim_filter") or "All rows"
+        picked = [r for r in rows if show == "All rows" or (show == "Priced") == bool(r.get("rcv"))]
+        st.dataframe(claim_table(picked), hide_index=True, use_container_width=True, height=460,
+                     column_config={c: st.column_config.NumberColumn(format="$%d")
+                                    for c in ("Low", "Mid", "High", "RCV total", "ACV", "Claimant")})
+        with st.expander("Sources for one row"):
+            with_sources = [r for r in rows if r.get("kept")]
+            if with_sources:
+                labels = {"Row %s · %s" % (r.get("row_no"), (r.get("item") or r.get("desc") or "")[:50]): r
+                          for r in with_sources}
+                r = labels[st.selectbox("Row", list(labels))]
+                st.dataframe(pd.DataFrame([{"Shop": k.get("shop"), "Listing": k.get("title"),
+                                            "Price": (k.get("price") or {}).get("amount"),
+                                            "Link": k.get("url")} for k in r["kept"]]),
+                             hide_index=True, use_container_width=True,
+                             column_config={"Price": st.column_config.NumberColumn(format="$%d"),
+                                            "Link": st.column_config.LinkColumn()})
+            else:
+                st.caption("No row in this claim has sources yet.")
+        stem = re.sub(r"[^\w.-]+", "-", claim["title"] or "claim").strip("-")[:60] or "claim"
+        buttons = st.columns([1, 1, 2])
+        buttons[0].download_button("Download the evidence pack",
+                                   claims.evidence_pack(rows, claim["calibration"], claim["source"]),
+                                   file_name="%s-proofprice.xlsx" % stem, mime=XLSX_MIME)
+        buttons[1].download_button("Download the items (CSV)", claims.items_csv(rows, claim["calibration"]),
+                                   file_name="%s-proofprice.csv" % stem, mime="text/csv")
+        buttons[2].caption("Built from the saved table. Your original file isn't "
+                           "kept: to fill your own Schedule of Loss, add it again on "
+                           "Upload a file.")
+        st.button("Delete this claim", on_click=_delete_claim, args=(opened_id,))
+        return
+
+    st.subheader("Your claims")
+    html('<p class="sub">Saved from the results page. Each keeps the priced '
+         'table and the listings behind every figure, not your file.</p>')
+    try:
+        saved, _ = claims.list_claims(key)
+    except claims.ClaimError as problem:
+        st.error(str(problem))
+        return
+    if not saved:
+        st.info("No saved claims yet. Price rows from your file, then press "
+                "Save this claim on the results.")
+        return
+    for c in saved:
+        t = c.get("summary") or {}
+        with st.container(border=True):
+            left, mid, right = st.columns([5, 1, 1])
+            left.markdown("**%s**" % (c.get("title") or "Contents claim").replace("*", ""))
+            left.caption("%s · %s of %s rows priced · %s replacement cost"
+                         % (_short_date(c.get("created_at")), format(t.get("priced") or 0, ","),
+                            format(t.get("rows") or 0, ","), short_money(t.get("rcv"))))
+            mid.button("Open", key="open_claim_%s" % c["id"], on_click=_open_claim, args=(c["id"],),
+                       type="primary", use_container_width=True)
+            right.button("Delete", key="del_claim_%s" % c["id"], on_click=_delete_claim,
+                         args=(c["id"],), use_container_width=True)
+
+
+if source == "Your claims":
+    if st.session_state.get("dwb_key"):
+        your_claims()
+    else:
+        st.info("Sign in from the left panel to see your saved claims.")
+    st.stop()
+
 
 # ------------------------------------------------------------- the home --
 # Two pages with two jobs. Home explains the product and shows the claims you
@@ -1258,8 +1420,22 @@ with results_slot:
         "read. Every row without a price carries the reason instead — the Excel "
         "report ships both, on their own sheets."))
 
-    XLSX_MIME = ("application/vnd.openxmlformats-officedocument."
-                 "spreadsheetml.sheet")
+    if PUBLIC and not is_sample and st.session_state.get("dwb_key"):
+        with st.container(border=True):
+            html(theme.window_header("Save this claim", "to your datawebot account"))
+            html('<p class="sub">Keeps this table: every row, its figures and the '
+                 'listings behind each price, for 90 days. You can reopen it and '
+                 'download the evidence pack or a CSV any time, free. Your file '
+                 'itself is not kept.</p>')
+            title = st.text_input("Name", value=claims.title_for(uploaded.name), max_chars=120,
+                                  key="claim_title")
+            if st.button("Save this claim", type="primary"):
+                try:
+                    claims.save(st.session_state["dwb_key"], title, valued, calibration, uploaded.name)
+                    st.success("Saved. Open it any time from Your claims in the left panel.")
+                    log_step("claim_saved", rows=len(valued), priced=len(done))
+                except claims.ClaimError as problem:
+                    st.error(str(problem))
 
     buttons = st.columns([1, 1, 2])
     # Written into a private scratch dir per run, read back into memory, and
